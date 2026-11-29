@@ -18,7 +18,7 @@ alt_lang_url: /tools/trustline/docs/
     </div>
     <h1>Guía de Usuario y Documentación de Trustline</h1>
     <div class="docs-subtitle">Liderar a tu equipo con estructura, confianza y crecimiento visible</div>
-    <p>Trustline es la <strong>capa LAN</strong> de <em>The Engineering Protocol Stack</em> hecha software. Convierte los protocolos de equipo de la Parte II del libro (one-to-ones con una agenda fija, un plan de carrera basado en la confianza, roles de equipo explícitos y chequeos de salud recurrentes) en una aplicación de escritorio tranquila y local-first. Es la compañera de <a href="{{ '/tools/threadline/docs/' | relative_url }}">Threadline</a>, que gestiona la capa CPU: tú mismo.</p>
+    <p>Trustline es la <strong>capa LAN</strong> de <em>The Engineering Protocol Stack</em> hecha software. Convierte los protocolos de equipo de la Parte II del libro (one-to-ones con una agenda fija, un plan de carrera basado en la confianza, roles de equipo explícitos y chequeos de salud recurrentes) en una aplicación de escritorio tranquila y local-first. Es la compañera de <a href="{{ '/es/tools/threadline/docs/' | relative_url }}">Threadline</a>, que gestiona la capa CPU: tú mismo.</p>
     <p><em>La aplicación está disponible solo en inglés, de modo que las capturas de pantalla y las etiquetas de la interfaz que aparecen en esta guía se mantienen en inglés. Los títulos de los capítulos del libro también se conservan en su idioma original.</em></p>
   </header>
 
