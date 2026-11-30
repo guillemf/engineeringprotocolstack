@@ -13,12 +13,12 @@
 # `threadline.downloads_min_display` in _config.yml, not by this file.
 
 # When the counts below were read, UTC.
-updated: "2026-11-30T08:27:24Z"
+updated: "2026-11-30T19:01:37Z"
 
 # Every asset of every published, non-draft, non-prerelease release added
 # together. This is the number the page shows: it answers "how many times has
 # Threadline been downloaded", which is the only question a visitor is asking.
-total: 164
+total: 186
 
 # How many published releases those downloads are spread across.
 releases: 8
@@ -43,4 +43,4 @@ files:
 # is being picked up.
 latest:
   tag: "v1.2.2"
-  total: 0
+  total: 22
