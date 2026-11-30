@@ -2,7 +2,7 @@
 layout: default
 title: "Threadline User Guide & CPU Protocol Documentation"
 subtitle: "The CPU Layer of The Engineering Protocol Stack"
-description: "Comprehensive guide and reference for Threadline v1.2.0 — capture, decide, prioritize, plan your day, and manage your capacity as an engineering leader."
+description: "Comprehensive guide and reference for Threadline v1.2.2 — capture, decide, prioritize, plan your day, and manage your capacity as an engineering leader."
 needs_tools: true
 permalink: /tools/threadline/docs/
 lang: en
@@ -12,7 +12,7 @@ alt_lang_url: /es/tools/threadline/docs/
 <div class="docs-wrap">
   <header class="docs-header">
     <div class="docs-meta">
-      <span class="badge">App v1.2.0</span>
+      <span class="badge">App v1.2.2</span>
       <span class="badge">CPU Layer Architecture</span>
       <span>Published for <a href="https://engineeringprotocolstack.com">The Engineering Protocol Stack</a></span>
     </div>
@@ -227,7 +227,7 @@ alt_lang_url: /es/tools/threadline/docs/
         </figure>
 
         <h3 id="tray">Tray Popover</h3>
-        <p>Click the Threadline icon in the macOS menu bar or the system tray to open a small popover. It offers Quick Capture (with your shortcut), Inbox with a live count, Today's Big 3, Start Focus Block (with your default length), Open Main Window, Preferences, Check for Updates and Quit. <kbd>Esc</kbd> closes it.</p>
+        <p>Click the Threadline icon in the macOS menu bar or the system tray to open a small popover. It offers Quick Capture (with your shortcut), Inbox with a live count, Today's Big 3, Start Focus Block (with your default length), Open Main Window, Preferences, Check for Updates and Quit. While it is open, <kbd>N</kbd>, <kbd>1</kbd>, <kbd>O</kbd>, <kbd>,</kbd> and <kbd>Q</kbd> run Quick Capture, Today's Big 3, Open Main Window, Preferences and Quit. <kbd>Esc</kbd> closes it.</p>
 
         {% comment %}Tray popover figure hidden until it can be captured (the menu-bar icon was off screen during the 1.2 capture).{% endcomment %}
         {% comment %}
@@ -1021,8 +1021,8 @@ alt_lang_url: /es/tools/threadline/docs/
               <td>App-wide, also while typing</td>
             </tr>
             <tr>
-              <td><kbd>Cmd/Ctrl</kbd> + <kbd>1</kbd> – <kbd>5</kbd></td>
-              <td>Go to Today, Inbox, Matrix, Next, Waiting</td>
+              <td><kbd>Cmd/Ctrl</kbd> + <kbd>1</kbd> – <kbd>6</kbd></td>
+              <td>Go to Today, Inbox, Matrix, Next, Waiting, Projects</td>
               <td>App-wide, also while typing</td>
             </tr>
             <tr>
@@ -1209,6 +1209,11 @@ alt_lang_url: /es/tools/threadline/docs/
               <td><kbd>Esc</kbd></td>
               <td>Close the dialog, drawer or popover</td>
               <td>Edit dialog, Daily Kick-Off, tray popover</td>
+            </tr>
+            <tr>
+              <td><kbd>N</kbd> / <kbd>1</kbd> / <kbd>O</kbd> / <kbd>,</kbd> / <kbd>Q</kbd></td>
+              <td>Quick Capture / Today's Big 3 / Open Main Window / Preferences / Quit</td>
+              <td>Tray popover</td>
             </tr>
           </tbody>
         </table>

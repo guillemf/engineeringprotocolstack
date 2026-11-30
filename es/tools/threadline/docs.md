@@ -2,7 +2,7 @@
 layout: default
 title: "Guía de Usuario de Threadline y Documentación del Protocolo CPU"
 subtitle: "La capa CPU de The Engineering Protocol Stack"
-description: "Guía completa y referencia de Threadline v1.2.0: captura, decide, prioriza, planifica tu día y gestiona tu capacidad como líder de ingeniería."
+description: "Guía completa y referencia de Threadline v1.2.2: captura, decide, prioriza, planifica tu día y gestiona tu capacidad como líder de ingeniería."
 needs_tools: true
 permalink: /es/tools/threadline/docs/
 lang: es
@@ -12,7 +12,7 @@ alt_lang_url: /tools/threadline/docs/
 <div class="docs-wrap">
   <header class="docs-header">
     <div class="docs-meta">
-      <span class="badge">App v1.2.0</span>
+      <span class="badge">App v1.2.2</span>
       <span class="badge">Arquitectura de la capa CPU</span>
       <span>Publicado para <a href="https://engineeringprotocolstack.com">The Engineering Protocol Stack</a></span>
     </div>
@@ -228,7 +228,7 @@ alt_lang_url: /tools/threadline/docs/
         </figure>
 
         <h3 id="tray">Panel de la bandeja del sistema</h3>
-        <p>Haz clic en el icono de Threadline en la barra de menús de macOS o en la bandeja del sistema para abrir un pequeño panel. Ofrece Captura rápida (con tu atajo), Entradas con un contador en vivo, Las 3 grandes de hoy, Iniciar bloque de enfoque (con tu duración por defecto), Abrir ventana principal, Preferencias, Buscar actualizaciones y Salir de Threadline. <kbd>Esc</kbd> lo cierra.</p>
+        <p>Haz clic en el icono de Threadline en la barra de menús de macOS o en la bandeja del sistema para abrir un pequeño panel. Ofrece Captura rápida (con tu atajo), Entradas con un contador en vivo, Big 3 de hoy, Iniciar bloque de enfoque (con tu duración por defecto), Abrir ventana principal, Preferencias, Buscar actualizaciones y Salir de Threadline. Con el panel abierto, <kbd>N</kbd>, <kbd>1</kbd>, <kbd>O</kbd>, <kbd>,</kbd> y <kbd>Q</kbd> ejecutan Captura rápida, Big 3 de hoy, Abrir ventana principal, Preferencias y Salir de Threadline. <kbd>Esc</kbd> lo cierra.</p>
 
         {% comment %}Tray popover figure hidden until it can be captured (the menu-bar icon was off screen during the 1.2 capture).{% endcomment %}
         {% comment %}
@@ -1022,8 +1022,8 @@ alt_lang_url: /tools/threadline/docs/
               <td>En toda la aplicación, también al escribir</td>
             </tr>
             <tr>
-              <td><kbd>Cmd/Ctrl</kbd> + <kbd>1</kbd> – <kbd>5</kbd></td>
-              <td>Ir a Hoy, Entradas, Matriz, Siguiente, En espera</td>
+              <td><kbd>Cmd/Ctrl</kbd> + <kbd>1</kbd> – <kbd>6</kbd></td>
+              <td>Ir a Hoy, Entradas, Matriz, Siguiente, En espera, Proyectos</td>
               <td>En toda la aplicación, también al escribir</td>
             </tr>
             <tr>
@@ -1210,6 +1210,11 @@ alt_lang_url: /tools/threadline/docs/
               <td><kbd>Esc</kbd></td>
               <td>Cerrar el diálogo, el panel o el menú emergente</td>
               <td>Diálogo de edición, arranque del día, panel de la bandeja del sistema</td>
+            </tr>
+            <tr>
+              <td><kbd>N</kbd> / <kbd>1</kbd> / <kbd>O</kbd> / <kbd>,</kbd> / <kbd>Q</kbd></td>
+              <td>Captura rápida / Big 3 de hoy / Abrir ventana principal / Preferencias / Salir de Threadline</td>
+              <td>Panel de la bandeja del sistema</td>
             </tr>
           </tbody>
         </table>
