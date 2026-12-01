@@ -57,6 +57,7 @@ alt_lang_url: /tools/threadline/docs/
         <div class="docs-nav-title">Procesado y enrutado</div>
         <ul class="docs-nav-list">
           <li><a href="#inbox">Entradas y modo de proceso</a></li>
+          <li><a href="#connectors">Conectores: fuentes de carpeta</a></li>
           <li><a href="#decision-flow">El flujo de decisión del libro</a></li>
           <li><a href="#calendar-handoff">Trabajo con fecha y el calendario</a></li>
           <li><a href="#matrix">La Matriz de Eisenhower</a></li>
@@ -441,6 +442,49 @@ alt_lang_url: /tools/threadline/docs/
           </tbody>
         </table>
         <p>El objetivo, con las palabras del libro: <em>"Inbox Zero — not as a daily obsession, but as a reliable state you return to regularly."</em> (<em>Process Organization</em>, Step Three.)</p>
+      </section>
+
+      <!-- SECTION: CONNECTORS -->
+      <section id="connectors" class="docs-section">
+        <h2>🔌 Conectores: fuentes de carpeta</h2>
+        <p>Un conector lleva trabajo a las <a href="#inbox">Entradas</a> desde una fuente que ya mantienes. El conector de carpeta lee listas de tareas en texto plano y notas en Markdown, así que sirve igual para un vault de Obsidian que para un simple archivo de pendientes. Threadline lee los archivos y nunca escribe, mueve, renombra ni borra ninguno.</p>
+
+        <h3 id="connectors-setup">Añadir una carpeta</h3>
+        <p>Abre <strong>Ajustes → Conectores</strong>, elige <strong>Añadir carpeta</strong> y selecciona la carpeta. Threadline lee los archivos <code>.txt</code> y <code>.md</code> de su primer nivel. No lee las subcarpetas, y omite los archivos ocultos, los de más de 1&nbsp;MiB y los que no son UTF-8. Las tareas llegan a Entradas marcadas como <strong>Conector</strong>, listas para el <a href="#inbox">modo de proceso</a>.</p>
+        <p>Cada conector tiene un interruptor de activación, <strong>Sincronizar ahora</strong> y un botón para eliminarlo. Mientras la app está abierta se sincroniza solo cada 15 minutos. Tras un error espera más entre intentos, hasta 4 horas. La pantalla muestra <em>Última sincronización: …</em> o el error: <em>Threadline no pudo leer esta fuente. Lo intentará de nuevo en breve.</em></p>
+
+        <h3 id="connectors-rules">Qué se importa</h3>
+        <p>Cada línea se importa una sola vez, y el flujo es en un único sentido. Editar una línea en el archivo crea una tarea nueva. Borrar una línea, o marcarla como hecha en el archivo, no cambia nada en Threadline. La misma línea en dos archivos da dos tareas. Una línea de más de 500 caracteres se recorta para el título, y el texto completo se conserva en las notas de la tarea.</p>
+
+        <div class="services-grid">
+          <div class="service-card">
+            <h4>Texto plano (.txt)</h4>
+            <p>Cada línea no vacía es una tarea. Se elimina un <code>- </code>, <code>* </code>, <code>+ </code>, <code>1. </code> o <code>1) </code> inicial y una casilla abierta <code>[ ]</code>. Las líneas con <code>[x]</code> están hechas y se omiten. Las líneas que empiezan por <code>#</code> son comentarios y se omiten.</p>
+          </div>
+          <div class="service-card">
+            <h4>Markdown (.md)</h4>
+            <p>Solo los elementos de lista pueden ser tareas. Los encabezados, párrafos, citas, bloques de código, tablas, líneas horizontales, el front matter y los comentarios nunca se importan. Si un archivo usa casillas, solo se importan las abiertas (<code>[ ]</code>, y <code>[/]</code> en curso) y las viñetas simples se tratan como notas. <code>[x]</code> y <code>[-]</code> (cancelada) se omiten.</p>
+            <p>El formato básico (negrita, cursiva, código, enlaces) se elimina del título. También los metadatos de Obsidian Tasks al final de la línea: 📅 ⏳ 🛫 ✅ ➕ ❌ 🔁 y los emojis de prioridad. Las fechas todavía no se leen.</p>
+          </div>
+        </div>
+
+        <h3 id="connectors-examples">Dos ejemplos</h3>
+        <p>Una nota de reunión en Markdown que usa casillas:</p>
+<pre><code class="language-markdown"># Staff sync 26 Nov                          ← omitida: encabezado
+Attendees: Priya, Tomás                      ← omitida: párrafo
+- Budget looks fine for Q1                   ← omitida: este archivo usa casillas, así que las viñetas son notas
+- [ ] Share the capacity plan with Priya     ← importada
+- [ ] Ask Tomás to schedule the **game day** ← importada como "Ask Tomás to schedule the game day"
+- [x] Send the agenda                        ← omitida: hecha</code></pre>
+        <p>Una lista en texto plano:</p>
+<pre><code class="language-text">Share the capacity plan with Priya           ← importada
+Ask Tomás to schedule the game day           ← importada
+# ideas for later                            ← omitida: comentario</code></pre>
+
+        <div class="protocol-box amber">
+          <div class="protocol-box__title">En un solo sentido, por diseño</div>
+          <p>Tus archivos siguen siendo la fuente de lo que escribiste, y las Entradas de Threadline siguen siendo el lugar donde decides. Una vez importada una tarea, procésala en Threadline. Completarla allí no marca la línea en tu archivo.</p>
+        </div>
       </section>
 
       <!-- SECTION: DATED WORK & THE CALENDAR -->
@@ -874,7 +918,7 @@ alt_lang_url: /tools/threadline/docs/
       <!-- SECTION: SETTINGS REFERENCE -->
       <section id="settings" class="docs-section">
         <h2>⚙️ Referencia de ajustes y personalización</h2>
-        <p>Ajustes tiene diez pestañas. Los cambios se guardan automáticamente.</p>
+        <p>Ajustes tiene once pestañas. Los cambios se guardan automáticamente.</p>
 
         <div class="services-grid">
           <div class="service-card">
@@ -908,22 +952,26 @@ alt_lang_url: /tools/threadline/docs/
             <img src="{{ '/assets/images/threadline/docs/Threadline-Settings-tab-calendars.png' | relative_url }}" alt="Ajustes: pestaña Calendarios">
           </div>
           <div class="service-card">
-            <h4>7. Insights</h4>
+            <h4>7. Conectores</h4>
+            <p>Fuentes de carpeta que alimentan las Entradas por sí solas: añade una carpeta, activa o desactiva cada conector, sincroniza ahora o elimínalo. Consulta <a href="#connectors">Conectores: fuentes de carpeta</a>.</p>
+          </div>
+          <div class="service-card">
+            <h4>8. Insights</h4>
             <p>Las ventanas que hay detrás de tus cifras: cuántos días atrás mira Estadísticas y cuántos días por delante lista Programado los eventos del calendario.</p>
             <img src="{{ '/assets/images/threadline/docs/Threadline-Settings-tab-insights-Max.png' | relative_url }}" alt="Ajustes: pestaña Insights">
           </div>
           <div class="service-card">
-            <h4>8. Coach</h4>
+            <h4>9. Coach</h4>
             <p>Proveedor del coach de IA, modelo, clave de API, prueba de Ollama local, consentimiento en la nube y el estado de tu licencia o prueba.</p>
             <img src="{{ '/assets/images/threadline/docs/Threadline-Settings-tab-coach-Max.png' | relative_url }}" alt="Ajustes: pestaña Coach">
           </div>
           <div class="service-card">
-            <h4>9. Datos</h4>
+            <h4>10. Datos</h4>
             <p>Exportación a JSON, copias de seguridad, restauración, pegar una lista de tareas, retención de la papelera, vaciar la papelera y el diario de planificación.</p>
             <img src="{{ '/assets/images/threadline/docs/Threadline-Settings-tab-data.png' | relative_url }}" alt="Ajustes: pestaña Datos">
           </div>
           <div class="service-card">
-            <h4>10. Acerca de</h4>
+            <h4>11. Acerca de</h4>
             <p>La versión, la plataforma y la edición, las licencias y los avisos de terceros, la política de privacidad y la búsqueda automática de actualizaciones.</p>
             <img src="{{ '/assets/images/threadline/docs/Threadline-Settings-tab-about.png' | relative_url }}" alt="Ajustes: pestaña Acerca de">
           </div>
