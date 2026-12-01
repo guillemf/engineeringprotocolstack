@@ -2,7 +2,7 @@
 layout: default
 title: "Threadline User Guide & CPU Protocol Documentation"
 subtitle: "The CPU Layer of The Engineering Protocol Stack"
-description: "Comprehensive guide and reference for Threadline v1.2.2 — capture, decide, prioritize, plan your day, and manage your capacity as an engineering leader."
+description: "Comprehensive guide and reference for Threadline v1.3.0 — capture, decide, prioritize, plan your day, and manage your capacity as an engineering leader."
 needs_tools: true
 permalink: /tools/threadline/docs/
 lang: en
@@ -12,7 +12,7 @@ alt_lang_url: /es/tools/threadline/docs/
 <div class="docs-wrap">
   <header class="docs-header">
     <div class="docs-meta">
-      <span class="badge">App v1.2.2</span>
+      <span class="badge">App v1.3.0</span>
       <span class="badge">CPU Layer Architecture</span>
       <span>Published for <a href="https://engineeringprotocolstack.com">The Engineering Protocol Stack</a></span>
     </div>
@@ -56,6 +56,7 @@ alt_lang_url: /es/tools/threadline/docs/
         <div class="docs-nav-title">Processing &amp; Routing</div>
         <ul class="docs-nav-list">
           <li><a href="#inbox">Inbox &amp; Process Mode</a></li>
+          <li><a href="#connectors">Connectors: Folder Sources</a></li>
           <li><a href="#decision-flow">The Book's Decision Flow</a></li>
           <li><a href="#calendar-handoff">Dated Work &amp; the Calendar</a></li>
           <li><a href="#matrix">The Eisenhower Matrix</a></li>
@@ -440,6 +441,49 @@ alt_lang_url: /es/tools/threadline/docs/
           </tbody>
         </table>
         <p>The goal, in the book's words: <em>"Inbox Zero — not as a daily obsession, but as a reliable state you return to regularly."</em> (<em>Process Organization</em>, Step Three.)</p>
+      </section>
+
+      <!-- SECTION: CONNECTORS -->
+      <section id="connectors" class="docs-section">
+        <h2>🔌 Connectors: Folder Sources</h2>
+        <p>A connector brings work into the <a href="#inbox">Inbox</a> from a source you already keep. The folder connector reads plain-text task lists and Markdown notes, so it suits Obsidian vaults and simple to-do files equally well. Threadline reads the files and never writes, moves, renames or deletes one.</p>
+
+        <h3 id="connectors-setup">Add a folder</h3>
+        <p>Open <strong>Settings → Connectors</strong> and choose <strong>Add folder</strong>, then pick the folder. Threadline reads the <code>.txt</code> and <code>.md</code> files at its top level. Subfolders are not read, and hidden files, files over 1&nbsp;MiB and files that are not UTF-8 are skipped. Tasks arrive in the Inbox marked <strong>Connector</strong>, ready for <a href="#inbox">Process mode</a>.</p>
+        <p>Each connector has an on/off switch, <strong>Sync now</strong> and a delete button. While the app runs it syncs by itself every 15 minutes. After an error it waits longer between tries, up to 4 hours. The screen shows <em>Last synced …</em>, or the error: <em>Threadline could not read this source. It will try again shortly.</em></p>
+
+        <h3 id="connectors-rules">What gets imported</h3>
+        <p>Each line is imported once, and the flow is one way. Editing a line in the file creates a new task. Deleting a line, or ticking it in the file, changes nothing in Threadline. The same line in two files gives two tasks. A line longer than 500 characters is cut for the title, and the full text is kept in the task's notes.</p>
+
+        <div class="services-grid">
+          <div class="service-card">
+            <h4>Plain text (.txt)</h4>
+            <p>Each non-empty line is a task. One leading <code>- </code>, <code>* </code>, <code>+ </code>, <code>1. </code> or <code>1) </code> and an open <code>[ ]</code> are removed. Lines marked <code>[x]</code> are done and skipped. Lines starting with <code>#</code> are comments and skipped.</p>
+          </div>
+          <div class="service-card">
+            <h4>Markdown (.md)</h4>
+            <p>Only list items can be tasks. Headings, paragraphs, quotes, code blocks, tables, horizontal rules, front matter and comments are never imported. If a file uses checkboxes, only open ones (<code>[ ]</code>, and <code>[/]</code> in progress) are imported, and plain bullets are treated as notes. <code>[x]</code> and <code>[-]</code> (cancelled) are skipped.</p>
+            <p>Basic formatting (bold, italic, code, links) is removed from the title. So is Obsidian Tasks metadata at the end of a line: 📅 ⏳ 🛫 ✅ ➕ ❌ 🔁 and the priority emoji. Dates are not read yet.</p>
+          </div>
+        </div>
+
+        <h3 id="connectors-examples">Two examples</h3>
+        <p>A Markdown meeting note that uses checkboxes:</p>
+<pre><code class="language-markdown"># Staff sync 26 Nov                          ← skipped: heading
+Attendees: Priya, Tomás                      ← skipped: paragraph
+- Budget looks fine for Q1                   ← skipped: this file has checkboxes, so bullets are notes
+- [ ] Share the capacity plan with Priya     ← imported
+- [ ] Ask Tomás to schedule the **game day** ← imported as "Ask Tomás to schedule the game day"
+- [x] Send the agenda                        ← skipped: done</code></pre>
+        <p>A plain-text list:</p>
+<pre><code class="language-text">Share the capacity plan with Priya           ← imported
+Ask Tomás to schedule the game day           ← imported
+# ideas for later                            ← skipped: comment</code></pre>
+
+        <div class="protocol-box amber">
+          <div class="protocol-box__title">One way, by design</div>
+          <p>Your files stay the source of truth for what you wrote, and Threadline's Inbox stays the place where you decide. Once a task is imported, process it in Threadline. Completing it there does not tick the line in your file.</p>
+        </div>
       </section>
 
       <!-- SECTION: DATED WORK & THE CALENDAR -->
@@ -873,7 +917,7 @@ alt_lang_url: /es/tools/threadline/docs/
       <!-- SECTION: SETTINGS REFERENCE -->
       <section id="settings" class="docs-section">
         <h2>⚙️ Settings &amp; Customization Reference</h2>
-        <p>Settings has ten tabs. Changes save automatically.</p>
+        <p>Settings has eleven tabs. Changes save automatically.</p>
 
         <div class="services-grid">
           <div class="service-card">
@@ -907,22 +951,26 @@ alt_lang_url: /es/tools/threadline/docs/
             <img src="{{ '/assets/images/threadline/docs/Threadline-Settings-tab-calendars.png' | relative_url }}" alt="Settings: Calendars tab">
           </div>
           <div class="service-card">
-            <h4>7. Insights</h4>
+            <h4>7. Connectors</h4>
+            <p>Folder sources that feed the Inbox on their own: add a folder, switch each connector on or off, sync now or delete it. See <a href="#connectors">Connectors: Folder Sources</a>.</p>
+          </div>
+          <div class="service-card">
+            <h4>8. Insights</h4>
             <p>The windows behind your numbers: how many days Stats looks back, and how many days ahead Scheduled lists calendar events.</p>
             <img src="{{ '/assets/images/threadline/docs/Threadline-Settings-tab-insights-Max.png' | relative_url }}" alt="Settings: Insights tab">
           </div>
           <div class="service-card">
-            <h4>8. Coach</h4>
+            <h4>9. Coach</h4>
             <p>AI coach provider, model, API key, local Ollama test, cloud consent, and your licence or trial status.</p>
             <img src="{{ '/assets/images/threadline/docs/Threadline-Settings-tab-coach-Max.png' | relative_url }}" alt="Settings: Coach tab">
           </div>
           <div class="service-card">
-            <h4>9. Data</h4>
+            <h4>10. Data</h4>
             <p>JSON export, backups, restore, pasting a list of tasks, trash retention, empty trash and the planning journal.</p>
             <img src="{{ '/assets/images/threadline/docs/Threadline-Settings-tab-data.png' | relative_url }}" alt="Settings: Data tab">
           </div>
           <div class="service-card">
-            <h4>10. About</h4>
+            <h4>11. About</h4>
             <p>Version, platform and edition, the licences and third-party notices, the privacy policy, and automatic update checks.</p>
             <img src="{{ '/assets/images/threadline/docs/Threadline-Settings-tab-about.png' | relative_url }}" alt="Settings: About tab">
           </div>
