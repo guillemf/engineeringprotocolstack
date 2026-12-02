@@ -95,6 +95,18 @@ en:
           Lightweight projects with next actions, and a dashboard of what you
           finished and where the work is piling up. Available in English,
           Spanish, and Catalan, with full keyboard operation.
+      - title: Bring in your notes
+        text: >-
+          Point Threadline at a folder of text and Markdown files, Obsidian
+          vaults included. Open tasks arrive in the inbox with their dates and
+          priority, and a heading suggests the project. It only reads; your
+          files are never changed.
+      - title: An AI coach (Pro)
+        text: >-
+          Optional, in Threadline Pro. The coach drafts your daily kick-off,
+          adds hints to the weekly review, and suggests how to process each
+          inbox item. It runs on a local model or on your own API key, and
+          nothing is applied until you confirm it.
     screenshots_title: A look at it
     # Same rules as the Trustline screenshots: the caption doubles as alt text,
     # so each one has to describe its image on its own. Every name and task shown
@@ -133,13 +145,71 @@ en:
       reads and never writes to, and GitHub: once a day to ask whether a newer
       version has been published, and, only when you press Install now, to
       download it. Neither request sends anything about you or your work, and
-      you can turn the daily check off. There is no telemetry of any kind, and the
+      you can turn the daily check off. Pro adds two more, and only when you use
+      them: Polar, which checks your licence key about every 14 days and
+      receives the key and a random device ID; and the AI provider you choose
+      for the coach. A local Ollama model keeps everything on your machine. A
+      cloud provider (Anthropic, OpenAI or Google, with your own key) receives
+      the day summary or the inbox item being processed, with the names of
+      known projects and people masked. There is no telemetry of any kind, and the
       logs never contain the titles or notes of your items. You can export every
       table to a single file at any time.
     download_title: Download
     download_intro: >-
-      Free, with no account and no email address required. Paid additions may
-      come later; what is here stays free.
+      Free, with no account and no email address required. The core stays free
+      throughout version 1.x; Threadline Pro adds an optional AI coach, compared
+      below.
+    plans_title: Free and Pro
+    plans_intro: >-
+      Pro adds the AI coach and nothing else. Nothing in the free version is
+      removed or limited.
+    plans:
+      - name: Free
+        price: €0, forever in 1.x
+        price_note: No account. The core stays free throughout version 1.x.
+        points:
+          - Capture from anywhere, with a global shortcut and the tray
+          - Process mode with the six dispositions
+          - The Matrix
+          - Plan your day, the daily kick-off and focus blocks
+          - Waiting for and follow-ups
+          - Daily, weekly and monthly reviews
+          - Projects and statistics
+          - >-
+            Folder connector for text and Markdown notes, Obsidian included:
+            reads Obsidian Tasks dates and priority, and headings suggest a
+            project
+          - Read-only calendar feeds
+          - Built-in rule-based suggestions
+          - Local database, backup, export and import
+          - English, Spanish and Catalan
+        cta_label: Download
+        cta_url: "#download"
+      - name: Pro
+        price: €7 per month or €70 per year
+        price_note: >-
+          14-day free trial, once. Cancel any time. Sold by Polar, our merchant
+          of record; taxes and the final price are shown at checkout.
+        highlight: true
+        points:
+          - Everything in Free
+          - >-
+            The daily kick-off and Plan your day written by your AI coach:
+            a suggested Big 3, an order and an intention
+          - Coach hints in the weekly review
+          - >-
+            Suggest (H): the coach proposes a disposition, quadrant, context and
+            project for an inbox item
+          - >-
+            Process with suggestions (Shift+P): suggestions prepared item by
+            item while you process the inbox (new in 1.4)
+          - >-
+            Your choice of model: a local model with Ollama, where nothing
+            leaves your computer, or your own Anthropic, OpenAI or Google key
+          - Nothing is applied until you confirm it
+        cta_note: Start the trial in the app, under Settings → Coach.
+        secondary_label: Buy Pro
+        secondary_url: https://buy.polar.sh/polar_cl_FdI1KVpQ1DoIq5qLTHliRtaU24vPuC3OLokMT1urKwD
     version_label: Version
     all_releases: All releases and release notes
     # See the note on the trustline keys: %count% is replaced with the total
@@ -393,6 +463,18 @@ es:
           Proyectos ligeros con siguientes acciones y un panel con lo que has
           terminado y dónde se acumula el trabajo. Disponible en inglés,
           español y catalán, y se maneja entera con el teclado.
+      - title: Trae tus notas
+        text: >-
+          Indica a Threadline una carpeta de archivos de texto y Markdown,
+          incluidos los de Obsidian. Las tareas abiertas llegan a la bandeja de
+          entrada con sus fechas y su prioridad, y un encabezado sugiere el
+          proyecto. Solo lee; tus archivos nunca se modifican.
+      - title: Un coach de IA (Pro)
+        text: >-
+          Opcional, en Threadline Pro. El coach redacta tu arranque del día,
+          añade pistas a la revisión semanal y sugiere cómo procesar cada
+          elemento de la bandeja de entrada. Funciona con un modelo local o con
+          tu propia clave de API, y nada se aplica hasta que lo confirmas.
     screenshots_title: Un vistazo
     # Las mismas capturas que en el locale `en`, con el pie traducido. El pie
     # se usa también como texto alternativo de la imagen.
@@ -431,14 +513,74 @@ es:
       GitHub: una vez al día, para preguntar si se ha publicado una versión más
       nueva, y solo cuando pulsas Instalar ahora, para descargarla. Ninguna de
       las dos peticiones envía nada sobre ti ni sobre tu trabajo, y puedes
-      desactivar la comprobación diaria. No hay telemetría de ningún tipo y los registros nunca
+      desactivar la comprobación diaria. Pro añade dos más, y solo cuando los
+      usas: Polar, que comprueba tu clave de licencia más o menos cada 14 días y
+      recibe la clave y un identificador aleatorio del dispositivo; y el
+      proveedor de IA que elijas para el coach. Un modelo local de Ollama lo
+      deja todo en tu ordenador. Un proveedor en la nube (Anthropic, OpenAI o
+      Google, con tu propia clave) recibe el resumen del día o el elemento de la
+      bandeja de entrada que estás procesando, con los nombres de los proyectos
+      y las personas conocidos enmascarados. No hay telemetría de ningún tipo y los registros nunca
       contienen los títulos ni las notas de tus elementos. Puedes exportar todas
       las tablas a un único archivo cuando quieras.
     download_title: Descargar
     download_intro: >-
-      Gratis, sin cuenta y sin necesidad de dar una dirección de correo. Puede
-      que más adelante haya funciones de pago; lo que hay aquí seguirá siendo
-      gratuito.
+      Gratis, sin cuenta y sin necesidad de dar una dirección de correo. El
+      núcleo seguirá siendo gratuito durante toda la versión 1.x; Threadline Pro
+      añade un coach de IA opcional, comparado más abajo.
+    plans_title: Gratis y Pro
+    plans_intro: >-
+      Pro añade el coach de IA y nada más. Nada de la versión gratuita se
+      elimina ni se limita.
+    plans:
+      - name: Gratis
+        price: 0 €, para siempre en la 1.x
+        price_note: Sin cuenta. El núcleo sigue siendo gratuito durante toda la versión 1.x.
+        points:
+          - Captura desde cualquier sitio, con un atajo global y la bandeja del sistema
+          - El modo Procesar con las seis decisiones
+          - La Matriz
+          - Planifica tu día, el arranque del día y los bloques de concentración
+          - Pendiente de otros y seguimientos
+          - Revisiones diarias, semanales y mensuales
+          - Proyectos y estadísticas
+          - >-
+            Conector de carpetas para notas de texto y Markdown, Obsidian
+            incluido: lee las fechas y la prioridad de Obsidian Tasks, y los
+            encabezados sugieren un proyecto
+          - Calendarios de solo lectura
+          - Sugerencias integradas basadas en reglas
+          - Base de datos local, copia de seguridad, exportación e importación
+          - Inglés, español y catalán
+        cta_label: Descargar
+        cta_url: "#descargar"
+      - name: Pro
+        price: 7 € al mes o 70 € al año
+        price_note: >-
+          Prueba gratuita de 14 días, una sola vez. Cancela cuando quieras. Lo
+          vende Polar, nuestro merchant of record; los impuestos y el precio
+          final se muestran al pagar.
+        highlight: true
+        points:
+          - Todo lo de Gratis
+          - >-
+            El arranque del día y Planifica tu día redactados por tu coach de
+            IA: unos Big 3 sugeridos, un orden y una intención
+          - Pistas del coach en la revisión semanal
+          - >-
+            Sugerir (H): el coach propone una decisión, un cuadrante, un
+            contexto y un proyecto para un elemento de la bandeja de entrada
+          - >-
+            Procesar con sugerencias (Mayús+P): las sugerencias se preparan
+            elemento a elemento mientras procesas la bandeja de entrada (nuevo
+            en la 1.4)
+          - >-
+            Tú eliges el modelo: un modelo local con Ollama, sin que nada salga
+            de tu ordenador, o tu propia clave de Anthropic, OpenAI o Google
+          - Nada se aplica hasta que lo confirmas
+        cta_note: Empieza la prueba en la aplicación, en Ajustes → Coach.
+        secondary_label: Comprar Pro
+        secondary_url: https://buy.polar.sh/polar_cl_FdI1KVpQ1DoIq5qLTHliRtaU24vPuC3OLokMT1urKwD
     version_label: Versión
     all_releases: Todas las versiones y notas de publicación
     downloads_count: "%count% descargas"

@@ -2,7 +2,7 @@
 layout: default
 title: "Guía de Usuario de Threadline y Documentación del Protocolo CPU"
 subtitle: "La capa CPU de The Engineering Protocol Stack"
-description: "Guía completa y referencia de Threadline v1.3.0: captura, decide, prioriza, planifica tu día y gestiona tu capacidad como líder de ingeniería."
+description: "Guía completa y referencia de Threadline v1.4.0: captura, decide, prioriza, planifica tu día y gestiona tu capacidad como líder de ingeniería."
 needs_tools: true
 permalink: /es/tools/threadline/docs/
 lang: es
@@ -12,7 +12,7 @@ alt_lang_url: /tools/threadline/docs/
 <div class="docs-wrap">
   <header class="docs-header">
     <div class="docs-meta">
-      <span class="badge">App v1.3.0</span>
+      <span class="badge">App v1.4.0</span>
       <span class="badge">Arquitectura de la capa CPU</span>
       <span>Publicado para <a href="https://engineeringprotocolstack.com">The Engineering Protocol Stack</a></span>
     </div>
@@ -58,6 +58,7 @@ alt_lang_url: /tools/threadline/docs/
         <ul class="docs-nav-list">
           <li><a href="#inbox">Entradas y modo de proceso</a></li>
           <li><a href="#connectors">Conectores: fuentes de carpeta</a></li>
+          <li><a href="#process-suggestions">Procesar con sugerencias</a></li>
           <li><a href="#decision-flow">El flujo de decisión del libro</a></li>
           <li><a href="#calendar-handoff">Trabajo con fecha y el calendario</a></li>
           <li><a href="#matrix">La Matriz de Eisenhower</a></li>
@@ -200,14 +201,14 @@ alt_lang_url: /tools/threadline/docs/
         <h3 id="command-palette">Paleta de comandos y búsqueda (<kbd>Cmd/Ctrl+K</kbd>)</h3>
         <p>Desde cualquier punto de la aplicación, <kbd>Cmd/Ctrl</kbd> + <kbd>K</kbd> abre la paleta. Hace dos cosas:</p>
         <ul>
-          <li><strong>Ocho comandos de navegación:</strong> Ir a Hoy, a las entradas, a la matriz, a siguiente, a en espera, a proyectos, a programado y a la papelera. Revisión, Estadísticas y Ajustes no están en la paleta; tienen los atajos <kbd>Cmd/Ctrl+R</kbd> y <kbd>Cmd/Ctrl+,</kbd>, y la barra lateral.</li>
+          <li><strong>Diez comandos de navegación:</strong> Ir a Hoy, a las entradas, a la matriz, a siguiente, a en espera, a proyectos, a programado, a la papelera, a Algún día y a estadísticas. Revisión y Ajustes no están en la paleta; tienen los atajos <kbd>Cmd/Ctrl+R</kbd> y <kbd>Cmd/Ctrl+,</kbd>, y la barra lateral. Si pulsas un atajo de navegación con la paleta abierta, la paleta se cierra.</li>
           <li><strong>Búsqueda de elementos:</strong> escribe para buscar en títulos y notas en cualquier estado salvo descartado, de modo que también se encuentran los elementos terminados, de referencia y los del calendario.</li>
         </ul>
         <p>Usa <kbd>↑</kbd> / <kbd>↓</kbd> para moverte, <kbd>Enter</kbd> para ejecutar la entrada resaltada y <kbd>Esc</kbd> para cerrar. Al elegir un elemento, la aplicación salta a la pantalla que lo contiene: Entradas, Matriz (para las tareas activas), En espera o Programado. Un elemento en el calendario abre un pequeño panel en el mismo lugar (consulta <a href="#calendar-handoff">Trabajo con fecha y el calendario</a>). Los elementos terminados y de referencia no tienen pantalla propia, así que la paleta simplemente se cierra.</p>
 
         <figure class="docs-figure">
           <img src="{{ '/assets/images/threadline/docs/Threadline-Command-palette-open.png' | relative_url }}" alt="Paleta de comandos abierta con los comandos de navegación">
-          <figcaption>La paleta de comandos: los ocho comandos de navegación, listos antes de que escribas.</figcaption>
+          <figcaption>La paleta de comandos: los comandos de navegación, listos antes de que escribas.</figcaption>
         </figure>
 
         <figure class="docs-figure">
@@ -347,7 +348,8 @@ alt_lang_url: /tools/threadline/docs/
           <p><em>"Processing is different from collecting. Collecting means capturing — getting things out of your head and into a trusted place. Processing means deciding what each item actually is and what should happen to it."</em></p>
         </div>
 
-        <p>La vista <strong>Entradas</strong> contiene todas las capturas sin procesar. Selecciona un elemento con <kbd>J</kbd> / <kbd>K</kbd> o con las teclas de flecha para verlo en el inspector, donde <kbd>Enter</kbd> (o el botón Editar) edita el título y las notas en el mismo lugar. Pulsa <kbd>P</kbd> desde cualquier punto de la aplicación para iniciar el <strong>modo de proceso</strong>.</p>
+        <p>La vista <strong>Entradas</strong> contiene todas las capturas sin procesar. Selecciona un elemento con <kbd>J</kbd> / <kbd>K</kbd> o con las teclas de flecha para verlo en el inspector, donde <kbd>Enter</kbd> (o el botón Editar) edita el título y las notas en el mismo lugar. Pulsa <kbd>P</kbd> desde cualquier punto de la aplicación para iniciar el <strong>modo de proceso</strong>. Con Pro y un coach de IA elegido, <kbd>Shift</kbd> + <kbd>P</kbd> lo inicia con sugerencias (consulta <a href="#process-suggestions">Procesar con sugerencias</a>).</p>
+        <p>Las tareas importadas de tus notas pueden mostrar tarjetas en la parte superior de Entradas que proponen archivarlas en un proyecto o crear un proyecto a partir del encabezado de la nota. Consulta <a href="#connectors-headings">Los encabezados sugieren un proyecto</a>.</p>
 
         <figure class="docs-figure">
           <img src="{{ '/assets/images/threadline/docs/Threadline-Inbox-list-Max.png' | relative_url }}" alt="Entradas de Threadline con la lista de capturas sin procesar">
@@ -392,6 +394,17 @@ alt_lang_url: /tools/threadline/docs/
           <li><strong>6. Descartar (<kbd>X</kbd>):</strong> no merece la pena hacerlo. Actúa al instante y mueve el elemento a la papelera.</li>
         </ul>
 
+        <p>Una tarea importada por un <a href="#connectors">conector de carpeta</a> muestra de dónde viene, por ejemplo <em>De payments.md › Payments migration</em>. Si la nota indicaba una prioridad o fechas, a continuación aparece una línea de pistas: <em>Prioridad máxima · Programada el 5 dic · Vence el 10 dic</em>. Consulta <a href="#connectors-metadata">Fechas y prioridad de Obsidian Tasks</a>.</p>
+
+        <h3 id="process-suggestions">Procesar con sugerencias (Pro)</h3>
+        <p>Con Pro (o la prueba) y un coach de IA elegido en Ajustes → Coach, el modo de proceso puede preguntar al coach qué hacer con un elemento. El coach propone; tú decides. No se aplica nada hasta que confirmas el formulario.</p>
+        <ul>
+          <li><strong>Sugerir (<kbd>H</kbd>):</strong> pregunta por el elemento que tienes en pantalla. El formulario de la disposición sugerida se abre ya relleno, con un motivo de una línea, y todos los campos siguen siendo editables. Para Referencia o Descartar, el foco pasa a ese botón y eres tú quien lo pulsa. Si la primera palabra de la tarea nombra uno de tus grupos de contexto, Sugerir elige ese contexto, pero solo cuando coincide exactamente un grupo. La coincidencia sigue las formas del inglés: «Call John…» da Calls, «Write the…» da Writing, y cuentan los plurales y las formas en -ing. En Free, Sugerir muestra una nota breve y no envía nada.</li>
+          <li><strong>Procesar con sugerencias (<kbd>Shift</kbd> + <kbd>P</kbd>):</strong> un segundo botón en la cabecera de Entradas. Inicia el modo de proceso y pregunta al coach por cada elemento a medida que llega, con un elemento de adelanto, así que la sugerencia suele estar lista cuando llegas a él. Una sugerencia lista abre su formulario ya relleno. Si ya has empezado otra acción con ese elemento, la sugerencia espera y la aplicación indica <em>Sugerencia lista, pulsa H</em>.</li>
+          <li><strong>Si el coach no responde:</strong> tras dos fallos seguidos, la sesión deja de preguntar y lo indica; <kbd>H</kbd> lo vuelve a intentar. El formulario Hacer sigue empezando con el contexto o el proyecto que el título deja claro.</li>
+          <li><strong>Tus datos:</strong> con un proveedor en la nube, la sesión pregunta una vez antes de enviar ningún elemento. Después, el título de cada elemento va a tu proveedor, con los nombres de personas, proyectos y contextos que Threadline ya conoce sustituidos por marcadores. Con un modelo local (Ollama), nada sale de tu ordenador y no hay pregunta.</li>
+        </ul>
+
         <h3 id="decision-flow">El flujo de decisión del libro, rama por rama</h3>
         <p>El libro da un único flujo para cada elemento de la bandeja de entrada (<em>Task Manager</em>, Processing; <em>Process Organization</em>, Step Three). El modo de proceso lo sigue de cerca, con algunas diferencias que conviene conocer:</p>
 
@@ -412,7 +425,7 @@ alt_lang_url: /tools/threadline/docs/
             <tr>
               <td><strong>Is it one action or more than one?</strong> <em>"If it requires several steps, it is a project"</em></td>
               <td>Crea el proyecto en <strong>Proyectos</strong>. En el formulario de Hacer puedes asociar el elemento a un proyecto existente; más tarde, <strong>Mover a proyecto</strong> en el menú del elemento hace lo mismo.</td>
-              <td><strong>Sin equivalente directo.</strong> El modo de proceso no puede crear un proyecto ni convertir un elemento en uno.</td>
+              <td><strong>Sin equivalente directo.</strong> El modo de proceso no puede crear un proyecto ni convertir un elemento en uno. En las tareas importadas de tus notas, el encabezado de la nota puede proponer un proyecto desde Entradas (consulta <a href="#connectors-headings">Los encabezados sugieren un proyecto</a>).</td>
             </tr>
             <tr>
               <td><strong>Can someone else do it?</strong> <em>"If yes, delegate it and add a brief reminder to follow up."</em></td>
@@ -447,11 +460,15 @@ alt_lang_url: /tools/threadline/docs/
       <!-- SECTION: CONNECTORS -->
       <section id="connectors" class="docs-section">
         <h2>🔌 Conectores: fuentes de carpeta</h2>
-        <p>Un conector lleva trabajo a las <a href="#inbox">Entradas</a> desde una fuente que ya mantienes. El conector de carpeta lee listas de tareas en texto plano y notas en Markdown, así que sirve igual para un vault de Obsidian que para un simple archivo de pendientes. Threadline lee los archivos y nunca escribe, mueve, renombra ni borra ninguno.</p>
+        <p>Un conector lleva trabajo a las <a href="#inbox">Entradas</a> desde una fuente que ya mantienes. El conector de carpeta lee listas de tareas en texto plano y notas en Markdown, así que sirve igual para un vault de Obsidian que para un simple archivo de pendientes. Threadline lee los archivos y nunca escribe, mueve, renombra ni borra ninguno. Los conectores forman parte de Free, incluidas las fechas, las pistas de prioridad y las propuestas de proyecto que se describen más abajo.</p>
 
         <h3 id="connectors-setup">Añadir una carpeta</h3>
         <p>Abre <strong>Ajustes → Conectores</strong>, elige <strong>Añadir carpeta</strong> y selecciona la carpeta. Threadline lee los archivos <code>.txt</code> y <code>.md</code> de su primer nivel. No lee las subcarpetas, y omite los archivos ocultos, los de más de 1&nbsp;MiB y los que no son UTF-8. Las tareas llegan a Entradas marcadas como <strong>Conector</strong>, listas para el <a href="#inbox">modo de proceso</a>.</p>
         <p>Cada conector tiene un interruptor de activación, <strong>Sincronizar ahora</strong> y un botón para eliminarlo. Mientras la app está abierta se sincroniza solo cada 15 minutos. Tras un error espera más entre intentos, hasta 4 horas. La pantalla muestra <em>Última sincronización: …</em> o el error: <em>Threadline no pudo leer esta fuente. Lo intentará de nuevo en breve.</em></p>
+        <figure class="docs-figure">
+          <img src="{{ '/assets/images/threadline/docs/Threadline-Settings-tab-connectors.png' | relative_url }}" alt="Ajustes, pestaña Conectores, con un conector de carpeta sincronizado y otro con un error de lectura">
+          <figcaption>Ajustes → Conectores: una carpeta sincronizada y otra que Threadline no pudo leer y volverá a intentar.</figcaption>
+        </figure>
 
         <h3 id="connectors-rules">Qué se importa</h3>
         <p>Cada línea se importa una sola vez, y el flujo es en un único sentido. Editar una línea en el archivo crea una tarea nueva. Borrar una línea, o marcarla como hecha en el archivo, no cambia nada en Threadline. La misma línea en dos archivos da dos tareas. Una línea de más de 500 caracteres se recorta para el título, y el texto completo se conserva en las notas de la tarea.</p>
@@ -464,9 +481,22 @@ alt_lang_url: /tools/threadline/docs/
           <div class="service-card">
             <h4>Markdown (.md)</h4>
             <p>Solo los elementos de lista pueden ser tareas. Los encabezados, párrafos, citas, bloques de código, tablas, líneas horizontales, el front matter y los comentarios nunca se importan. Si un archivo usa casillas, solo se importan las abiertas (<code>[ ]</code>, y <code>[/]</code> en curso) y las viñetas simples se tratan como notas. <code>[x]</code> y <code>[-]</code> (cancelada) se omiten.</p>
-            <p>El formato básico (negrita, cursiva, código, enlaces) se elimina del título. También los metadatos de Obsidian Tasks al final de la línea: 📅 ⏳ 🛫 ✅ ➕ ❌ 🔁 y los emojis de prioridad. Las fechas todavía no se leen.</p>
+            <p>El formato básico (negrita, cursiva, código, enlaces) se elimina del título. También los metadatos de Obsidian Tasks al final de la línea: 📅 ⏳ 🛫 ✅ ➕ ❌ 🔁 y los emojis de prioridad. Antes se leen las fechas y la prioridad; consulta más abajo.</p>
           </div>
         </div>
+
+        <h3 id="connectors-metadata">Fechas y prioridad de Obsidian Tasks</h3>
+        <p>Threadline lee parte de los metadatos de una tarea antes de quitarlos del título:</p>
+        <ul>
+          <li><strong>Fechas:</strong> 📅 fecha de vencimiento y ⏳ fecha programada, o las formas de Dataview <code>[due:: 2026-12-10]</code> y <code>[scheduled:: 2026-12-05]</code>. Una fecha no válida se ignora. 🛫 (fecha de inicio) se quita y se ignora.</li>
+          <li><strong>Prioridad:</strong> 🔺 máxima, ⏫ alta, 🔼 media, 🔽 baja y ⏬ mínima, o la forma de Dataview <code>[priority:: high]</code>.</li>
+        </ul>
+        <p>No se aplica nada hasta que confirmas un formulario en el <a href="#inbox">modo de proceso</a>, donde la tarea muestra su origen y una línea de pistas como <em>Prioridad máxima · Programada el 5 dic · Vence el 10 dic</em>.</p>
+        <ul>
+          <li><strong>Programar</strong> empieza en la fecha ⏳, o en la fecha 📅 si no hay ⏳.</li>
+          <li><strong>Hacer</strong> muestra la prioridad como pista junto al cuadrante, y el cuadrante empieza vacío para que lo elijas tú. Threadline nunca convierte la prioridad de una nota en un cuadrante: la urgencia y la importancia las decides tú.</li>
+        </ul>
+        <p>Los metadatos se leen una sola vez, al importar la tarea. Editar los metadatos de una tarea en la nota es editar la línea, así que la línea se vuelve a importar como una tarea nueva.</p>
 
         <h3 id="connectors-examples">Dos ejemplos</h3>
         <p>Una nota de reunión en Markdown que usa casillas:</p>
@@ -480,6 +510,18 @@ Attendees: Priya, Tomás                      ← omitida: párrafo
 <pre><code class="language-text">Share the capacity plan with Priya           ← importada
 Ask Tomás to schedule the game day           ← importada
 # ideas for later                            ← omitida: comentario</code></pre>
+
+        <h3 id="connectors-headings">Los encabezados sugieren un proyecto</h3>
+        <p>Una tarea importada recuerda el encabezado de nivel 1 (<code># Encabezado</code>) más cercano por encima de ella en la nota; los encabezados <code>##</code> y de niveles inferiores se ignoran. Entradas usa esos encabezados para mostrar tarjetas en la parte superior de la lista:</p>
+        <figure class="docs-figure">
+          <img src="{{ '/assets/images/threadline/docs/Threadline-Inbox-heading-project-offer.png' | relative_url }}" alt="Entradas con una tarjeta Make it a project para tres tareas bajo el encabezado Payments migration, sobre cinco elementos marcados como Connector">
+          <figcaption>Tres tareas comparten el encabezado «Payments migration», que no coincide con ningún proyecto, así que Entradas ofrece crearlo.</figcaption>
+        </figure>
+        <ul>
+          <li><strong>¿Añadir estas 3 tareas a Plan de contratación Q1?</strong> aparece cuando el encabezado coincide con el nombre de un proyecto activo. Se ignoran las mayúsculas, los acentos, el énfasis y los espacios. Al aceptar, las tareas se archivan en ese proyecto. Siguen en Entradas para que las proceses, y el formulario Hacer empieza con el proyecto ya elegido.</li>
+          <li><strong>¿Convertirlo en proyecto?</strong> aparece cuando dos o más tareas abiertas de Entradas comparten un encabezado que no coincide con ningún proyecto. <strong>Convertirlo en proyecto</strong> abre el formulario de nuevo proyecto con el nombre ya escrito y el resultado esperado vacío, para que lo escribas tú.</li>
+        </ul>
+        <p>Cada tarjeta enumera las tareas que abarca: las tres primeras y después <em>y N más</em>. <strong>Descartar</strong> y <strong>No es un proyecto</strong> ocultan la tarjeta para esas tareas; una tarea nueva que llegue después bajo el mismo encabezado puede hacerla volver. Los encabezados propios de las notas de reunión nunca generan <em>¿Convertirlo en proyecto?</em>: Acciones, Tareas, Pendientes, Notas, Próximos pasos, Seguimiento, sus equivalentes en inglés y catalán (Actions, Action items, To do, Agenda, Next steps, Follow-ups…).</p>
 
         <div class="protocol-box amber">
           <div class="protocol-box__title">En un solo sentido, por diseño</div>
@@ -874,6 +916,7 @@ Ask Tomás to schedule the game day           ← importada
           <li><strong>Revisión diaria:</strong> notas sobre las prioridades sin terminar y la línea de cierre.</li>
           <li><strong>Revisión semanal:</strong> una frase sobre cada uno de los seis primeros pasos.</li>
           <li><strong>Migración mensual:</strong> una sugerencia de liberar, reescribir o conservar una tarea que sigues moviendo.</li>
+          <li><strong>Modo de proceso:</strong> Sugerir (<kbd>H</kbd>) y Procesar con sugerencias (<kbd>Shift</kbd> + <kbd>P</kbd>) proponen qué hacer con un elemento de Entradas. Consulta <a href="#process-suggestions">Procesar con sugerencias</a>.</li>
           <li><strong>"¿Por qué está atascada?"</strong> en el diálogo Editar elemento de un elemento que sigue volviendo. Los contadores (antigüedad, movida a mañana, reprogramada) son gratuitos; el diagnóstico escrito forma parte de Pro.</li>
         </ul>
 
@@ -888,7 +931,7 @@ Ask Tomás to schedule the game day           ← importada
           <li><strong>Local (Ollama):</strong> <em>Probar conexión</em> comprueba que Ollama se ejecuta en tu ordenador y tiene el modelo. Nada sale de tu equipo.</li>
           <li><strong>Proveedores en la nube:</strong> usas tu propia clave de API. Se guarda en el llavero de tu sistema operativo y no se vuelve a mostrar. Si el sistema no tiene llavero, la clave dura solo hasta que cierras la aplicación.</li>
           <li><strong>Primero el consentimiento:</strong> antes de la primera petición a la nube, un diálogo enumera lo que se enviaría y lo que nunca se envía, y ofrece <em>Mostrar la petición exacta</em>. Eliges <strong>Enviar</strong> o <strong>Cancelar</strong>. <em>Ver qué se envió</em> muestra la última petición, y Ajustes → Coach te permite retirar el consentimiento.</li>
-          <li><strong>Qué se envía:</strong> los títulos, cuadrantes y estimaciones de los elementos activos; los títulos y fechas de los seguimientos que vencen; el tiempo libre, el tiempo de reuniones y las cifras de capacidad. <strong>Nunca se envía:</strong> tus notas; los nombres de proyectos, contextos y delegados; los títulos de los eventos del calendario.</li>
+          <li><strong>Qué se envía:</strong> los títulos, cuadrantes y estimaciones de los elementos activos; los títulos y fechas de los seguimientos que vencen; el tiempo libre, el tiempo de reuniones y las cifras de capacidad. <strong>Nunca se envía:</strong> tus notas; los nombres de proyectos, contextos y delegados; los títulos de los eventos del calendario. Las sugerencias del modo de proceso envían solo el título del elemento, con esos nombres sustituidos por marcadores, y el idioma de la app.</li>
         </ul>
 
         <figure class="docs-figure">
@@ -906,13 +949,15 @@ Ask Tomás to schedule the game day           ← importada
       <section id="editions" class="docs-section">
         <h2>🪪 Free, Pro y prueba</h2>
         <p>Threadline tiene dos ediciones, y una sola regla las separa: <strong>Pro es el coach de IA</strong>. Todo lo demás de esta guía forma parte de Free, incluidas todas las vías de captura, las revisiones, los feeds de calendario, enviar al calendario, la exportación y el diario de planificación. Free también conserva las sugerencias basadas en reglas.</p>
+        {% assign plans = site.data.tools.es.threadline.plans %}
+        {% include components/plan-comparison.html plans=plans page="/es/tools/threadline/" %}
         <ul>
           <li><strong>Free:</strong> la aplicación completa y las sugerencias basadas en reglas. No hace falta ninguna clave.</li>
           <li><strong>Prueba:</strong> desde Ajustes → Coach, <strong>Empezar prueba de 14 días</strong> activa el coach de IA durante 14 días. La barra lateral muestra <em>PRUEBA</em> con los días que quedan.</li>
           <li><strong>Pro:</strong> introduce una clave de licencia en Ajustes → Coach y elige <strong>Activar</strong>. La barra lateral muestra <em>PRO</em>. Threadline contacta con el servicio de licencias cuando activas y, después, aproximadamente cada 14 días, enviando la clave y un identificador de dispositivo aleatorio.</li>
           <li><strong>Si una licencia caduca,</strong> Pro sigue activo durante un breve periodo de gracia y después la aplicación vuelve a Free. Tus elementos, planes y revisiones nunca se tocan; solo se desactivan las sugerencias escritas por el modelo.</li>
         </ul>
-        <p>Esta guía no enumera precios ni enlaces de compra, porque pueden cambiar. Las condiciones de la licencia están en el acuerdo que aceptaste en el primer arranque.</p>
+        <p>La misma comparación, con precios, está en la <a href="{{ '/es/tools/threadline/#gratis-y-pro' | relative_url }}">página de Threadline</a>. Los precios pueden cambiar; el pago siempre muestra el vigente. Los términos de la licencia están en el acuerdo que aceptaste en el primer arranque.</p>
       </section>
 
       <!-- SECTION: SETTINGS REFERENCE -->
@@ -988,6 +1033,7 @@ Ask Tomás to schedule the game day           ← importada
         <h2>🔗 Feeds de calendario</h2>
         <p>Threadline lee tu calendario para que la capacidad sea honesta. Un feed es la dirección de un calendario publicado; Threadline lo descarga y nunca lo modifica. En Ajustes → Calendarios, ponle un nombre al feed, pega su dirección y elige un color. Funcionan el <em>Secret address in iCal format</em> de Google, el enlace <em>Publish a calendar</em> de Office 365 y el enlace <em>Public Calendar</em> de iCloud. Solo se aceptan direcciones <code>https://</code> y <code>webcal://</code>. <strong>Comprobar</strong> te dice si un feed es accesible.</p>
         <p>Los eventos aparecen en Hoy, en la capacidad del arranque del día, en el paso 4 de Planifica tu día (para avisar de solapamientos), en la vista Programado y en el paso 5 de la Revisión semanal. En Avanzado puedes fijar el intervalo de sincronización, cuántos días hacia atrás y hacia delante conservar y el tiempo máximo de descarga. Los feeds son opcionales; sin ninguno, la única acción de calendario es Enviar al calendario, de un solo sentido.</p>
+        <p>Algunos eventos recurrentes no se pueden expandir, por ejemplo una serie que se repite cada 30 minutos, a horas fijas del día o en una zona horaria desconocida. Si la última sincronización correcta de un feed omitió alguno, Ajustes → Calendarios muestra <em>N eventos recurrentes no se muestran</em> bajo ese feed. No aparece nada cuando se expandieron todas las series ni cuando el feed está desactivado.</p>
       </section>
 
       <!-- SECTION: DATA, BACKUP & IMPORT -->
@@ -1085,6 +1131,11 @@ Ask Tomás to schedule the game day           ← importada
               <td>En toda la aplicación</td>
             </tr>
             <tr>
+              <td><kbd>Shift</kbd> + <kbd>P</kbd></td>
+              <td>Iniciar el modo de proceso con sugerencias (Pro, con un coach de IA elegido)</td>
+              <td>En toda la aplicación</td>
+            </tr>
+            <tr>
               <td><kbd>N</kbd></td>
               <td>Abrir la barra de captura de la aplicación</td>
               <td>Ventana principal</td>
@@ -1162,6 +1213,11 @@ Ask Tomás to schedule the game day           ← importada
             <tr>
               <td><kbd>R</kbd>, <kbd>X</kbd></td>
               <td>Referencia, Descartar. Cada una actúa al instante</td>
+              <td>Modo de proceso</td>
+            </tr>
+            <tr>
+              <td><kbd>H</kbd></td>
+              <td>Sugerir: preguntar al coach por este elemento, o abrir una sugerencia que ya está lista</td>
               <td>Modo de proceso</td>
             </tr>
             <tr>
