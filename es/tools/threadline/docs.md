@@ -2,7 +2,7 @@
 layout: default
 title: "Guía de Usuario de Threadline y Documentación del Protocolo CPU"
 subtitle: "La capa CPU de The Engineering Protocol Stack"
-description: "Guía completa y referencia de Threadline v1.3.0: captura, decide, prioriza, planifica tu día y gestiona tu capacidad como líder de ingeniería."
+description: "Guía completa y referencia de Threadline v1.4.0: captura, decide, prioriza, planifica tu día y gestiona tu capacidad como líder de ingeniería."
 needs_tools: true
 permalink: /es/tools/threadline/docs/
 lang: es
@@ -12,7 +12,7 @@ alt_lang_url: /tools/threadline/docs/
 <div class="docs-wrap">
   <header class="docs-header">
     <div class="docs-meta">
-      <span class="badge">App v1.3.0</span>
+      <span class="badge">App v1.4.0</span>
       <span class="badge">Arquitectura de la capa CPU</span>
       <span>Publicado para <a href="https://engineeringprotocolstack.com">The Engineering Protocol Stack</a></span>
     </div>
