@@ -464,6 +464,10 @@ alt_lang_url: /es/tools/threadline/docs/
         <h3 id="connectors-setup">Add a folder</h3>
         <p>Open <strong>Settings → Connectors</strong> and choose <strong>Add folder</strong>, then pick the folder. Threadline reads the <code>.txt</code> and <code>.md</code> files at its top level. Subfolders are not read, and hidden files, files over 1&nbsp;MiB and files that are not UTF-8 are skipped. Tasks arrive in the Inbox marked <strong>Connector</strong>, ready for <a href="#inbox">Process mode</a>.</p>
         <p>Each connector has an on/off switch, <strong>Sync now</strong> and a delete button. While the app runs it syncs by itself every 15 minutes. After an error it waits longer between tries, up to 4 hours. The screen shows <em>Last synced …</em>, or the error: <em>Threadline could not read this source. It will try again shortly.</em></p>
+        <figure class="docs-figure">
+          <img src="{{ '/assets/images/threadline/docs/Threadline-Settings-tab-connectors.png' | relative_url }}" alt="Settings, Connectors tab, with one folder connector synced and one showing a read error">
+          <figcaption>Settings → Connectors: one folder synced, and one that Threadline could not read, which it will try again later.</figcaption>
+        </figure>
 
         <h3 id="connectors-rules">What gets imported</h3>
         <p>Each line is imported once, and the flow is one way. Editing a line in the file creates a new task. Deleting a line, or ticking it in the file, changes nothing in Threadline. The same line in two files gives two tasks. A line longer than 500 characters is cut for the title, and the full text is kept in the task's notes.</p>
@@ -508,6 +512,10 @@ Ask Tomás to schedule the game day           ← imported
 
         <h3 id="connectors-headings">Headings suggest a project</h3>
         <p>An imported task remembers the nearest level-1 heading (<code># Heading</code>) above it in the note; <code>##</code> and deeper headings are ignored. The Inbox uses those headings to show cards at the top of the list:</p>
+        <figure class="docs-figure">
+          <img src="{{ '/assets/images/threadline/docs/Threadline-Inbox-heading-project-offer.png' | relative_url }}" alt="Inbox with a Make it a project card for three tasks under the heading Payments migration, above five items marked Connector">
+          <figcaption>Three tasks share the heading “Payments migration”, which matches no project, so the Inbox offers to make it one.</figcaption>
+        </figure>
         <ul>
           <li><strong>Add these 3 tasks to Q1 hiring plan?</strong> appears when the heading matches the name of an active project. Case, accents, emphasis and spacing are ignored. Accepting files the tasks under that project. They stay in the Inbox for you to process, and the Do form starts with the project already picked.</li>
           <li><strong>Make it a project?</strong> appears when two or more open Inbox tasks share a heading that matches no project. <strong>Make it a project</strong> opens the new-project form with the name filled in and the outcome left for you to write.</li>

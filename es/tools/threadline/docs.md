@@ -465,6 +465,10 @@ alt_lang_url: /tools/threadline/docs/
         <h3 id="connectors-setup">Añadir una carpeta</h3>
         <p>Abre <strong>Ajustes → Conectores</strong>, elige <strong>Añadir carpeta</strong> y selecciona la carpeta. Threadline lee los archivos <code>.txt</code> y <code>.md</code> de su primer nivel. No lee las subcarpetas, y omite los archivos ocultos, los de más de 1&nbsp;MiB y los que no son UTF-8. Las tareas llegan a Entradas marcadas como <strong>Conector</strong>, listas para el <a href="#inbox">modo de proceso</a>.</p>
         <p>Cada conector tiene un interruptor de activación, <strong>Sincronizar ahora</strong> y un botón para eliminarlo. Mientras la app está abierta se sincroniza solo cada 15 minutos. Tras un error espera más entre intentos, hasta 4 horas. La pantalla muestra <em>Última sincronización: …</em> o el error: <em>Threadline no pudo leer esta fuente. Lo intentará de nuevo en breve.</em></p>
+        <figure class="docs-figure">
+          <img src="{{ '/assets/images/threadline/docs/Threadline-Settings-tab-connectors.png' | relative_url }}" alt="Ajustes, pestaña Conectores, con un conector de carpeta sincronizado y otro con un error de lectura">
+          <figcaption>Ajustes → Conectores: una carpeta sincronizada y otra que Threadline no pudo leer y volverá a intentar.</figcaption>
+        </figure>
 
         <h3 id="connectors-rules">Qué se importa</h3>
         <p>Cada línea se importa una sola vez, y el flujo es en un único sentido. Editar una línea en el archivo crea una tarea nueva. Borrar una línea, o marcarla como hecha en el archivo, no cambia nada en Threadline. La misma línea en dos archivos da dos tareas. Una línea de más de 500 caracteres se recorta para el título, y el texto completo se conserva en las notas de la tarea.</p>
@@ -509,6 +513,10 @@ Ask Tomás to schedule the game day           ← importada
 
         <h3 id="connectors-headings">Los encabezados sugieren un proyecto</h3>
         <p>Una tarea importada recuerda el encabezado de nivel 1 (<code># Encabezado</code>) más cercano por encima de ella en la nota; los encabezados <code>##</code> y de niveles inferiores se ignoran. Entradas usa esos encabezados para mostrar tarjetas en la parte superior de la lista:</p>
+        <figure class="docs-figure">
+          <img src="{{ '/assets/images/threadline/docs/Threadline-Inbox-heading-project-offer.png' | relative_url }}" alt="Entradas con una tarjeta Make it a project para tres tareas bajo el encabezado Payments migration, sobre cinco elementos marcados como Connector">
+          <figcaption>Tres tareas comparten el encabezado «Payments migration», que no coincide con ningún proyecto, así que Entradas ofrece crearlo.</figcaption>
+        </figure>
         <ul>
           <li><strong>¿Añadir estas 3 tareas a Plan de contratación Q1?</strong> aparece cuando el encabezado coincide con el nombre de un proyecto activo. Se ignoran las mayúsculas, los acentos, el énfasis y los espacios. Al aceptar, las tareas se archivan en ese proyecto. Siguen en Entradas para que las proceses, y el formulario Hacer empieza con el proyecto ya elegido.</li>
           <li><strong>¿Convertirlo en proyecto?</strong> aparece cuando dos o más tareas abiertas de Entradas comparten un encabezado que no coincide con ningún proyecto. <strong>Convertirlo en proyecto</strong> abre el formulario de nuevo proyecto con el nombre ya escrito y el resultado esperado vacío, para que lo escribas tú.</li>
