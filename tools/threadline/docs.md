@@ -2,7 +2,7 @@
 layout: default
 title: "Threadline User Guide & CPU Protocol Documentation"
 subtitle: "The CPU Layer of The Engineering Protocol Stack"
-description: "Comprehensive guide and reference for Threadline v1.4.0 — capture, decide, prioritize, plan your day, and manage your capacity as an engineering leader."
+description: "Comprehensive guide and reference for Threadline v1.4.1 — capture, decide, prioritize, plan your day, and manage your capacity as an engineering leader."
 needs_tools: true
 permalink: /tools/threadline/docs/
 lang: en
@@ -12,7 +12,7 @@ alt_lang_url: /es/tools/threadline/docs/
 <div class="docs-wrap">
   <header class="docs-header">
     <div class="docs-meta">
-      <span class="badge">App v1.4.0</span>
+      <span class="badge">App v1.4.1</span>
       <span class="badge">CPU Layer Architecture</span>
       <span>Published for <a href="https://engineeringprotocolstack.com">The Engineering Protocol Stack</a></span>
     </div>
@@ -1033,6 +1033,7 @@ Ask Tomás to schedule the game day           ← imported
         <p>Threadline reads your calendar so that capacity is honest. A feed is a published calendar address; Threadline fetches it and never changes it. In Settings → Calendars, give the feed a name, paste its address and choose a color. Google's <em>Secret address in iCal format</em>, Office 365's <em>Publish a calendar</em> link and iCloud's <em>Public Calendar</em> link all work. Only <code>https://</code> and <code>webcal://</code> addresses are accepted. <strong>Check</strong> tells you whether a feed is reachable.</p>
         <p>The events appear in Today, the Daily Kick-Off capacity, step 4 of Plan Your Day (to warn about overlaps), the Scheduled view and step 5 of the Weekly Review. Under Advanced you can set the sync interval, how many days behind and ahead to keep, and the fetch timeout. Feeds are optional; with none, the only calendar action is the one-way Send to calendar.</p>
         <p>Some recurring events cannot be expanded, for example a series that repeats every 30 minutes, at set hours of the day, or in an unknown time zone. When a feed's last successful sync skipped any, Settings → Calendars shows <em>N recurring events not shown</em> under that feed. Nothing shows when every series was expanded, or when the feed is off.</p>
+        <p><strong>Sync now</strong>, next to Check, syncs every enabled feed straight away and announces <em>Calendars synced</em>; the button reads <em>Syncing…</em> and cannot be pressed again until it finishes. A feed also syncs as soon as you add it. A manual sync restarts the automatic interval, so a feed's server is not asked twice in a row.</p>
       </section>
 
       <!-- SECTION: DATA, BACKUP & IMPORT -->
@@ -1042,6 +1043,7 @@ Ask Tomás to schedule the game day           ← imported
         <ul>
           <li><strong>Export as JSON</strong> writes your data to a file you choose.</li>
           <li><strong>Backups:</strong> <em>Do a Backup Now</em>, a backup folder of your choice, a frequency (every 30 days by default, checked when the app starts and while it runs) and a mode: <em>Snapshot (history)</em>, a new file each time that keeps the last 12, or <em>Single file</em>, overwritten each time.</li>
+          <li><strong>Before an update changes the database,</strong> Threadline saves a copy next to it, named after the app version and the schema it holds (for example <code>threadline.db.bak-1.4.1-m0026</code>). A copy is never overwritten, and the five newest are kept. If the update fails, the copy is restored on its own.</li>
           <li><strong>Restore from an export:</strong> <em>Import backup</em> reads an export and shows its date, app version and row count. <strong>Replace my data</strong> replaces everything, after saving a backup of your current data first. The path of that backup is shown when it is done.</li>
           <li><strong>Paste a list of tasks:</strong> one task per line, then <em>Add to inbox</em>. The app reports how many it added and how many it skipped.</li>
           <li><strong>Trash retention</strong> and <strong>Empty trash</strong>, described under <a href="#trash">Trash &amp; Recovery</a>.</li>

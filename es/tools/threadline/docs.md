@@ -2,7 +2,7 @@
 layout: default
 title: "Guía de Usuario de Threadline y Documentación del Protocolo CPU"
 subtitle: "La capa CPU de The Engineering Protocol Stack"
-description: "Guía completa y referencia de Threadline v1.4.0: captura, decide, prioriza, planifica tu día y gestiona tu capacidad como líder de ingeniería."
+description: "Guía completa y referencia de Threadline v1.4.1: captura, decide, prioriza, planifica tu día y gestiona tu capacidad como líder de ingeniería."
 needs_tools: true
 permalink: /es/tools/threadline/docs/
 lang: es
@@ -12,7 +12,7 @@ alt_lang_url: /tools/threadline/docs/
 <div class="docs-wrap">
   <header class="docs-header">
     <div class="docs-meta">
-      <span class="badge">App v1.4.0</span>
+      <span class="badge">App v1.4.1</span>
       <span class="badge">Arquitectura de la capa CPU</span>
       <span>Publicado para <a href="https://engineeringprotocolstack.com">The Engineering Protocol Stack</a></span>
     </div>
@@ -1034,6 +1034,7 @@ Ask Tomás to schedule the game day           ← importada
         <p>Threadline lee tu calendario para que la capacidad sea honesta. Un feed es la dirección de un calendario publicado; Threadline lo descarga y nunca lo modifica. En Ajustes → Calendarios, ponle un nombre al feed, pega su dirección y elige un color. Funcionan el <em>Secret address in iCal format</em> de Google, el enlace <em>Publish a calendar</em> de Office 365 y el enlace <em>Public Calendar</em> de iCloud. Solo se aceptan direcciones <code>https://</code> y <code>webcal://</code>. <strong>Comprobar</strong> te dice si un feed es accesible.</p>
         <p>Los eventos aparecen en Hoy, en la capacidad del arranque del día, en el paso 4 de Planifica tu día (para avisar de solapamientos), en la vista Programado y en el paso 5 de la Revisión semanal. En Avanzado puedes fijar el intervalo de sincronización, cuántos días hacia atrás y hacia delante conservar y el tiempo máximo de descarga. Los feeds son opcionales; sin ninguno, la única acción de calendario es Enviar al calendario, de un solo sentido.</p>
         <p>Algunos eventos recurrentes no se pueden expandir, por ejemplo una serie que se repite cada 30 minutos, a horas fijas del día o en una zona horaria desconocida. Si la última sincronización correcta de un feed omitió alguno, Ajustes → Calendarios muestra <em>N eventos recurrentes no se muestran</em> bajo ese feed. No aparece nada cuando se expandieron todas las series ni cuando el feed está desactivado.</p>
+        <p><strong>Sincronizar ahora</strong>, junto a Comprobar, sincroniza al momento todos los calendarios activos y anuncia <em>Calendarios sincronizados</em>; mientras tanto el botón muestra <em>Sincronizando…</em> y no se puede volver a pulsar. Un calendario también se sincroniza en cuanto lo añades. Una sincronización manual reinicia el intervalo automático, así que el servidor del calendario no recibe dos peticiones seguidas.</p>
       </section>
 
       <!-- SECTION: DATA, BACKUP & IMPORT -->
@@ -1043,6 +1044,7 @@ Ask Tomás to schedule the game day           ← importada
         <ul>
           <li><strong>Exportar como JSON</strong> escribe tus datos en un archivo que eliges.</li>
           <li><strong>Copias de seguridad:</strong> <em>Hacer una copia ahora</em>, una carpeta de copias a tu elección, una frecuencia (cada 30 días por defecto, comprobada al iniciar la aplicación y mientras funciona) y un modo: <em>Instantánea (historial)</em>, un archivo nuevo cada vez que conserva los últimos 12, o <em>Archivo único</em>, sobrescrito cada vez.</li>
+          <li><strong>Antes de que una actualización cambie la base de datos,</strong> Threadline guarda una copia junto a ella, con el nombre de la versión de la aplicación y del esquema que contiene (por ejemplo <code>threadline.db.bak-1.4.1-m0026</code>). Una copia nunca se sobrescribe y se conservan las cinco más recientes. Si la actualización falla, la copia se restaura sola.</li>
           <li><strong>Restaurar desde una exportación:</strong> <em>Importar copia</em> lee una exportación y muestra su fecha, la versión de la aplicación y el número de filas. <strong>Sustituir mis datos</strong> lo reemplaza todo, tras guardar antes una copia de tus datos actuales. La ruta de esa copia se muestra cuando termina.</li>
           <li><strong>Pega una lista de tareas:</strong> una tarea por línea y después <em>Añadir a la bandeja</em>. La aplicación informa de cuántas añadió y cuántas omitió.</li>
           <li><strong>Retención de la papelera</strong> y <strong>Vaciar papelera</strong>, descritos en <a href="#trash">Papelera y recuperación</a>.</li>
