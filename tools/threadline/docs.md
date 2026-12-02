@@ -948,14 +948,15 @@ Ask Tomás to schedule the game day           ← imported
       <section id="editions" class="docs-section">
         <h2>🪪 Free, Pro &amp; Trial</h2>
         <p>Threadline has two editions, and one rule separates them: <strong>Pro is the AI Coach</strong>. Everything else in this guide is part of Free, including every capture path, the reviews, calendar feeds, send to calendar, export and the planning journal. Free also keeps the rule-based suggestions.</p>
-        <p>In practice: the folder connector, its Obsidian date and priority hints, the project offers from note headings, calendar feeds and the notice about recurring events not shown are all <strong>Free</strong>. Suggest (<kbd>H</kbd>), Process with suggestions (<kbd>Shift</kbd> + <kbd>P</kbd>), the context Suggest picks from a task's first word, and the coach-written text in the Daily Kick-Off, Plan Your Day and the reviews are <strong>Pro</strong>.</p>
+        {% assign plans = site.data.tools.en.threadline.plans %}
+        {% include components/plan-comparison.html plans=plans page="/tools/threadline/" %}
         <ul>
           <li><strong>Free:</strong> the full app and the rule-based suggestions. No key is needed.</li>
           <li><strong>Trial:</strong> from Settings → Coach, <strong>Start 14-day trial</strong> turns the AI Coach on for 14 days. The sidebar shows <em>TRIAL</em> with the days left.</li>
           <li><strong>Pro:</strong> enter a licence key in Settings → Coach and choose <strong>Activate</strong>. The sidebar shows <em>PRO</em>. Threadline contacts the licence service when you activate and about every 14 days after, sending the key and a random device identifier.</li>
           <li><strong>If a licence lapses,</strong> Pro stays on through a short grace period, then the app returns to Free. Your items, plans and reviews are never touched; only the model-written suggestions turn off.</li>
         </ul>
-        <p>This guide does not list prices or purchase links, because they can change. The licence terms are in the agreement you accepted on first run.</p>
+        <p>The same comparison, with prices, is on the <a href="{{ '/tools/threadline/#free-and-pro' | relative_url }}">Threadline page</a>. Prices can change; checkout always shows the current one. The licence terms are in the agreement you accepted on first run.</p>
       </section>
 
       <!-- SECTION: SETTINGS REFERENCE -->

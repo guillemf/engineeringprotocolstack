@@ -6,7 +6,8 @@
   highlight (accent border), cta_label + cta_url (button), cta_note (plain text
   when the action happens outside the site), secondary_label + secondary_url.
   URLs starting with "#" or "http" are used as given; anything else goes
-  through relative_url.
+  through relative_url. Pass page="/tools/x/" when the cards appear on another
+  page, so "#anchor" links point back to that page's section.
 {% endcomment %}
 <div class="services-grid">
   {% for plan in include.plans %}
@@ -23,7 +24,7 @@
     <p>
       {% if plan.cta_url %}
       {% assign first = plan.cta_url | slice: 0 %}
-      {% if first == "#" or plan.cta_url contains "://" %}{% assign href = plan.cta_url %}{% else %}{% assign href = plan.cta_url | relative_url %}{% endif %}
+      {% if first == "#" and include.page %}{% assign href = include.page | relative_url | append: plan.cta_url %}{% elsif first == "#" or plan.cta_url contains "://" %}{% assign href = plan.cta_url %}{% else %}{% assign href = plan.cta_url | relative_url %}{% endif %}
       <a class="btn btn-primary" href="{{ href }}">{{ plan.cta_label }}</a>
       {% endif %}
       {% if plan.secondary_url %}

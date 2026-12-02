@@ -949,14 +949,15 @@ Ask Tomás to schedule the game day           ← importada
       <section id="editions" class="docs-section">
         <h2>🪪 Free, Pro y prueba</h2>
         <p>Threadline tiene dos ediciones, y una sola regla las separa: <strong>Pro es el coach de IA</strong>. Todo lo demás de esta guía forma parte de Free, incluidas todas las vías de captura, las revisiones, los feeds de calendario, enviar al calendario, la exportación y el diario de planificación. Free también conserva las sugerencias basadas en reglas.</p>
-        <p>En la práctica: el conector de carpeta, sus pistas de fechas y prioridad de Obsidian, las propuestas de proyecto a partir de los encabezados de las notas, los feeds de calendario y el aviso de eventos recurrentes que no se muestran son <strong>Free</strong>. Sugerir (<kbd>H</kbd>), Procesar con sugerencias (<kbd>Shift</kbd> + <kbd>P</kbd>), el contexto que Sugerir elige a partir de la primera palabra de una tarea y los textos que escribe el coach en el arranque del día, Planifica tu día y las revisiones son <strong>Pro</strong>.</p>
+        {% assign plans = site.data.tools.es.threadline.plans %}
+        {% include components/plan-comparison.html plans=plans page="/es/tools/threadline/" %}
         <ul>
           <li><strong>Free:</strong> la aplicación completa y las sugerencias basadas en reglas. No hace falta ninguna clave.</li>
           <li><strong>Prueba:</strong> desde Ajustes → Coach, <strong>Empezar prueba de 14 días</strong> activa el coach de IA durante 14 días. La barra lateral muestra <em>PRUEBA</em> con los días que quedan.</li>
           <li><strong>Pro:</strong> introduce una clave de licencia en Ajustes → Coach y elige <strong>Activar</strong>. La barra lateral muestra <em>PRO</em>. Threadline contacta con el servicio de licencias cuando activas y, después, aproximadamente cada 14 días, enviando la clave y un identificador de dispositivo aleatorio.</li>
           <li><strong>Si una licencia caduca,</strong> Pro sigue activo durante un breve periodo de gracia y después la aplicación vuelve a Free. Tus elementos, planes y revisiones nunca se tocan; solo se desactivan las sugerencias escritas por el modelo.</li>
         </ul>
-        <p>Esta guía no enumera precios ni enlaces de compra, porque pueden cambiar. Las condiciones de la licencia están en el acuerdo que aceptaste en el primer arranque.</p>
+        <p>La misma comparación, con precios, está en la <a href="{{ '/es/tools/threadline/#gratis-y-pro' | relative_url }}">página de Threadline</a>. Los precios pueden cambiar; el pago siempre muestra el vigente. Los términos de la licencia están en el acuerdo que aceptaste en el primer arranque.</p>
       </section>
 
       <!-- SECTION: SETTINGS REFERENCE -->
