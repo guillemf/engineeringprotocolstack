@@ -57,6 +57,7 @@ alt_lang_url: /es/tools/threadline/docs/
         <ul class="docs-nav-list">
           <li><a href="#inbox">Inbox &amp; Process Mode</a></li>
           <li><a href="#connectors">Connectors: Folder Sources</a></li>
+          <li><a href="#process-suggestions">Process with Suggestions</a></li>
           <li><a href="#decision-flow">The Book's Decision Flow</a></li>
           <li><a href="#calendar-handoff">Dated Work &amp; the Calendar</a></li>
           <li><a href="#matrix">The Eisenhower Matrix</a></li>
@@ -199,14 +200,14 @@ alt_lang_url: /es/tools/threadline/docs/
         <h3 id="command-palette">Command Palette &amp; Search (<kbd>Cmd/Ctrl+K</kbd>)</h3>
         <p>From anywhere in the app, <kbd>Cmd/Ctrl</kbd> + <kbd>K</kbd> opens the palette. It does two things:</p>
         <ul>
-          <li><strong>Eight navigation commands:</strong> Go to Today, Inbox, Matrix, Next, Waiting, Projects, Scheduled and Trash. Review, Stats and Settings are not in the palette; they have the shortcuts <kbd>Cmd/Ctrl+R</kbd> and <kbd>Cmd/Ctrl+,</kbd>, and the sidebar.</li>
+          <li><strong>Ten navigation commands:</strong> Go to Today, Inbox, Matrix, Next, Waiting, Projects, Scheduled, Trash, Someday and Stats. Review and Settings are not in the palette; they have the shortcuts <kbd>Cmd/Ctrl+R</kbd> and <kbd>Cmd/Ctrl+,</kbd>, and the sidebar. A navigation shortcut pressed while the palette is open closes it.</li>
           <li><strong>Item search:</strong> type to search titles and notes in every status except dropped, so finished, reference and calendared items are found too.</li>
         </ul>
         <p>Use <kbd>↑</kbd> / <kbd>↓</kbd> to move, <kbd>Enter</kbd> to run the highlighted entry and <kbd>Esc</kbd> to close. Choosing an item jumps to the screen that holds it: Inbox, Matrix (for active tasks), Waiting or Scheduled. A calendared item opens a small panel in place (see <a href="#calendar-handoff">Dated Work &amp; the Calendar</a>). Finished and reference items have no screen of their own, so the palette simply closes.</p>
 
         <figure class="docs-figure">
           <img src="{{ '/assets/images/threadline/docs/Threadline-Command-palette-open.png' | relative_url }}" alt="Command Palette open with the navigation commands">
-          <figcaption>Command Palette: the eight navigation commands, ready before you type.</figcaption>
+          <figcaption>Command Palette: the navigation commands, ready before you type.</figcaption>
         </figure>
 
         <figure class="docs-figure">
@@ -346,7 +347,8 @@ alt_lang_url: /es/tools/threadline/docs/
           <p><em>"Processing is different from collecting. Collecting means capturing — getting things out of your head and into a trusted place. Processing means deciding what each item actually is and what should happen to it."</em></p>
         </div>
 
-        <p>The <strong>Inbox</strong> holds every unprocessed capture. Select an item with <kbd>J</kbd> / <kbd>K</kbd> or the arrow keys to see it in the inspector, where <kbd>Enter</kbd> (or the Edit button) edits the title and notes in place. Press <kbd>P</kbd> from anywhere in the app to start <strong>Process mode</strong>.</p>
+        <p>The <strong>Inbox</strong> holds every unprocessed capture. Select an item with <kbd>J</kbd> / <kbd>K</kbd> or the arrow keys to see it in the inspector, where <kbd>Enter</kbd> (or the Edit button) edits the title and notes in place. Press <kbd>P</kbd> from anywhere in the app to start <strong>Process mode</strong>. With Pro and an AI coach chosen, <kbd>Shift</kbd> + <kbd>P</kbd> starts it with suggestions (see <a href="#process-suggestions">Process with Suggestions</a>).</p>
+        <p>Tasks imported from your notes can bring cards to the top of the Inbox that offer to file them under a project, or to make a project from the note's heading. See <a href="#connectors-headings">Headings suggest a project</a>.</p>
 
         <figure class="docs-figure">
           <img src="{{ '/assets/images/threadline/docs/Threadline-Inbox-list-Max.png' | relative_url }}" alt="Threadline Inbox listing unprocessed captures">
@@ -391,6 +393,17 @@ alt_lang_url: /es/tools/threadline/docs/
           <li><strong>6. Drop (<kbd>X</kbd>):</strong> not worth doing. It acts at once and moves the item to the Trash.</li>
         </ul>
 
+        <p>A task imported by a <a href="#connectors">folder connector</a> shows where it came from, for example <em>From payments.md › Payments migration</em>. When the note gave a priority or dates, a hint line follows: <em>Highest priority · Scheduled 5 Dec · Due 10 Dec</em>. See <a href="#connectors-metadata">Dates and priority from Obsidian Tasks</a>.</p>
+
+        <h3 id="process-suggestions">Process with Suggestions (Pro)</h3>
+        <p>With Pro (or the trial) and an AI coach chosen in Settings → Coach, Process mode can ask the coach how to handle an item. The coach proposes; you decide. Nothing is applied until you confirm the form.</p>
+        <ul>
+          <li><strong>Suggest (<kbd>H</kbd>):</strong> asks about the item on screen. The suggested disposition's form opens pre-filled with a one-line reason, and every field stays editable. For Reference or Drop, focus moves to that button and you press it yourself. When the task's first word names one of your context groups ("Call John…" gives Calls, "Write the…" gives Writing; plurals and -ing forms count), Suggest picks that context, but only when exactly one group matches. On Free, Suggest shows a short note and sends nothing.</li>
+          <li><strong>Process with suggestions (<kbd>Shift</kbd> + <kbd>P</kbd>):</strong> a second button in the Inbox header. It starts Process mode and asks the coach about each item as it comes up, one item ahead, so the suggestion is usually ready when you reach it. A ready suggestion opens its form pre-filled. If you have already started another action on that item, the suggestion waits and the app says <em>Suggestion ready, press H</em>.</li>
+          <li><strong>When the coach does not answer:</strong> after two failures in a row the session stops asking and says so; <kbd>H</kbd> tries again. The Do form still starts with the context or project the title makes clear.</li>
+          <li><strong>Your data:</strong> with a cloud provider, the session asks once before it sends any item. Each item's title then goes to your provider, with the names of people, projects and contexts Threadline already knows replaced by placeholders. With a local model (Ollama), nothing leaves your computer and there is no question.</li>
+        </ul>
+
         <h3 id="decision-flow">The Book's Decision Flow, Branch by Branch</h3>
         <p>The book gives one flow for every inbox item (<em>Task Manager</em>, Processing; <em>Process Organization</em>, Step Three). Process mode follows it closely, with a few differences worth knowing:</p>
 
@@ -411,7 +424,7 @@ alt_lang_url: /es/tools/threadline/docs/
             <tr>
               <td><strong>Is it one action or more than one?</strong> <em>"If it requires several steps, it is a project"</em></td>
               <td>Create the project in <strong>Projects</strong>. In the Do form you can attach the item to an existing project; later, <strong>Move to project</strong> in the item menu does the same.</td>
-              <td><strong>No direct equivalent.</strong> Process mode cannot create a project or turn an item into one.</td>
+              <td><strong>No direct equivalent.</strong> Process mode cannot create a project or turn an item into one. For tasks imported from your notes, the note's heading can offer a project from the Inbox (see <a href="#connectors-headings">Headings suggest a project</a>).</td>
             </tr>
             <tr>
               <td><strong>Can someone else do it?</strong> <em>"If yes, delegate it and add a brief reminder to follow up."</em></td>
@@ -446,7 +459,7 @@ alt_lang_url: /es/tools/threadline/docs/
       <!-- SECTION: CONNECTORS -->
       <section id="connectors" class="docs-section">
         <h2>🔌 Connectors: Folder Sources</h2>
-        <p>A connector brings work into the <a href="#inbox">Inbox</a> from a source you already keep. The folder connector reads plain-text task lists and Markdown notes, so it suits Obsidian vaults and simple to-do files equally well. Threadline reads the files and never writes, moves, renames or deletes one.</p>
+        <p>A connector brings work into the <a href="#inbox">Inbox</a> from a source you already keep. The folder connector reads plain-text task lists and Markdown notes, so it suits Obsidian vaults and simple to-do files equally well. Threadline reads the files and never writes, moves, renames or deletes one. Connectors are part of Free, including the dates, priority hints and project offers described below.</p>
 
         <h3 id="connectors-setup">Add a folder</h3>
         <p>Open <strong>Settings → Connectors</strong> and choose <strong>Add folder</strong>, then pick the folder. Threadline reads the <code>.txt</code> and <code>.md</code> files at its top level. Subfolders are not read, and hidden files, files over 1&nbsp;MiB and files that are not UTF-8 are skipped. Tasks arrive in the Inbox marked <strong>Connector</strong>, ready for <a href="#inbox">Process mode</a>.</p>
@@ -463,9 +476,22 @@ alt_lang_url: /es/tools/threadline/docs/
           <div class="service-card">
             <h4>Markdown (.md)</h4>
             <p>Only list items can be tasks. Headings, paragraphs, quotes, code blocks, tables, horizontal rules, front matter and comments are never imported. If a file uses checkboxes, only open ones (<code>[ ]</code>, and <code>[/]</code> in progress) are imported, and plain bullets are treated as notes. <code>[x]</code> and <code>[-]</code> (cancelled) are skipped.</p>
-            <p>Basic formatting (bold, italic, code, links) is removed from the title. So is Obsidian Tasks metadata at the end of a line: 📅 ⏳ 🛫 ✅ ➕ ❌ 🔁 and the priority emoji. Dates are not read yet.</p>
+            <p>Basic formatting (bold, italic, code, links) is removed from the title. So is Obsidian Tasks metadata at the end of a line: 📅 ⏳ 🛫 ✅ ➕ ❌ 🔁 and the priority emoji. Dates and priority are read first; see below.</p>
           </div>
         </div>
+
+        <h3 id="connectors-metadata">Dates and priority from Obsidian Tasks</h3>
+        <p>Threadline reads part of a task's metadata before it removes it from the title:</p>
+        <ul>
+          <li><strong>Dates:</strong> 📅 due date and ⏳ scheduled date, or the Dataview forms <code>[due:: 2026-12-10]</code> and <code>[scheduled:: 2026-12-05]</code>. A date that is not valid is ignored. 🛫 start date is removed and ignored.</li>
+          <li><strong>Priority:</strong> 🔺 highest, ⏫ high, 🔼 medium, 🔽 low and ⏬ lowest, or the Dataview form <code>[priority:: high]</code>.</li>
+        </ul>
+        <p>Nothing is applied until you confirm a form in <a href="#inbox">Process mode</a>, where the task shows its origin and a hint line such as <em>Highest priority · Scheduled 5 Dec · Due 10 Dec</em>.</p>
+        <ul>
+          <li><strong>Schedule</strong> starts on the ⏳ date, or on the 📅 date when there is no ⏳.</li>
+          <li><strong>Do</strong> shows the priority as a hint next to the quadrant, and the quadrant starts empty so that you choose it. Threadline never maps a note's priority to a quadrant: urgency and importance remain your call.</li>
+        </ul>
+        <p>Metadata is read once, when the task is imported. Editing a task's metadata in the note is an edit to the line, so the line is imported again as a new task.</p>
 
         <h3 id="connectors-examples">Two examples</h3>
         <p>A Markdown meeting note that uses checkboxes:</p>
@@ -479,6 +505,14 @@ Attendees: Priya, Tomás                      ← skipped: paragraph
 <pre><code class="language-text">Share the capacity plan with Priya           ← imported
 Ask Tomás to schedule the game day           ← imported
 # ideas for later                            ← skipped: comment</code></pre>
+
+        <h3 id="connectors-headings">Headings suggest a project</h3>
+        <p>An imported task remembers the nearest level-1 heading (<code># Heading</code>) above it in the note; <code>##</code> and deeper headings are ignored. The Inbox uses those headings to show cards at the top of the list:</p>
+        <ul>
+          <li><strong>Add these 3 tasks to Q1 hiring plan?</strong> appears when the heading matches the name of an active project. Case, accents, emphasis and spacing are ignored. Accepting files the tasks under that project. They stay in the Inbox for you to process, and the Do form starts with the project already picked.</li>
+          <li><strong>Make it a project?</strong> appears when two or more open Inbox tasks share a heading that matches no project. <strong>Make it a project</strong> opens the new-project form with the name filled in and the outcome left for you to write.</li>
+        </ul>
+        <p>Each card lists the tasks it covers: the first three, then <em>and N more</em>. <strong>Dismiss</strong> and <strong>Not a project</strong> hide the card for those tasks; a new task that arrives later under the same heading can bring it back. Meeting-note headings never produce <em>Make it a project?</em>: Actions, Action items, Tasks, To do, Agenda, Notes, Next steps, Follow-ups, and their Spanish and Catalan forms.</p>
 
         <div class="protocol-box amber">
           <div class="protocol-box__title">One way, by design</div>
@@ -873,6 +907,7 @@ Ask Tomás to schedule the game day           ← imported
           <li><strong>Daily Review:</strong> notes on unfinished priorities and the closing line.</li>
           <li><strong>Weekly Review:</strong> a sentence on each of the first six steps.</li>
           <li><strong>Monthly Migration:</strong> a suggestion to release, rewrite or keep a task you keep moving.</li>
+          <li><strong>Process mode:</strong> Suggest (<kbd>H</kbd>) and Process with suggestions (<kbd>Shift</kbd> + <kbd>P</kbd>) propose how to handle an Inbox item. See <a href="#process-suggestions">Process with Suggestions</a>.</li>
           <li><strong>"Why is this stuck?"</strong> in the Edit dialog of an item that keeps coming back. The counters (age, moved to tomorrow, rescheduled) are free; the written diagnosis is part of Pro.</li>
         </ul>
 
@@ -887,7 +922,7 @@ Ask Tomás to schedule the game day           ← imported
           <li><strong>Local (Ollama):</strong> <em>Test connection</em> checks that Ollama runs on your computer and has the model. Nothing leaves your machine.</li>
           <li><strong>Cloud providers:</strong> you use your own API key. It is stored in your operating system's keychain and never shown again. If the system has no keychain, the key lasts only until you quit the app.</li>
           <li><strong>Consent first:</strong> before the first cloud request, a dialog lists what would be sent and what never is, and offers <em>Show the exact request</em>. You choose <strong>Send</strong> or <strong>Cancel</strong>. <em>View what was sent</em> shows the last request, and Settings → Coach lets you withdraw consent.</li>
-          <li><strong>What is sent:</strong> titles, quadrants and estimates of active items; titles and dates of follow-ups due; free time, meeting time and capacity figures. <strong>Never sent:</strong> your notes; project, context and delegate names; calendar event titles.</li>
+          <li><strong>What is sent:</strong> titles, quadrants and estimates of active items; titles and dates of follow-ups due; free time, meeting time and capacity figures. <strong>Never sent:</strong> your notes; project, context and delegate names; calendar event titles. Process mode suggestions send only the item's title, with those names replaced by placeholders, and the app's language.</li>
         </ul>
 
         <figure class="docs-figure">
@@ -905,6 +940,7 @@ Ask Tomás to schedule the game day           ← imported
       <section id="editions" class="docs-section">
         <h2>🪪 Free, Pro &amp; Trial</h2>
         <p>Threadline has two editions, and one rule separates them: <strong>Pro is the AI Coach</strong>. Everything else in this guide is part of Free, including every capture path, the reviews, calendar feeds, send to calendar, export and the planning journal. Free also keeps the rule-based suggestions.</p>
+        <p>In practice: the folder connector, its Obsidian date and priority hints, the project offers from note headings, calendar feeds and the notice about recurring events not shown are all <strong>Free</strong>. Suggest (<kbd>H</kbd>), Process with suggestions (<kbd>Shift</kbd> + <kbd>P</kbd>), the context Suggest picks from a task's first word, and the coach-written text in the Daily Kick-Off, Plan Your Day and the reviews are <strong>Pro</strong>.</p>
         <ul>
           <li><strong>Free:</strong> the full app and the rule-based suggestions. No key is needed.</li>
           <li><strong>Trial:</strong> from Settings → Coach, <strong>Start 14-day trial</strong> turns the AI Coach on for 14 days. The sidebar shows <em>TRIAL</em> with the days left.</li>
@@ -987,6 +1023,7 @@ Ask Tomás to schedule the game day           ← imported
         <h2>🔗 Calendar Feeds</h2>
         <p>Threadline reads your calendar so that capacity is honest. A feed is a published calendar address; Threadline fetches it and never changes it. In Settings → Calendars, give the feed a name, paste its address and choose a color. Google's <em>Secret address in iCal format</em>, Office 365's <em>Publish a calendar</em> link and iCloud's <em>Public Calendar</em> link all work. Only <code>https://</code> and <code>webcal://</code> addresses are accepted. <strong>Check</strong> tells you whether a feed is reachable.</p>
         <p>The events appear in Today, the Daily Kick-Off capacity, step 4 of Plan Your Day (to warn about overlaps), the Scheduled view and step 5 of the Weekly Review. Under Advanced you can set the sync interval, how many days behind and ahead to keep, and the fetch timeout. Feeds are optional; with none, the only calendar action is the one-way Send to calendar.</p>
+        <p>Some recurring events cannot be expanded, for example a series that repeats every 30 minutes, at set hours of the day, or in an unknown time zone. When a feed's last successful sync skipped any, Settings → Calendars shows <em>N recurring events not shown</em> under that feed. Nothing shows when every series was expanded, or when the feed is off.</p>
       </section>
 
       <!-- SECTION: DATA, BACKUP & IMPORT -->
@@ -1084,6 +1121,11 @@ Ask Tomás to schedule the game day           ← imported
               <td>App-wide</td>
             </tr>
             <tr>
+              <td><kbd>Shift</kbd> + <kbd>P</kbd></td>
+              <td>Start Process mode with suggestions (Pro, with an AI coach chosen)</td>
+              <td>App-wide</td>
+            </tr>
+            <tr>
               <td><kbd>N</kbd></td>
               <td>Open the in-app capture bar</td>
               <td>Main window</td>
@@ -1161,6 +1203,11 @@ Ask Tomás to schedule the game day           ← imported
             <tr>
               <td><kbd>R</kbd>, <kbd>X</kbd></td>
               <td>Reference, Drop. Each acts at once</td>
+              <td>Process mode</td>
+            </tr>
+            <tr>
+              <td><kbd>H</kbd></td>
+              <td>Suggest: ask the coach about this item, or open a suggestion that is ready</td>
               <td>Process mode</td>
             </tr>
             <tr>
