@@ -32,6 +32,12 @@ alt_lang_url: /es/tools/threadline/
   <p><a class="btn btn--primary" href="{{ '/tools/threadline/docs/' | relative_url }}">Explore Threadline Documentation &rarr;</a></p>
 </div>
 
+## {{ t.plans_title }}
+
+{{ t.plans_intro }}
+
+{% include components/plan-comparison.html plans=t.plans %}
+
 {% if t.screenshots.size > 0 %}
 ## {{ t.screenshots_title }}
 

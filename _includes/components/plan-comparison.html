@@ -1,0 +1,35 @@
+{% comment %}
+  Side-by-side plan cards (two columns, stacked on narrow screens by
+  .services-grid's own media query). All copy and prices come from _data:
+    {% include components/plan-comparison.html plans=t.plans %}
+  Each plan: name, price, price_note, points[], and optionally
+  highlight (accent border), cta_label + cta_url (button), cta_note (plain text
+  when the action happens outside the site), secondary_label + secondary_url.
+  URLs starting with "#" or "http" are used as given; anything else goes
+  through relative_url.
+{% endcomment %}
+<div class="services-grid">
+  {% for plan in include.plans %}
+  <div class="service-card"{% if plan.highlight %} style="border-left: 4px solid var(--cyan);"{% endif %}>
+    <h3>{{ plan.name }}</h3>
+    <p><strong>{{ plan.price }}</strong></p>
+    {% if plan.price_note %}<p>{{ plan.price_note }}</p>{% endif %}
+    <ul>
+      {% for point in plan.points %}
+      <li>{{ point }}</li>
+      {% endfor %}
+    </ul>
+    {% if plan.cta_note %}<p><strong>{{ plan.cta_note }}</strong></p>{% endif %}
+    <p>
+      {% if plan.cta_url %}
+      {% assign first = plan.cta_url | slice: 0 %}
+      {% if first == "#" or plan.cta_url contains "://" %}{% assign href = plan.cta_url %}{% else %}{% assign href = plan.cta_url | relative_url %}{% endif %}
+      <a class="btn btn-primary" href="{{ href }}">{{ plan.cta_label }}</a>
+      {% endif %}
+      {% if plan.secondary_url %}
+      <a class="btn btn-outline" href="{{ plan.secondary_url }}" target="_blank" rel="noopener">{{ plan.secondary_label }}</a>
+      {% endif %}
+    </p>
+  </div>
+  {% endfor %}
+</div>
