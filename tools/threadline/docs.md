@@ -56,7 +56,7 @@ alt_lang_url: /es/tools/threadline/docs/
         <div class="docs-nav-title">Processing &amp; Routing</div>
         <ul class="docs-nav-list">
           <li><a href="#inbox">Inbox &amp; Process Mode</a></li>
-          <li><a href="#connectors">Connectors: Folder Sources</a></li>
+          <li><a href="#connectors">Connectors: Folders &amp; Mail</a></li>
           <li><a href="#process-suggestions">Process with Suggestions</a></li>
           <li><a href="#decision-flow">The Book's Decision Flow</a></li>
           <li><a href="#calendar-handoff">Dated Work &amp; the Calendar</a></li>
@@ -143,7 +143,7 @@ alt_lang_url: /es/tools/threadline/docs/
       <!-- SECTION: FIRST RUN & ONBOARDING -->
       <section id="first-run" class="docs-section">
         <h2>🚀 First Run &amp; Onboarding</h2>
-        <p>Threadline is <strong>local-first</strong>. There is no account, no sign-in and no telemetry. Your items, notes, plans and reviews live in a SQLite file on your computer. The app reaches the network only for the features you turn on: update checks, calendar feeds, the AI coach and licence checks. The full list is in the privacy policy under Settings → About.</p>
+        <p>Threadline is <strong>local-first</strong>. There is no account, no sign-in and no telemetry. Your items, notes, plans and reviews live in a SQLite file on your computer. The app reaches the network only for the features you turn on: update checks, calendar feeds, mail folders you add, the AI coach and licence checks. The full list is in the privacy policy under Settings → About.</p>
 
         <figure class="docs-figure">
           <img src="{{ '/assets/images/threadline/docs/Threadline-Legal-eula-Max.png' | relative_url }}" alt="Threadline licence agreement shown on first run">
@@ -458,7 +458,7 @@ alt_lang_url: /es/tools/threadline/docs/
 
       <!-- SECTION: CONNECTORS -->
       <section id="connectors" class="docs-section">
-        <h2>🔌 Connectors: Folder Sources</h2>
+        <h2>🔌 Connectors: Folders &amp; Mail</h2>
         <p>A connector brings work into the <a href="#inbox">Inbox</a> from a source you already keep. The folder connector reads plain-text task lists and Markdown notes, so it suits Obsidian vaults and simple to-do files equally well. Threadline reads the files and never writes, moves, renames or deletes one. Connectors are part of Free, including the dates, priority hints and project offers described below.</p>
 
         <h3 id="connectors-setup">Add a folder</h3>
@@ -521,6 +521,31 @@ Ask Tomás to schedule the game day           ← imported
           <li><strong>Make it a project?</strong> appears when two or more open Inbox tasks share a heading that matches no project. <strong>Make it a project</strong> opens the new-project form with the name filled in and the outcome left for you to write.</li>
         </ul>
         <p>Each card lists the tasks it covers: the first three, then <em>and N more</em>. <strong>Dismiss</strong> and <strong>Not a project</strong> hide the card for those tasks; a new task that arrives later under the same heading can bring it back. Meeting-note headings never produce <em>Make it a project?</em>: Actions, Action items, Tasks, To do, Agenda, Notes, Next steps, Follow-ups, and their Spanish and Catalan forms.</p>
+
+
+        <h3 id="connectors-mail">Mail folder (IMAP)</h3>
+        <p>A connector can also read one mail folder, for example a folder where you drop messages that need an answer. It is read-only: Threadline opens the folder without changing it, and never marks a message as read, moves it or deletes it.</p>
+        <p>Open <strong>Settings → Connectors</strong>, choose <strong>Add mail folder</strong> and fill in:</p>
+        <ul>
+          <li><strong>Server</strong> and <strong>Port</strong> (993 by default).</li>
+          <li><strong>Username</strong> and <strong>App password</strong>. Use an app password, not your main password.</li>
+          <li><strong>Folder name</strong>, <em>Threadline</em> by default.</li>
+        </ul>
+        <p><strong>Test and add</strong> signs in first and saves the connector only if that works. Threadline connects only to the server you typed, only over a secure connection (IMAPS). It refuses plain IMAP and STARTTLS, and checks the server's certificate against your operating system's trust store. The app password is kept in your system keychain, is never written to logs and is deleted when you remove the connector.</p>
+        <p>The connector syncs every 15 minutes, or when you press <strong>Sync now</strong>. Each sync reads the newest 50 messages and skips any it already has, matched by Message-ID. Each message becomes an Inbox item marked <strong>Connector</strong>:</p>
+        <ul>
+          <li>The subject becomes the title.</li>
+          <li>The notes hold the sender, the date and an excerpt of up to 1,000 characters.</li>
+          <li>Attachments are ignored.</li>
+          <li>The cleaned message text, up to 8,000 characters, is stored on your computer with the item, so the <a href="#coach-email">coach can read it</a> if you allow that. Items imported before this version have no stored text.</li>
+        </ul>
+
+        <h4 id="connectors-mail-gmail">Gmail</h4>
+        <ol>
+          <li>Turn on 2-Step Verification for your Google account, then create an app password in <strong>Google Account → Security → App passwords</strong>.</li>
+          <li>In Gmail settings, make sure <strong>Show in IMAP</strong> is on for the label you will use.</li>
+          <li>In Threadline use server <code>imap.gmail.com</code>, port <code>993</code>, your full address as username and the app password. Gmail labels act as folders: type the label name as the folder name.</li>
+        </ol>
 
         <div class="protocol-box amber">
           <div class="protocol-box__title">One way, by design</div>
@@ -942,6 +967,14 @@ Ask Tomás to schedule the game day           ← imported
           <img src="{{ '/assets/images/threadline/docs/Threadline-Settings-tab-coach-Max.png' | relative_url }}" alt="Settings: Coach tab with provider, model, key and licence cards">
           <figcaption>Settings → Coach: provider, model, key, consent and licence status.</figcaption>
         </figure>
+
+        <h3 id="coach-email">Email text and Summarise (Ollama only)</h3>
+        <p>Items that come from a <a href="#connectors-mail">mail folder</a> can be read by the coach, with one condition: the model must be local. In Settings → Coach, <strong>Let the local model read my email text</strong> is off by default and works only with Ollama. With a cloud provider the switch is disabled, and the message text is never sent to one.</p>
+        <ul>
+          <li><strong>Summarise (Pro):</strong> appears on a mail item whose text is at least 200 characters. The coach proposes a summary. <strong>Add to notes</strong> writes <em>Summary (coach): …</em> at the top of the item's notes. <strong>Dismiss</strong> changes nothing.</li>
+          <li><strong>Suggest:</strong> in Process mode, <kbd>H</kbd> may use the message text when it asks the coach how to handle the item.</li>
+        </ul>
+        <p>The text goes to Ollama on your computer and nowhere else. Items imported before the text was stored have none to read.</p>
       </section>
 
       <!-- SECTION: EDITIONS -->
@@ -997,7 +1030,7 @@ Ask Tomás to schedule the game day           ← imported
           </div>
           <div class="service-card">
             <h4>7. Connectors</h4>
-            <p>Folder sources that feed the Inbox on their own: add a folder, switch each connector on or off, sync now or delete it. See <a href="#connectors">Connectors: Folder Sources</a>.</p>
+            <p>Folder and mail sources that feed the Inbox on their own: add a folder or a mail folder, switch each connector on or off, sync now or delete it. See <a href="#connectors">Connectors: Folders &amp; Mail</a>.</p>
           </div>
           <div class="service-card">
             <h4>8. Insights</h4>
