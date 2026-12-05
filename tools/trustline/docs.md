@@ -40,6 +40,7 @@ alt_lang_url: /es/tools/trustline/docs/
           <li><a href="#sessions">Sessions &amp; Action Items</a></li>
           <li><a href="#replies">Checking for Replies</a></li>
           <li><a href="#exports">Exports &amp; Email</a></li>
+          <li><a href="#onboarding">Onboarding</a></li>
         </ul>
       </div>
 
@@ -188,7 +189,7 @@ alt_lang_url: /es/tools/trustline/docs/
             <tr>
               <td><strong>A deliberate onboarding path</strong></td>
               <td>Indirect only: a weekly <a href="#direct-reports">cadence</a> for a new joiner, the <em>Career development</em> slot for the 30/60/90 conversations, working agreements as the written "how we work", and the career path as the answer to "what does good look like here".</td>
-              <td>The onboarding plan itself. Trustline has no onboarding module; the 30/60/90 plan from Chapter 9 remains a document you keep.</td>
+              <td>The onboarding plan itself. The <a href="#onboarding">onboarding module</a>: the Chapter 9 plan with its 30/60/90 checkpoints, kept per joiner, with the emails it calls for and a written continuation recommendation at the end.</td>
             </tr>
             <tr>
               <td><strong>Visible growth</strong></td>
@@ -497,6 +498,42 @@ Your message here.
 
         <h3>Exporting the career path and a team page</h3>
         <p>The career path exports as Markdown or PDF from its own <strong>Export</strong> menu (see <a href="#career-export">Career path</a>), and a team's shared side exports as one Markdown file (see <a href="#team-page">Team page export</a>).</p>
+      </section>
+
+      <!-- SECTION: ONBOARDING -->
+      <section id="onboarding" class="docs-section">
+        <h2>🧵 Onboarding</h2>
+        <div class="protocol-box">
+          <div class="protocol-box__title">📖 Book Reference: Chapter 9 — Onboarding</div>
+          <p>Chapter 9 describes a plan in phases (pre-boarding, preparation, orientation, guided contributions, independence) with check-ins at 30, 60 and 90 days. Trustline turns that plan into a record you keep for each joiner, and sends the emails it calls for only when you press send.</p>
+        </div>
+
+        <h3>The library folder and templates</h3>
+        <p>Plans come from templates you own. In <strong>Preferences → Onboarding</strong>, choose a <em>library folder</em>. If you choose an empty folder, Trustline writes the shipped Engineer template to <code>templates/engineer.md</code> there; a folder that already has content is left alone, and an existing file is never overwritten. Every <code>.md</code> file directly inside <code>templates/</code> is a template. The rest of the folder is yours: the files that steps point at. Keep the folder in Git or a synced drive if you want it versioned; Trustline reads it as it is on disk and makes no network request for it. An optional <em>Base URL</em> lets large files go as links instead of attachments.</p>
+        <p>A template is a Markdown file with a short header (<code>name</code>, <code>family</code>, <code>roles</code>) and one line per step: a day offset (negative for before the start date), a role, a type (<em>do</em>, <em>delegate</em>, <em>schedule</em> or <em>checkpoint</em>) and a title. Optional lines under a step refine it:</p>
+        <ul>
+          <li><code>files:</code> lists documents from the library to send with the step, as paths inside the library folder. Paths that leave it are rejected.</li>
+          <li><code>question:</code> adds a question to a checkpoint, to bring to the 1:1.</li>
+          <li><code>shared: joiner</code> marks the step as one the joiner is shown in their own message.</li>
+          <li><code>tiers:</code> limits a step to junior, mid or senior joiners.</li>
+        </ul>
+        <p>A mistake in a template is reported with its line, and never hides the valid templates beside it.</p>
+
+        <h3>Starting an onboarding</h3>
+        <p>An onboarding is created for a joiner, new or an existing report, using the template whose family matches their career-path group, or one you choose. You assign a person to each role in the template (manager, buddy, HR, IT and the joiner). Steps store a day offset rather than a date, so changing the start date moves every pending step; a step you have finished keeps its completion date. A date that would land on a weekend moves to the nearest workday, and a date you set by hand is kept as you chose it.</p>
+
+        <h3>Messages to the joiner and the roles</h3>
+        <p>Trustline writes the plan, the upcoming steps and the step files as emails to the joiner and to each role. Every message opens in a preview you can read and copy; nothing is sent until you press send, and it goes through your own <a href="#preferences-email">email relay</a>. Files travel as attachments up to 7 MB in total; beyond that, or when you prefer, a step links to the file through the Base URL, and if neither is possible Trustline names the file instead of dropping it silently. The joiner's message contains only the steps you marked <code>shared: joiner</code>. Requests addressed to HR or IT, such as accounts and equipment, go through those roles by email in the same way.</p>
+
+        <h3>Checkpoints on the one-to-one</h3>
+        <p>When a one-to-one falls on a checkpoint, the session page shows a checkpoint panel with the questions from the template and a box for your <strong>private notes</strong>. Notes stay on the onboarding. They are never written into the session's agenda, never sent in an agenda email and never included in a session export. <strong>Add questions to agenda</strong> copies the checkpoint's questions into the agenda as ordinary topics, skipping any already there. The panel is read-only once the one-to-one is closed or skipped, or the onboarding is no longer active.</p>
+        <p>If a one-to-one slips, move it to a new date, or skip it when it will not happen at all; the panel follows the new date, and a skipped session keeps only the checkpoint notes already made on it.</p>
+
+        <h3>The continuation recommendation</h3>
+        <p>At the end of the probation period, you record a recommendation: <em>Continue</em> or <em>End</em>, with your reasoning in writing. From it you can create a continuation report, and this is the only place checkpoint notes appear. Save it as Markdown or PDF, or email it to addresses you type; it is never sent to the joiner. The report is your own written assessment. It is not a legal document and does not replace your HR process. A saved report is an ordinary file on your device, so keep or delete it as you would any other private file.</p>
+
+        <h3>Privacy of onboarding data</h3>
+        <p>An onboarding is stored in <code>onboardings.json</code> in your <a href="#privacy">data folder</a>, unencrypted like the rest of Trustline's data. It holds the names and email addresses of the joiner, HR, IT, the buddy and any other people you assign, the plan and its steps, your private checkpoint notes, and your recommendation with its reasoning. Backups and whole-data exports include that file. The library folder is not part of them: it is your own folder, versioned by you.</p>
       </section>
 
       <!-- SECTION: CAREER PATH -->
@@ -1005,6 +1042,8 @@ Your message here.
           <li><code>positions.json</code>, <code>groups.json</code>, and <code>career-path-layout.json</code>: the career path (these live in the shared folder if you set one).</li>
           <li><code>teams.json</code> and <code>team-interactions.json</code>, plus a <code>teams/&lt;id&gt;/</code> folder for each team holding <code>working-agreements.md</code>, <code>health-checks.json</code>, <code>experiments.json</code>, and <code>scoreboard.json</code>.</li>
           <li><code>trash.json</code>: reports waiting out their thirty days.</li>
+          <li><code>onboardings.json</code>: your <a href="#onboarding">onboardings</a>. It holds the joiner's, HR's, IT's, the buddy's and other assigned people's names and email addresses, the plan and its steps, your private checkpoint notes, and your continuation recommendation with its reasoning, unencrypted like the other files. Reports you save from it are ordinary files wherever you put them.</li>
+          <li>The onboarding library folder you choose in <a href="#onboarding">Preferences → Onboarding</a>: templates and the files steps point at. It lives where you put it, not in the data folder, and backups do not copy it.</li>
           <li><code>trustline.log</code>: a small diagnostics log. It records file locations and record identifiers, never names or anything you wrote: every quoted span is replaced before it is written. When it passes 1 MiB it is renamed to <code>trustline.log.1</code> at the next launch, replacing any earlier one, so it holds roughly two megabytes at most. It never leaves your machine; you can open it, or send it to someone by hand if you want help.</li>
         </ul>
         <p>A small <code>preferences.json</code> remembers your settings, including the email host and username but never the password. It always sits in the default application-data folder, even if you move the data, so the app can find the rest. On macOS and Linux, files are readable only by your user account. They are written atomically so an interrupted save never leaves a half-written record, and a file in an older format is copied to a <code>.bak</code> backup beside it (for example <code>reports.json.v0.bak</code>) the first time the new version reads it, before anything is saved over it. That backup is never overwritten, so it stays as the copy from before the upgrade, and you can delete it once you are satisfied with the upgrade. If a file cannot be read at launch, Trustline leaves it exactly as it was, never saves over it, and names it in a dialog with an <em>Open data folder</em> button.</p>

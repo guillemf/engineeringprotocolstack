@@ -334,6 +334,11 @@ en:
       and, only when you press Install now, to download it. Neither request
       sends anything about you or your notes, and you can turn the daily check
       off. Nothing is synced, nothing is analysed, and there is no telemetry.
+      Onboarding works the same way: the names and email addresses of the
+      joiner, HR, IT and the buddy, the plan, your private checkpoint notes and
+      your continuation recommendation sit unencrypted on your own device, like
+      the rest of your data. Onboarding emails go out only when you send them,
+      through your own mail relay.
     download_title: Download
     download_intro: >-
       Free, with no account and no email address required. Paid additions may
@@ -705,7 +710,12 @@ es:
       una versión más nueva, y solo cuando pulsas Install now, para descargarla.
       Ninguna de las dos peticiones envía nada sobre ti ni sobre tus notas, y
       puedes desactivar la comprobación diaria. Nada se sincroniza, nada se analiza y no hay
-      telemetría.
+      telemetría. La incorporación funciona igual: los nombres y correos de la
+      persona que se incorpora, de RR. HH., de TI y del buddy, el plan, tus
+      notas privadas de los puntos de control y tu recomendación de continuidad
+      quedan sin cifrar en tu propio dispositivo, como el resto de tus datos.
+      Los correos de incorporación salen solo cuando tú los envías, a través de
+      tu propio servidor de correo.
     download_title: Descargar
     download_intro: >-
       Gratis, sin cuenta y sin necesidad de dar una dirección de correo. Puede
