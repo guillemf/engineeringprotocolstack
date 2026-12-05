@@ -189,7 +189,7 @@ alt_lang_url: /tools/trustline/docs/
             <tr>
               <td><strong>Un camino de incorporación deliberado</strong></td>
               <td>Solo de forma indirecta: una <a href="#direct-reports">cadencia</a> semanal para quien se incorpora, el espacio <em>Career development</em> para las conversaciones de 30/60/90, los acuerdos de trabajo como el "cómo trabajamos" escrito, y el plan de carrera como respuesta a "qué aspecto tiene hacerlo bien aquí".</td>
-              <td>El plan de incorporación en sí. Trustline no tiene módulo de onboarding; el plan 30/60/90 del Chapter 9 sigue siendo un documento que mantienes tú.</td>
+              <td>El plan de incorporación en sí. Trustline incluye un módulo de onboarding: plantillas en una carpeta de biblioteca, mensajes a la persona que se incorpora y a cada rol, puntos de control en el 1:1 con notas privadas y un informe de recomendación de continuidad. La <a href="{{ '/tools/trustline/docs/' | relative_url }}#onboarding">guía en inglés</a> lo describe en detalle.</td>
             </tr>
             <tr>
               <td><strong>Crecimiento visible</strong></td>
