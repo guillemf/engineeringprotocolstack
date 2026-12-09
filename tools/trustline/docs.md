@@ -2,7 +2,7 @@
 layout: default
 title: "Trustline User Guide & LAN Protocol Documentation"
 subtitle: "The LAN Layer of The Engineering Protocol Stack"
-description: "Comprehensive guide and reference for Trustline v1.2.0 — run structured one-to-ones, keep a career path your team can see, and make team health visible as an engineering leader."
+description: "Comprehensive guide and reference for Trustline v1.3.0 — run structured one-to-ones, keep a career path your team can see, and make team health visible as an engineering leader."
 needs_tools: true
 permalink: /tools/trustline/docs/
 lang: en
@@ -12,7 +12,7 @@ alt_lang_url: /es/tools/trustline/docs/
 <div class="docs-wrap">
   <header class="docs-header">
     <div class="docs-meta">
-      <span class="badge">App v1.2.0</span>
+      <span class="badge">App v1.3.0</span>
       <span class="badge">LAN Layer Architecture</span>
       <span>Published for <a href="https://engineeringprotocolstack.com">The Engineering Protocol Stack</a></span>
     </div>
@@ -990,7 +990,7 @@ Your message here.
         </figure>
 
         <h3 id="preferences-about">About</h3>
-        <p>The About page shows the Trustline logotype, the installed version (for example <em>Version 1.2.0</em>), a line stating whether a newer version exists (<em>"Up to date."</em> or <em>"Version X is available."</em>), the note <em>"Built on The Engineering Protocol Stack,"</em> and the update-check selector described next.</p>
+        <p>The About page shows the Trustline logotype, the installed version (for example <em>Version 1.3.0</em>), a line stating whether a newer version exists (<em>"Up to date."</em> or <em>"Version X is available."</em>), the note <em>"Built on The Engineering Protocol Stack,"</em> and the update-check selector described next.</p>
         <figure class="docs-figure">
           <img src="{{ '/assets/images/trustline/docs/Trustline-Preferences-about.png' | relative_url }}" alt="About page of Preferences showing the Trustline logo, the version number, an up to date line and the Check for new versions selector">
           <figcaption>About: the version, whether it is current, and the one network setting the app has.</figcaption>
