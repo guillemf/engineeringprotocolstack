@@ -2,7 +2,7 @@
 layout: default
 title: "Guía de Usuario de Trustline y Documentación del Protocolo LAN"
 subtitle: "La capa LAN de The Engineering Protocol Stack"
-description: "Guía completa y referencia de Trustline v1.2.0: lleva one-to-ones estructurados, mantén un plan de carrera que tu equipo pueda ver y haz visible la salud del equipo como líder de ingeniería."
+description: "Guía completa y referencia de Trustline v1.3.0: lleva one-to-ones estructurados, mantén un plan de carrera que tu equipo pueda ver y haz visible la salud del equipo como líder de ingeniería."
 needs_tools: true
 permalink: /es/tools/trustline/docs/
 lang: es
@@ -12,7 +12,7 @@ alt_lang_url: /tools/trustline/docs/
 <div class="docs-wrap">
   <header class="docs-header">
     <div class="docs-meta">
-      <span class="badge">App v1.2.0</span>
+      <span class="badge">App v1.3.0</span>
       <span class="badge">Arquitectura de la capa LAN</span>
       <span>Publicado para <a href="https://engineeringprotocolstack.com">The Engineering Protocol Stack</a></span>
     </div>
@@ -189,7 +189,7 @@ alt_lang_url: /tools/trustline/docs/
             <tr>
               <td><strong>Un camino de incorporación deliberado</strong></td>
               <td>Solo de forma indirecta: una <a href="#direct-reports">cadencia</a> semanal para quien se incorpora, el espacio <em>Career development</em> para las conversaciones de 30/60/90, los acuerdos de trabajo como el "cómo trabajamos" escrito, y el plan de carrera como respuesta a "qué aspecto tiene hacerlo bien aquí".</td>
-              <td>El plan de incorporación en sí. Trustline no tiene módulo de onboarding; el plan 30/60/90 del Chapter 9 sigue siendo un documento que mantienes tú.</td>
+              <td>El plan de incorporación en sí. Trustline incluye un módulo de onboarding: plantillas en una carpeta de biblioteca, mensajes a la persona que se incorpora y a cada rol, puntos de control en el 1:1 con notas privadas y un informe de recomendación de continuidad. La <a href="{{ '/tools/trustline/docs/' | relative_url }}#onboarding">guía en inglés</a> lo describe en detalle.</td>
             </tr>
             <tr>
               <td><strong>Crecimiento visible</strong></td>
@@ -954,7 +954,7 @@ Your message here.
         </figure>
 
         <h3 id="preferences-about">About</h3>
-        <p>La página About muestra el logotipo de Trustline, la versión instalada (por ejemplo <em>Version 1.2.0</em>), una línea que indica si existe una versión más reciente (<em>"Up to date."</em> o <em>"Version X is available."</em>), la nota <em>"Built on The Engineering Protocol Stack,"</em> y el selector de comprobación de actualizaciones que se describe a continuación.</p>
+        <p>La página About muestra el logotipo de Trustline, la versión instalada (por ejemplo <em>Version 1.3.0</em>), una línea que indica si existe una versión más reciente (<em>"Up to date."</em> o <em>"Version X is available."</em>), la nota <em>"Built on The Engineering Protocol Stack,"</em> y el selector de comprobación de actualizaciones que se describe a continuación.</p>
         <figure class="docs-figure">
           <img src="{{ '/assets/images/trustline/docs/Trustline-Preferences-about.png' | relative_url }}" alt="About page of Preferences showing the Trustline logo, the version number, an up to date line and the Check for new versions selector">
           <figcaption>About: la versión, si está al día y el único ajuste de red que tiene la aplicación.</figcaption>
