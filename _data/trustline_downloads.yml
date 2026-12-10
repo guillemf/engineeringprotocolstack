@@ -13,12 +13,12 @@
 # `trustline.downloads_min_display` in _config.yml, not by this file.
 
 # When the counts below were read, UTC.
-updated: "2026-12-09T20:46:29Z"
+updated: "2026-12-10T22:31:04Z"
 
 # Every asset of every published, non-draft, non-prerelease release added
 # together. This is the number the page shows: it answers "how many times has
 # Trustline been downloaded", which is the only question a visitor is asking.
-total: 118
+total: 119
 
 # How many published releases those downloads are spread across.
 releases: 8
@@ -41,4 +41,4 @@ files:
 # is being picked up.
 latest:
   tag: "v1.3.0"
-  total: 14
+  total: 15
