@@ -236,12 +236,10 @@ alt_lang_url: /es/tools/threadline/docs/
         <p>Click the Threadline icon in the macOS menu bar or the system tray to open a small popover. It offers Quick Capture (with your shortcut), Inbox with a live count, Today's Big 3, Start Focus Block (with your default length), Open Main Window, Preferences, Check for Updates and Quit. While it is open, <kbd>N</kbd>, <kbd>1</kbd>, <kbd>O</kbd>, <kbd>,</kbd> and <kbd>Q</kbd> run Quick Capture, Today's Big 3, Open Main Window, Preferences and Quit. <kbd>Esc</kbd> closes it.</p>
 
         {% comment %}Tray popover figure hidden until it can be captured (the menu-bar icon was off screen during the 1.2 capture).{% endcomment %}
-        {% comment %}
         <figure class="docs-figure">
           <img src="{{ '/assets/images/threadline/docs/Threadline-Tray-popover.png' | relative_url }}" alt="Tray popover listing capture, inbox, today, focus block and window actions">
           <figcaption>The tray popover: capture, inbox, focus and updates without opening the main window.</figcaption>
         </figure>
-        {% endcomment %}
       </section>
 
       <!-- SECTION: TODAY & DAILY EXECUTION -->

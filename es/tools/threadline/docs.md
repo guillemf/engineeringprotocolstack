@@ -237,12 +237,10 @@ alt_lang_url: /tools/threadline/docs/
         <p>Haz clic en el icono de Threadline en la barra de menús de macOS o en la bandeja del sistema para abrir un pequeño panel. Ofrece Captura rápida (con tu atajo), Entradas con un contador en vivo, Big 3 de hoy, Iniciar bloque de enfoque (con tu duración por defecto), Abrir ventana principal, Preferencias, Buscar actualizaciones y Salir de Threadline. Con el panel abierto, <kbd>N</kbd>, <kbd>1</kbd>, <kbd>O</kbd>, <kbd>,</kbd> y <kbd>Q</kbd> ejecutan Captura rápida, Big 3 de hoy, Abrir ventana principal, Preferencias y Salir de Threadline. <kbd>Esc</kbd> lo cierra.</p>
 
         {% comment %}Tray popover figure hidden until it can be captured (the menu-bar icon was off screen during the 1.2 capture).{% endcomment %}
-        {% comment %}
         <figure class="docs-figure">
           <img src="{{ '/assets/images/threadline/docs/Threadline-Tray-popover.png' | relative_url }}" alt="Tray popover listing capture, inbox, today, focus block and window actions">
-          <figcaption>The tray popover: capture, inbox, focus and updates without opening the main window.</figcaption>
+          <figcaption>El panel de la bandeja: captura, entradas, enfoque y actualizaciones sin abrir la ventana principal.</figcaption>
         </figure>
-        {% endcomment %}
       </section>
 
       <!-- SECTION: TODAY & DAILY EXECUTION -->
