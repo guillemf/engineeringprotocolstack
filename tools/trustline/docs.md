@@ -717,6 +717,11 @@ Your message here.
         <h3 id="team-schema">Schema: who directs whom</h3>
         <p>The <strong>Schema</strong> tab, beside Roster, draws a tree rooted at you. Switch between <strong>Day-to-day (functional)</strong> and <strong>HR line (disciplinary)</strong>: in each view every member hangs under their actual manager, with the other line shown as a small tag when it differs. Managers outside the team appear as their own roots and never count in the headcount, and members with no line in the current view are listed apart. Select a member to set their lines in a side panel; you can add, edit, or delete colleagues from there too (delete asks first, and a colleague still used on a team or a line is refused, with where). Trustline refuses a line that would make someone their own manager's manager, on either line. Only a report in a Leadership position can be someone's HR manager; colleagues and you always can. For the day-to-day line, <a href="#career-tracks">a track's rung</a> decides who qualifies, and the side panel offers only people who do. Existing teams look the same until you set a line.</p>
 
+        <figure class="docs-figure">
+          <img src="{{ '/assets/images/trustline/docs/Trustline-Teams-schema.png' | relative_url }}" alt="Schema tab of a team with the Day-to-day and HR line toggle, the manager at the root and members below with their reporting lines">
+          <figcaption>The Schema tab: one tree per view, rooted at you.</figcaption>
+        </figure>
+
         <h3 id="team-colleagues">The Colleagues list</h3>
         <p><strong>Colleagues</strong>, under the team list, shows every colleague with their role title and where they are used (for example <em>Member of Payments; Disciplinary manager of Ada Lovelace</em>, or <em>Not used</em>). Open one to edit or delete them, or press <strong>New colleague</strong>. A rename shows on every Schema card at once, and a colleague who is on no team and manages no one can be found here and removed.</p>
 
@@ -930,7 +935,7 @@ Your message here.
           <li><strong>PDF export theme → Theme:</strong> which look a PDF renders into, independent of the on-screen scheme: <em>Paper (light)</em>, <em>Forest Slate</em>, or <em>High contrast</em> (pure black on white, easy to read in print). It applies to every PDF: sessions, continuation reports, the career path, and team pages. A theme chosen in an earlier version carries over: Circuit becomes Forest Slate and Signal becomes Paper.</li>
         </ul>
         <figure class="docs-figure">
-          <img src="{{ '/assets/images/trustline/docs/Trustline-Preferences-appearance.png' | relative_url }}" alt="Preferences Appearance page with the base color scheme selector and the PDF export theme selector">
+          <img src="{{ '/assets/images/trustline/docs/Trustline-Preferences-appearance.png' | relative_url }}" alt="Settings Appearance page with the base color scheme selector and the PDF export theme selector">
           <figcaption>Appearance: the on-screen scheme and the PDF theme are set independently.</figcaption>
         </figure>
 
@@ -940,14 +945,14 @@ Your message here.
         <h4>Storage locations</h4>
         <p>The card shows <em>"Currently storing data at:"</em> and the active folder. To use another, type a path into <strong>Custom location</strong> (leave blank to use the default) and press <strong>Save</strong>; <strong>Reset to default</strong> goes back. A change takes effect at the next launch, and the card says <em>"Restart the app to start using &lt;path&gt;."</em> Changing the location does not move existing files. Copy them across first, or you will start from an empty record. If the data folder is inside iCloud Drive, Dropbox, Google Drive, OneDrive, or Box, the card says which service syncs it and reminds you that the folder holds your private notes. Nothing is blocked, and the folder is saved as before.</p>
         <figure class="docs-figure">
-          <img src="{{ '/assets/images/trustline/docs/Trustline-Preferences-data-location.png' | relative_url }}" alt="Preferences Data page showing the current data folder, a custom location field and Save and Reset to default buttons">
+          <img src="{{ '/assets/images/trustline/docs/Trustline-Preferences-data-location.png' | relative_url }}" alt="Settings Data page showing the current data folder, a custom location field and Save and Reset to default buttons">
           <figcaption>Data location: the default is your operating system's application-data folder.</figcaption>
         </figure>
 
         <h4 id="settings-shared-path">Shared career path</h4>
         <p>A sub-block of Storage locations. Point the career path at a folder shared with other installations (a Dropbox, iCloud, or OneDrive folder, or a network share) so you all work from the same ladder. <em>"Reports and session notes above stay private — this only affects the career ladder."</em> It has its own <strong>Custom location</strong>, <strong>Save</strong>, and <strong>Reset to default</strong>, and, like the data location, takes effect after a restart. This install is identified as <em>user@device</em> in the line beneath, and that label appears in the error if another installation happens to be saving at the same moment. Two people editing within moments of each other is a rare, accepted risk, and Trustline asks one of them to try again rather than silently overwriting the other.</p>
         <figure class="docs-figure">
-          <img src="{{ '/assets/images/trustline/docs/Trustline-Preferences-shared-career-path.png' | relative_url }}" alt="Shared career path section of Preferences Data with the active location, a custom location field and the writer label line">
+          <img src="{{ '/assets/images/trustline/docs/Trustline-Preferences-shared-career-path.png' | relative_url }}" alt="Shared career path section of Settings Data with the active location, a custom location field and the writer label line">
           <figcaption>A shared ladder: one definition of what each level means, across managers.</figcaption>
         </figure>
 
@@ -960,7 +965,7 @@ Your message here.
           <li><strong>Wording matters:</strong> Threadline identifies a line by file and content, so changing an exported item's wording creates a second Inbox item. Write descriptions that stand alone and name the project or topic.</li>
         </ul>
         <figure class="docs-figure">
-          <img src="{{ '/assets/images/trustline/docs/Trustline-Preferences-threadline-handoff.png' | relative_url }}" alt="Threadline hand-off section of Preferences Data with the folder field, Save, Reset and Export my open action items buttons">
+          <img src="{{ '/assets/images/trustline/docs/Trustline-Preferences-threadline-handoff.png' | relative_url }}" alt="Threadline hand-off section of Settings Data with the folder field, Save, Reset and Export my open action items buttons">
           <figcaption>The hand-off: a commitment made at the LAN layer becomes an Inbox item at the CPU layer.</figcaption>
         </figure>
 
@@ -979,7 +984,7 @@ Your message here.
         </ul>
         <p><strong>Back up automatically</strong> is <em>Off</em> (the default), <em>Daily</em>, or <em>Weekly</em>. Choosing Daily or Weekly with no backup folder saved opens the folder picker first. While Trustline is open it checks a minute after launch and then every hour, and backs up when the last backup is older than 24 hours (Daily) or 7 days (Weekly), so a laptop that was closed over the weekend backs up soon after you open it. It makes the same backup as Back up now, and never overlaps a manual backup or a restore. <em>Last backup:</em> shows when the last one finished, and Back up now restarts the clock. If a backup cannot run (the drive is not connected, the copy fails, or the keychain cannot give the passphrase), no dialog opens: Settings says why, and Trustline tries again an hour later.</p>
         <figure class="docs-figure">
-          <img src="{{ '/assets/images/trustline/docs/Trustline-Preferences-export-backup.png' | relative_url }}" alt="Export and backup section of Preferences Data with Export all data, a backup folder field and Back up now">
+          <img src="{{ '/assets/images/trustline/docs/Trustline-Preferences-export-backup.png' | relative_url }}" alt="Export and backup section of Settings Data with Export all data, a backup folder field and Back up now">
           <figcaption>Export and backup: a plain copy of plain files, or an encrypted one.</figcaption>
         </figure>
 
@@ -996,6 +1001,11 @@ Your message here.
           <li><strong>Turn off</strong> forgets the repository and deletes the token from the keychain. Copies already on GitHub stay there until you remove them on GitHub.</li>
         </ul>
 
+        <figure class="docs-figure">
+          <img src="{{ '/assets/images/trustline/docs/Trustline-Settings-encrypted-github-backups.png' | relative_url }}" alt="Encrypt backups checkbox and the GitHub backups section of Settings Data with Repository and Token fields and a Turn on button">
+          <figcaption>Encrypted backups, and the optional encrypted copy on GitHub.</figcaption>
+        </figure>
+
         <h4 id="settings-trash">Recovery &amp; trash</h4>
         <p>This card restores from a backup and holds the Trash. <strong>Restore from backup file…</strong> and <strong>Restore from backup folder…</strong> bring a backup back, including plain folders made by earlier versions. Trustline always asks for the passphrase of the file you restore, and refuses a damaged, tampered, or unsafe archive and a backup made by a newer Trustline. Before restoring it saves a <code>trustline-before-restore-…</code> copy of your current data in your backup folder, then reopens with the restored data. A career path kept in a shared folder is left as it is. When GitHub backups are on, <strong>Restore from GitHub…</strong> also appears: choose a version from the <strong>GitHub backup</strong> list, which shows each by date and time, and press <strong>Restore this one…</strong>. It restores the same way as a backup file.</p>
         <p>The Trash shows how many reports it holds. A deleted report waits here for <strong>30 days</strong> with their sessions and team memberships, then is erased at the next launch. The empty trash reads <em>"The trash is empty."</em> Each entry shows the name and either <em>"N days until it is erased"</em> or <em>"Erased at the next launch"</em>, with two buttons:</p>
@@ -1005,7 +1015,7 @@ Your message here.
         </ul>
         <p><strong>Empty trash</strong> (red) erases every entry after confirming. Copies you exported or backed up keep the data, since Trustline never reaches into them. That includes copies in a GitHub repository.</p>
         <figure class="docs-figure">
-          <img src="{{ '/assets/images/trustline/docs/Trustline-Preferences-trash.png' | relative_url }}" alt="Trash list in Preferences with one deleted report showing days until it is erased and Restore and Delete forever buttons">
+          <img src="{{ '/assets/images/trustline/docs/Trustline-Preferences-trash.png' | relative_url }}" alt="Trash list in Settings with one deleted report showing days until it is erased and Restore and Delete forever buttons">
           <figcaption>The Trash: thirty days of safety net for a deleted report.</figcaption>
         </figure>
 
@@ -1028,7 +1038,7 @@ Your message here.
         </ul>
         <p>If the system keychain is unavailable, for instance on a Linux session without a Secret Service, the section says so beneath the password field: <em>"Kept for this session only — the system keychain isn't available. You'll be asked for it again next launch."</em> The password is then held in memory for that session and never written to disk.</p>
         <figure class="docs-figure">
-          <img src="{{ '/assets/images/trustline/docs/Trustline-Preferences-email-relay-sending.png' | relative_url }}" alt="Email relay page of Preferences with SMTP host, port, username and password fields">
+          <img src="{{ '/assets/images/trustline/docs/Trustline-Preferences-email-relay-sending.png' | relative_url }}" alt="Email relay page of Settings with SMTP host, port, username and password fields">
           <figcaption>The sending half of the relay. The password field is never pre-filled.</figcaption>
         </figure>
         <figure class="docs-figure">
@@ -1039,7 +1049,7 @@ Your message here.
         <h3 id="settings-about">About</h3>
         <p>The About section has two cards. The <strong>Trustline</strong> card shows the logotype, the installed version (for example <em>Version 1.4.0</em>), a line stating whether a newer version exists (<em>"Up to date."</em> or <em>"Version X is available."</em>), and the note <em>"Built on The Engineering Protocol Stack."</em> The <strong>Update check</strong> card holds the selector described under <a href="#updates">Updates</a>.</p>
         <figure class="docs-figure">
-          <img src="{{ '/assets/images/trustline/docs/Trustline-Preferences-about.png' | relative_url }}" alt="About page of Preferences showing the Trustline logo, the version number, an up to date line and the Check for new versions selector">
+          <img src="{{ '/assets/images/trustline/docs/Trustline-Preferences-about.png' | relative_url }}" alt="About page of Settings showing the Trustline logo, the version number, an up to date line and the Check for new versions selector">
           <figcaption>About: the version, whether it is current, and the update check.</figcaption>
         </figure>
       </section>
@@ -1072,7 +1082,7 @@ Your message here.
         </figure>
 
         <figure class="docs-figure">
-          <img src="{{ '/assets/images/trustline/docs/Trustline-Updates-about-update-available.png' | relative_url }}" alt="About page of Preferences with a line saying a newer version is available above the update check selector">
+          <img src="{{ '/assets/images/trustline/docs/Trustline-Updates-about-update-available.png' | relative_url }}" alt="About page of Settings with a line saying a newer version is available above the update check selector">
           <figcaption>The About line keeps the fact after the notice is dismissed: dismissing stops the interruption, not the information.</figcaption>
         </figure>
       </section>

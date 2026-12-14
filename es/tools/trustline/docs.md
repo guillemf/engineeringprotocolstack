@@ -719,6 +719,11 @@ Your message here.
         <h3 id="team-schema">Schema: quién dirige a quién</h3>
         <p>La pestaña <strong>Schema</strong>, junto a Roster, dibuja un árbol con tu raíz en ti. Alterna entre <strong>Day-to-day (functional)</strong> y <strong>HR line (disciplinary)</strong>: en cada vista, cada miembro cuelga de su manager real, y la otra línea aparece como una pequeña etiqueta cuando difiere. Los managers de fuera del equipo aparecen como raíces propias y nunca cuentan en el número de miembros, y los miembros sin línea en la vista actual se listan aparte. Selecciona a un miembro para fijar sus líneas en un panel lateral; desde allí también puedes añadir, editar o eliminar colegas (eliminar pregunta antes, y un colega que sigue en uso en un equipo o en una línea se rechaza, indicando dónde). Trustline rechaza una línea que haría que alguien fuera el manager de su propio manager, en cualquiera de las dos líneas. Solo una persona a tu cargo en una posición de Leadership puede ser el manager de RR. HH. de alguien; los colegas y tú siempre podéis. Para la línea del día a día decide <a href="#career-tracks">el peldaño del itinerario</a> quién cumple el requisito, y el panel lateral ofrece solo a esas personas. Los equipos existentes se ven igual hasta que fijas una línea.</p>
 
+        <figure class="docs-figure">
+          <img src="{{ '/assets/images/trustline/docs/Trustline-Teams-schema.png' | relative_url }}" alt="Schema tab of a team with the Day-to-day and HR line toggle, the manager at the root and members below with their reporting lines">
+          <figcaption>La pestaña Schema: un árbol por vista, con la raíz en ti.</figcaption>
+        </figure>
+
         <h3 id="team-colleagues">La lista Colleagues</h3>
         <p><strong>Colleagues</strong>, bajo la lista de equipos, muestra a cada colega con su cargo y dónde se usa (por ejemplo <em>Member of Payments; Disciplinary manager of Ada Lovelace</em>, o <em>Not used</em>). Abre uno para editarlo o eliminarlo, o pulsa <strong>New colleague</strong>. Un cambio de nombre se ve a la vez en todas las tarjetas de Schema, y un colega que no está en ningún equipo y no dirige a nadie puede encontrarse aquí y eliminarse.</p>
 
@@ -933,7 +938,7 @@ Your message here.
           <li><strong>PDF export theme → Theme:</strong> con qué aspecto se genera un PDF, independientemente del esquema en pantalla: <em>Paper (light)</em>, <em>Forest Slate</em> o <em>High contrast</em> (negro puro sobre blanco, fácil de leer impreso). Se aplica a todos los PDF: sesiones, informes de continuidad, el plan de carrera y las páginas de equipo. Un tema elegido en una versión anterior se conserva: Circuit pasa a ser Forest Slate y Signal pasa a ser Paper.</li>
         </ul>
         <figure class="docs-figure">
-          <img src="{{ '/assets/images/trustline/docs/Trustline-Preferences-appearance.png' | relative_url }}" alt="Preferences Appearance page with the base color scheme selector and the PDF export theme selector">
+          <img src="{{ '/assets/images/trustline/docs/Trustline-Preferences-appearance.png' | relative_url }}" alt="Settings Appearance page with the base color scheme selector and the PDF export theme selector">
           <figcaption>Appearance: el esquema en pantalla y el tema del PDF se fijan de forma independiente.</figcaption>
         </figure>
 
@@ -943,14 +948,14 @@ Your message here.
         <h4>Ubicación del almacenamiento</h4>
         <p>La tarjeta muestra <em>"Currently storing data at:"</em> y la carpeta activa. Para usar otra, escribe una ruta en <strong>Custom location</strong> (déjalo en blanco para usar la predeterminada) y pulsa <strong>Save</strong>; <strong>Reset to default</strong> vuelve atrás. El cambio surte efecto en el siguiente arranque, y la tarjeta dice <em>"Restart the app to start using &lt;path&gt;."</em> Cambiar la ubicación no mueve los archivos existentes. Cópialos primero, o empezarás con un registro vacío. Si la carpeta de datos está dentro de iCloud Drive, Dropbox, Google Drive, OneDrive o Box, la tarjeta indica qué servicio la sincroniza y te recuerda que la carpeta contiene tus notas privadas. No se bloquea nada y la carpeta se guarda como antes.</p>
         <figure class="docs-figure">
-          <img src="{{ '/assets/images/trustline/docs/Trustline-Preferences-data-location.png' | relative_url }}" alt="Preferences Data page showing the current data folder, a custom location field and Save and Reset to default buttons">
+          <img src="{{ '/assets/images/trustline/docs/Trustline-Preferences-data-location.png' | relative_url }}" alt="Settings Data page showing the current data folder, a custom location field and Save and Reset to default buttons">
           <figcaption>Ubicación de los datos: la predeterminada es la carpeta de datos de aplicación de tu sistema operativo.</figcaption>
         </figure>
 
         <h4 id="settings-shared-path">Shared career path</h4>
         <p>Un bloque dentro de Storage locations. Apunta el plan de carrera a una carpeta compartida con otras instalaciones (una carpeta de Dropbox, iCloud u OneDrive, o un recurso de red) para que todos trabajéis con la misma escalera. <em>"Reports and session notes above stay private — this only affects the career ladder."</em> Tiene su propio <strong>Custom location</strong>, <strong>Save</strong> y <strong>Reset to default</strong> y, como la ubicación de los datos, surte efecto tras un reinicio. Esta instalación se identifica como <em>user@device</em> en la línea de debajo, y esa etiqueta aparece en el error si otra instalación está guardando justo en el mismo momento. Que dos personas editen con segundos de diferencia es un riesgo raro y aceptado, y Trustline pide a una de ellas que lo intente de nuevo en lugar de sobrescribir en silencio a la otra.</p>
         <figure class="docs-figure">
-          <img src="{{ '/assets/images/trustline/docs/Trustline-Preferences-shared-career-path.png' | relative_url }}" alt="Shared career path section of Preferences Data with the active location, a custom location field and the writer label line">
+          <img src="{{ '/assets/images/trustline/docs/Trustline-Preferences-shared-career-path.png' | relative_url }}" alt="Shared career path section of Settings Data with the active location, a custom location field and the writer label line">
           <figcaption>Una escalera compartida: una sola definición de lo que significa cada nivel, entre managers.</figcaption>
         </figure>
 
@@ -963,7 +968,7 @@ Your message here.
           <li><strong>La redacción importa:</strong> Threadline identifica una línea por archivo y contenido, así que cambiar la redacción de una tarea exportada crea un segundo elemento en la Inbox. Escribe descripciones que se sostengan solas y nombren el proyecto o el tema.</li>
         </ul>
         <figure class="docs-figure">
-          <img src="{{ '/assets/images/trustline/docs/Trustline-Preferences-threadline-handoff.png' | relative_url }}" alt="Threadline hand-off section of Preferences Data with the folder field, Save, Reset and Export my open action items buttons">
+          <img src="{{ '/assets/images/trustline/docs/Trustline-Preferences-threadline-handoff.png' | relative_url }}" alt="Threadline hand-off section of Settings Data with the folder field, Save, Reset and Export my open action items buttons">
           <figcaption>El traspaso: un compromiso adquirido en la capa LAN se convierte en un elemento de la Inbox en la capa CPU.</figcaption>
         </figure>
 
@@ -982,7 +987,7 @@ Your message here.
         </ul>
         <p><strong>Back up automatically</strong> es <em>Off</em> (por defecto), <em>Daily</em> o <em>Weekly</em>. Si eliges Daily o Weekly sin una carpeta de copias guardada, se abre antes el selector de carpeta. Mientras Trustline está abierta, comprueba un minuto después de arrancar y después cada hora, y hace una copia cuando la última tiene más de 24 horas (Daily) o 7 días (Weekly), de modo que un portátil que estuvo cerrado el fin de semana hace la copia poco después de abrirlo. Hace la misma copia que Back up now y nunca se solapa con una copia manual ni con una restauración. <em>Last backup:</em> muestra cuándo terminó la última, y Back up now reinicia el contador. Si una copia no puede ejecutarse (la unidad no está conectada, falla la copia o el llavero no puede dar la contraseña de cifrado), no se abre ningún diálogo: Settings indica el motivo y Trustline lo intenta de nuevo una hora después.</p>
         <figure class="docs-figure">
-          <img src="{{ '/assets/images/trustline/docs/Trustline-Preferences-export-backup.png' | relative_url }}" alt="Export and backup section of Preferences Data with Export all data, a backup folder field and Back up now">
+          <img src="{{ '/assets/images/trustline/docs/Trustline-Preferences-export-backup.png' | relative_url }}" alt="Export and backup section of Settings Data with Export all data, a backup folder field and Back up now">
           <figcaption>Exportación y copia de seguridad: una copia simple de archivos simples, o una cifrada.</figcaption>
         </figure>
 
@@ -999,6 +1004,11 @@ Your message here.
           <li><strong>Turn off</strong> olvida el repositorio y borra el token del llavero. Las copias que ya están en GitHub permanecen allí hasta que las elimines en GitHub.</li>
         </ul>
 
+        <figure class="docs-figure">
+          <img src="{{ '/assets/images/trustline/docs/Trustline-Settings-encrypted-github-backups.png' | relative_url }}" alt="Encrypt backups checkbox and the GitHub backups section of Settings Data with Repository and Token fields and a Turn on button">
+          <figcaption>Copias cifradas y la copia cifrada opcional en GitHub.</figcaption>
+        </figure>
+
         <h4 id="settings-trash">Recuperación y papelera (Recovery &amp; trash)</h4>
         <p>Esta tarjeta restaura desde una copia de seguridad y contiene la papelera. <strong>Restore from backup file…</strong> y <strong>Restore from backup folder…</strong> recuperan una copia, incluidas las carpetas simples hechas por versiones anteriores. Trustline siempre pide la contraseña de cifrado del archivo que restauras, y rechaza un archivo dañado, manipulado o inseguro y una copia hecha por una Trustline más reciente. Antes de restaurar guarda en tu carpeta de copias una copia <code>trustline-before-restore-…</code> de tus datos actuales y después se reabre con los datos restaurados. Un plan de carrera guardado en una carpeta compartida se deja como está. Cuando las copias en GitHub están activas aparece también <strong>Restore from GitHub…</strong>: elige una versión en la lista <strong>GitHub backup</strong>, que muestra cada una con su fecha y hora, y pulsa <strong>Restore this one…</strong>. Se restaura igual que un archivo de copia.</p>
         <p>La papelera muestra cuántas personas contiene. Una persona eliminada espera aquí <strong>30 días</strong> con sus sesiones y pertenencias a equipos, y después se borra en el siguiente arranque. La papelera vacía dice <em>"The trash is empty."</em> Cada entrada muestra el nombre y bien <em>"N days until it is erased"</em>, bien <em>"Erased at the next launch"</em>, con dos botones:</p>
@@ -1008,7 +1018,7 @@ Your message here.
         </ul>
         <p><strong>Empty trash</strong> (en rojo) borra todas las entradas tras confirmar. Las copias que exportaste o respaldaste conservan los datos, ya que Trustline nunca llega a ellas. Eso incluye las copias de un repositorio de GitHub.</p>
         <figure class="docs-figure">
-          <img src="{{ '/assets/images/trustline/docs/Trustline-Preferences-trash.png' | relative_url }}" alt="Trash list in Preferences with one deleted report showing days until it is erased and Restore and Delete forever buttons">
+          <img src="{{ '/assets/images/trustline/docs/Trustline-Preferences-trash.png' | relative_url }}" alt="Trash list in Settings with one deleted report showing days until it is erased and Restore and Delete forever buttons">
           <figcaption>La papelera: treinta días de red de seguridad para una persona eliminada.</figcaption>
         </figure>
 
@@ -1031,7 +1041,7 @@ Your message here.
         </ul>
         <p>Si el llavero del sistema no está disponible, por ejemplo en una sesión de Linux sin Secret Service, la sección lo indica bajo el campo de contraseña: <em>"Kept for this session only — the system keychain isn't available. You'll be asked for it again next launch."</em> La contraseña se mantiene entonces en memoria durante esa sesión y nunca se escribe en el disco.</p>
         <figure class="docs-figure">
-          <img src="{{ '/assets/images/trustline/docs/Trustline-Preferences-email-relay-sending.png' | relative_url }}" alt="Email relay page of Preferences with SMTP host, port, username and password fields">
+          <img src="{{ '/assets/images/trustline/docs/Trustline-Preferences-email-relay-sending.png' | relative_url }}" alt="Email relay page of Settings with SMTP host, port, username and password fields">
           <figcaption>La mitad de envío del relé. El campo de contraseña nunca se rellena previamente.</figcaption>
         </figure>
         <figure class="docs-figure">
@@ -1042,7 +1052,7 @@ Your message here.
         <h3 id="settings-about">About</h3>
         <p>La sección About tiene dos tarjetas. La tarjeta <strong>Trustline</strong> muestra el logotipo, la versión instalada (por ejemplo <em>Version 1.4.0</em>), una línea que indica si existe una versión más reciente (<em>"Up to date."</em> o <em>"Version X is available."</em>) y la nota <em>"Built on The Engineering Protocol Stack."</em> La tarjeta <strong>Update check</strong> contiene el selector que se describe en <a href="#updates">Actualizaciones</a>.</p>
         <figure class="docs-figure">
-          <img src="{{ '/assets/images/trustline/docs/Trustline-Preferences-about.png' | relative_url }}" alt="About page of Preferences showing the Trustline logo, the version number, an up to date line and the Check for new versions selector">
+          <img src="{{ '/assets/images/trustline/docs/Trustline-Preferences-about.png' | relative_url }}" alt="About page of Settings showing the Trustline logo, the version number, an up to date line and the Check for new versions selector">
           <figcaption>About: la versión, si está al día y la comprobación de actualizaciones.</figcaption>
         </figure>
       </section>
@@ -1075,7 +1085,7 @@ Your message here.
         </figure>
 
         <figure class="docs-figure">
-          <img src="{{ '/assets/images/trustline/docs/Trustline-Updates-about-update-available.png' | relative_url }}" alt="About page of Preferences with a line saying a newer version is available above the update check selector">
+          <img src="{{ '/assets/images/trustline/docs/Trustline-Updates-about-update-available.png' | relative_url }}" alt="About page of Settings with a line saying a newer version is available above the update check selector">
           <figcaption>La línea de About conserva el dato después de descartar el aviso: descartar detiene la interrupción, no la información.</figcaption>
         </figure>
       </section>
