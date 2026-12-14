@@ -29,6 +29,7 @@ alt_lang_url: /tools/threadline/docs/
         <div class="docs-nav-title">Fundamentos</div>
         <ul class="docs-nav-list">
           <li><a href="#the-cpu-layer">El modelo de la capa CPU</a></li>
+          <li><a href="#trustline">Threadline y Trustline</a></li>
           <li><a href="#layer-check">Diagnóstico de la capa CPU</a></li>
           <li><a href="#first-run">Primer arranque e incorporación</a></li>
         </ul>
@@ -124,6 +125,9 @@ alt_lang_url: /tools/threadline/docs/
         </ol>
 
         <p>Threadline es una herramienta construida sobre el libro, no un sustituto de él. Cuando la aplicación hace algo que el libro no describe, esta guía lo dice. Cuando el libro y la aplicación difieren, el libro enuncia la idea y la guía describe lo que la aplicación hace en realidad.</p>
+
+        <h3 id="trustline">Cómo se relaciona Threadline con Trustline</h3>
+        <p>Threadline cubre la capa CPU; su compañera, <a href="{{ '/es/tools/trustline/' | relative_url }}">Trustline</a>, cubre la capa LAN: one-to-ones, confianza, carreras profesionales y equipos. Threadline protege tu atención; Trustline protege tus relaciones. Las dos aplicaciones no comparten proceso, base de datos ni llamada de red. Su único puente es una carpeta: Trustline escribe allí las tareas que asumes en los one-to-ones como archivos Markdown sencillos, y Threadline lee esa carpeta como un <a href="#connectors-setup">conector de carpeta</a>, de modo que cada compromiso llega a tus Entradas listo para el modo Process. Un compromiso hecho en la capa LAN se cumple en la capa CPU. Consulta <a href="{{ '/es/tools/trustline/docs/#settings-handoff' | relative_url }}">Threadline hand-off</a> en la guía de Trustline.</p>
 
         <h3 id="layer-check">El diagnóstico de la capa CPU</h3>
         <p>El capítulo <em>Layer check: CPU</em> ofrece ocho afirmaciones como <em>"a quick diagnostic, not as a scorecard."</em> Úsalas para valorar la salud de tu sistema operativo personal. (Las afirmaciones se reproducen tal como aparecen en el libro, en inglés.)</p>

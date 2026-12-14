@@ -28,6 +28,7 @@ alt_lang_url: /es/tools/threadline/docs/
         <div class="docs-nav-title">Foundations</div>
         <ul class="docs-nav-list">
           <li><a href="#the-cpu-layer">The CPU Layer Model</a></li>
+          <li><a href="#trustline">Threadline and Trustline</a></li>
           <li><a href="#layer-check">CPU Layer Diagnostic</a></li>
           <li><a href="#first-run">First Run &amp; Onboarding</a></li>
         </ul>
@@ -123,6 +124,9 @@ alt_lang_url: /es/tools/threadline/docs/
         </ol>
 
         <p>Threadline is a tool built on the book, not a replacement for it. Where the app does something the book does not describe, this guide says so. Where the book and the app differ, the book states the idea and the guide describes what the app actually does.</p>
+
+        <h3 id="trustline">How Threadline relates to Trustline</h3>
+        <p>Threadline covers the CPU layer; its companion, <a href="{{ '/tools/trustline/' | relative_url }}">Trustline</a>, covers the LAN layer: one-to-ones, trust, career paths and teams. Threadline protects your attention; Trustline protects your relationships. The two apps share no process, database or network call. Their only bridge is a folder: Trustline writes the action items you own in one-to-ones there as plain Markdown files, and Threadline reads that folder as a <a href="#connectors-setup">folder connector</a>, so each commitment lands in your Inbox ready for Process mode. A commitment made at the LAN layer is kept at the CPU layer. See <a href="{{ '/tools/trustline/docs/#settings-handoff' | relative_url }}">Threadline hand-off</a> in the Trustline guide.</p>
 
         <h3 id="layer-check">The CPU Layer Diagnostic Check</h3>
         <p>The chapter <em>Layer check: CPU</em> offers eight statements as <em>"a quick diagnostic, not as a scorecard."</em> Use them to judge the health of your personal operating system:</p>
