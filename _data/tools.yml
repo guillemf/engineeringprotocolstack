@@ -17,7 +17,7 @@ en:
     items:
       - name: Threadline
         tagline: Capture, decide, and plan your day as an engineering leader
-        url: /tools/threadline/
+        url: https://tline.tools/threadline/
         layer: CPU
         icon: /assets/images/threadline-app-icon.png
         cta: See Threadline
@@ -27,7 +27,7 @@ en:
           - Built on the CPU layer of the book
       - name: Trustline
         tagline: One-to-ones, trust, and career paths for engineering managers
-        url: /tools/trustline/
+        url: https://tline.tools/trustline/
         layer: LAN
         icon: /assets/images/trustline-app-icon.png
         cta: See Trustline
@@ -394,7 +394,7 @@ es:
     items:
       - name: Threadline
         tagline: Captura, decide y planifica tu día como líder de ingeniería
-        url: /es/tools/threadline/
+        url: https://tline.tools/es/threadline/
         layer: CPU
         icon: /assets/images/threadline-app-icon.png
         cta: Ver Threadline
@@ -404,7 +404,7 @@ es:
           - Basado en la capa CPU del libro
       - name: Trustline
         tagline: One-to-ones, confianza y planes de carrera para managers de ingeniería
-        url: /es/tools/trustline/
+        url: https://tline.tools/es/trustline/
         layer: LAN
         icon: /assets/images/trustline-app-icon.png
         cta: Ver Trustline

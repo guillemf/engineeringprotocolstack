@@ -23,7 +23,11 @@ alt_lang_url: /tools/
     <ul>
       {% for point in tool.points %}<li>{{ point }}</li>{% endfor %}
     </ul>
+    {% if tool.url contains "://" %}
+    <a class="btn btn-primary" href="{{ tool.url }}">{{ tool.cta }} &rarr;</a>
+    {% else %}
     <a class="btn btn-primary" href="{{ tool.url | relative_url }}">{{ tool.cta }}</a>
+    {% endif %}
   </div>
   {% endfor %}
 </div>
