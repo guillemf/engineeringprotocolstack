@@ -41,6 +41,7 @@ alt_lang_url: /tools/trustline/docs/
           <li><a href="#sessions">Sesiones y tareas</a></li>
           <li><a href="#replies">Consultar respuestas</a></li>
           <li><a href="#exports">Exportaciones y correo</a></li>
+          <li><a href="#onboarding">Onboarding</a></li>
         </ul>
       </div>
 
@@ -189,7 +190,7 @@ alt_lang_url: /tools/trustline/docs/
             <tr>
               <td><strong>Un camino de incorporación deliberado</strong></td>
               <td>Solo de forma indirecta: una <a href="#direct-reports">cadencia</a> semanal para quien se incorpora, el espacio <em>Career development</em> para las conversaciones de 30/60/90, los acuerdos de trabajo como el "cómo trabajamos" escrito, y el plan de carrera como respuesta a "qué aspecto tiene hacerlo bien aquí".</td>
-              <td>El plan de incorporación en sí. Trustline incluye un módulo de onboarding: plantillas en una carpeta de biblioteca, mensajes a la persona que se incorpora y a cada rol, puntos de control en el 1:1 con notas privadas y un informe de recomendación de continuidad. La <a href="{{ '/tools/trustline/docs/' | relative_url }}#onboarding">guía en inglés</a> lo describe en detalle.</td>
+              <td>El plan de incorporación en sí. El <a href="#onboarding">módulo de onboarding</a>: el plan del capítulo 9 con sus puntos de control a 30/60/90 días, guardado por cada persona que se incorpora, con los correos que requiere y una recomendación de continuidad por escrito al final.</td>
             </tr>
             <tr>
               <td><strong>Crecimiento visible</strong></td>
@@ -497,7 +498,44 @@ Your message here.
         <p><strong>Export this report's data</strong>, en la cabecera de la persona, te entrega todo lo que Trustline guarda sobre ella, por ejemplo para atender una solicitud de acceso a datos. Elige una carpeta; Trustline crea una subcarpeta con el nombre de la dirección de correo de la persona (o su identificador si no la tiene) que contiene <code>report.md</code>, con su nombre, rol, posición, nivel, grado de confianza, correo, cadencia y los equipos en los que está, con su rol en cada uno, además de un archivo Markdown por sesión. Un aviso confirma <em>"Exported &lt;name&gt;'s record and N sessions to &lt;folder&gt;."</em> El aviso incluye un botón <strong>Show in folder</strong>. Exportar de nuevo sobrescribe los mismos nombres de archivo. Los registros de equipo no están vinculados a una persona y quedan fuera de esta exportación.</p>
 
         <h3>Exportar el plan de carrera y la página de un equipo</h3>
-        <p>El plan de carrera se exporta como Markdown o PDF desde su propio menú <strong>Export</strong> (consulta <a href="#career-export">Plan de carrera</a>), y la parte compartible de un equipo se exporta como un único archivo Markdown o como PDF (consulta <a href="#team-page">Exportar la página del equipo</a>). El informe de continuidad de un onboarding (consulta la <a href="{{ '/tools/trustline/docs/' | relative_url }}#onboarding">guía en inglés</a>) se guarda como Markdown o PDF con el mismo diseño impreso que el PDF de sesión, con una tabla de datos, y también ofrece <strong>Show in folder</strong>.</p>
+        <p>El plan de carrera se exporta como Markdown o PDF desde su propio menú <strong>Export</strong> (consulta <a href="#career-export">Plan de carrera</a>), y la parte compartible de un equipo se exporta como un único archivo Markdown o como PDF (consulta <a href="#team-page">Exportar la página del equipo</a>). El informe de continuidad de un onboarding (consulta <a href="#onboarding">Onboarding</a>) se guarda como Markdown o PDF con el mismo diseño impreso que el PDF de sesión, con una tabla de datos, y también ofrece <strong>Show in folder</strong>.</p>
+      </section>
+
+      <!-- SECTION: ONBOARDING -->
+      <section id="onboarding" class="docs-section">
+        <h2>🧵 Onboarding (incorporación)</h2>
+        <div class="protocol-box">
+          <div class="protocol-box__title">📖 Referencia del libro: Chapter 9 — Onboarding</div>
+          <p>El capítulo 9 describe un plan por fases (pre-boarding, preparation, orientation, guided contributions, independence) con revisiones a los 30, 60 y 90 días. Trustline convierte ese plan en un registro que conservas para cada persona que se incorpora, y envía los correos que el plan requiere solo cuando pulsas enviar.</p>
+        </div>
+
+        <h3>La carpeta de biblioteca y las plantillas</h3>
+        <p>Los planes salen de plantillas que son tuyas. En <a href="#settings-onboarding">Settings → Onboarding</a>, elige una <em>library folder</em>. Si eliges una carpeta vacía, Trustline escribe en ella la plantilla Engineer que incluye la aplicación, en <code>templates/engineer.md</code>; una carpeta que ya tiene contenido se deja como está y un archivo existente nunca se sobrescribe. Cada archivo <code>.md</code> que esté directamente dentro de <code>templates/</code> es una plantilla. El resto de la carpeta es tuyo: los archivos a los que apuntan los pasos. Si quieres versionarla, guárdala en Git o en una unidad sincronizada; Trustline la lee tal como está en el disco y no hace ninguna petición de red para ello. Una <em>Base URL</em> opcional permite enviar los archivos grandes como enlaces en lugar de adjuntos.</p>
+        <p>Una plantilla es un archivo Markdown con una cabecera breve (<code>name</code>, <code>family</code>, <code>roles</code>) y una línea por paso: un desfase en días (negativo si es anterior a la fecha de inicio), un rol, un tipo (<em>do</em>, <em>delegate</em>, <em>schedule</em> o <em>checkpoint</em>) y un título. Unas líneas opcionales bajo un paso lo precisan:</p>
+        <ul>
+          <li><code>files:</code> lista los documentos de la biblioteca que se envían con el paso, como rutas dentro de la carpeta de biblioteca. Las rutas que salen de ella se rechazan.</li>
+          <li><code>question:</code> añade a un punto de control una pregunta para llevar al 1:1.</li>
+          <li><code>shared: joiner</code> marca el paso como uno de los que se muestran a la persona que se incorpora en su propio mensaje.</li>
+          <li><code>tiers:</code> limita un paso a perfiles junior, mid o senior.</li>
+        </ul>
+        <p>Un error en una plantilla se indica con su línea y nunca oculta las plantillas válidas que la acompañan.</p>
+
+        <h3>Iniciar un onboarding</h3>
+        <p>Un onboarding se crea para quien se incorpora, ya sea una persona nueva o alguien que ya está a tu cargo, con la plantilla cuya familia coincide con su grupo del plan de carrera, o con otra que elijas. Asignas a una persona a cada rol de la plantilla (manager, buddy, RR. HH., TI y quien se incorpora). Los pasos guardan un desfase en días, no una fecha, así que al cambiar la fecha de inicio se mueven todos los pasos pendientes; un paso que ya has terminado conserva su fecha de finalización. Una fecha que caería en fin de semana pasa al día laborable más cercano, y una fecha que fijas a mano se respeta tal como la pusiste.</p>
+        <p>Un onboarding nuevo pregunta <strong>The joiner will be</strong>: <em>Your direct report</em> o <em>A colleague (not your direct report)</em>, por ejemplo un Product Owner que reporta a otra persona. Puedes cambiar la elección hasta <em>Joiner started</em>. En el caso de un colega, <em>Joiner started</em> pregunta <em>Who is joining?</em> y pide un correo de trabajo; después lo crea como colega (o enlaza uno que ya tengas) y lo añade al equipo. No pasa a estar a tu cargo y no tiene one-to-ones. Sus puntos de control aparecen en el propio onboarding, con las preguntas y tu nota privada, y esa nota queda fuera de todos los mensajes y exportaciones salvo del informe de continuidad. Cuando envías esa recomendación por correo, se ofrece como destinatario al manager del colega, junto a RR. HH. y a ti como manager. Los onboardings existentes siguen siendo planes de personas a tu cargo.</p>
+
+        <h3>Mensajes a quien se incorpora y a los roles</h3>
+        <p>Trustline redacta el plan, los próximos pasos y los archivos de cada paso como correos para quien se incorpora y para cada rol. Todos los mensajes se abren en una vista previa que puedes leer y copiar; no se envía nada hasta que pulsas enviar, y sale por tu propio <a href="#settings-email">relé de correo</a>. Los archivos viajan como adjuntos hasta un total de 7 MB. En la vista previa puedes enviar cualquier archivo como enlace, y cuando los adjuntos superarían el límite Trustline los enlaza a través de la Base URL; si no hay Base URL, te pide que enlaces algunos archivos antes de enviar. El mensaje para quien se incorpora contiene sus propios pasos y los pasos marcados con <code>shared: joiner</code>; una plantilla sin marcas mantiene la regla anterior (los pasos del manager y del buddy desde el primer día). Cada uno de los demás roles, como el buddy, TI o RR. HH., recibe solo sus propios pasos. Si quien se incorpora aún no tiene correo de trabajo, su mensaje va a RR. HH. para que lo reenvíe.</p>
+
+        <h3>Puntos de control en el one-to-one</h3>
+        <p>Cuando un one-to-one cae en un punto de control, la página de la sesión muestra un panel de punto de control con las preguntas de la plantilla y un cuadro para tus <strong>notas privadas</strong>. Las notas se quedan en el onboarding: nunca se escriben en la agenda de la sesión, nunca se envían en un correo de agenda y nunca se incluyen en una exportación de sesión. <strong>Add questions to agenda</strong> copia las preguntas del punto de control en la agenda como temas normales, sin repetir los que ya estén. El panel es de solo lectura cuando el one-to-one se ha cerrado u omitido, o cuando el onboarding ya no está activo.</p>
+        <p>Si un one-to-one se retrasa, muévelo a una fecha nueva, u omítelo si no va a celebrarse; el panel sigue a la nueva fecha, y una sesión omitida conserva solo las notas de punto de control que ya se hubieran tomado en ella.</p>
+
+        <h3>La recomendación de continuidad</h3>
+        <p>Al final del periodo de prueba registras una recomendación: <em>Continue</em> o <em>End</em>, con tu razonamiento por escrito. A partir de ella puedes crear un informe de continuidad, y es el único lugar donde aparecen las notas de los puntos de control. Guárdalo como Markdown o PDF, o envíalo por correo a las direcciones que escribas; nunca se envía a quien se incorpora. El informe es tu propia valoración escrita: no es un documento legal y no sustituye a tu proceso de RR. HH. Un informe guardado es un archivo normal de tu dispositivo, así que consérvalo o bórralo como cualquier otro archivo privado.</p>
+
+        <h3>Privacidad de los datos de onboarding</h3>
+        <p>Un onboarding se guarda en <code>onboardings.json</code> dentro de tu <a href="#privacy">carpeta de datos</a>, sin cifrar como el resto de los datos de Trustline. Contiene los nombres y las direcciones de correo de quien se incorpora, de RR. HH., de TI, del buddy y de cualquier otra persona que asignes, el plan y sus pasos, tus notas privadas de los puntos de control, y tu recomendación con su razonamiento. Las copias de seguridad y las exportaciones completas de datos incluyen ese archivo. La carpeta de biblioteca no forma parte de ellas: es tu propia carpeta, y la versionas tú.</p>
       </section>
 
       <!-- SECTION: CAREER PATH -->
@@ -975,13 +1013,13 @@ Your message here.
         </figure>
 
         <h3 id="settings-onboarding">Onboarding</h3>
-        <p>La biblioteca de plantillas con la que se crean los planes de <a href="{{ '/tools/trustline/docs/' | relative_url }}#onboarding">onboarding</a> (descritos en la guía en inglés). La tarjeta <strong>Template library</strong> tiene:</p>
+        <p>La biblioteca de plantillas con la que se crean los planes de <a href="#onboarding">onboarding</a>. La tarjeta <strong>Template library</strong> tiene:</p>
         <ul>
           <li><strong>Library folder:</strong> <strong>Choose folder</strong> la elige y <strong>Forget folder</strong> deja de usarla. Una carpeta vacía recibe la plantilla Engineer como punto de partida. Las copias de seguridad no copian esta carpeta.</li>
           <li><strong>Base URL for links to library files (optional):</strong> la dirección web donde pueden abrirse los archivos de la biblioteca. Los correos enlazan un archivo como esta dirección seguida de la ruta del archivo en la biblioteca. Déjala vacía para adjuntar siempre los archivos.</li>
           <li><strong>Your name, for the end of onboarding emails</strong>, y después <strong>Save</strong>.</li>
         </ul>
-        <p>La tarjeta <strong>Templates found</strong> lista cada plantilla de la carpeta con su número de pasos, archivo, familia, fases y roles, y cualquier archivo que no pueda usarse. Un onboarding también puede ser para alguien que se incorpora como colega (no como persona a tu cargo): la guía en inglés describe esa opción.</p>
+        <p>La tarjeta <strong>Templates found</strong> lista cada plantilla de la carpeta con su número de pasos, archivo, familia, fases y roles, y cualquier archivo que no pueda usarse.</p>
 
         <h3 id="settings-email">Email relay</h3>
         <p>El relé es lo que usan <em>Send agenda</em>, <em>Check for replies</em> y <em>Email as…</em>. Trustline envía a través de tu propia cuenta de correo; no tiene servidor de correo propio. La sección empieza explicando dónde va la contraseña: en el almacén de credenciales del propio sistema operativo (Keychain, Credential Manager o Secret Service), nunca en un archivo que escriba esta aplicación.</p>
@@ -1060,6 +1098,8 @@ Your message here.
           <li><code>positions.json</code>, <code>groups.json</code> y <code>career-path-layout.json</code>: el plan de carrera (viven en la carpeta compartida si has definido una).</li>
           <li><code>teams.json</code> y <code>team-interactions.json</code>, además de una carpeta <code>teams/&lt;id&gt;/</code> para cada equipo con <code>working-agreements.md</code>, <code>health-checks.json</code>, <code>experiments.json</code> y <code>scoreboard.json</code>.</li>
           <li><code>trash.json</code>: las personas que esperan a que pasen sus treinta días.</li>
+          <li><code>onboardings.json</code>: tus <a href="#onboarding">onboardings</a>. Contiene los nombres y las direcciones de correo de quien se incorpora, de RR. HH., de TI, del buddy y de otras personas asignadas, el plan y sus pasos, tus notas privadas de los puntos de control y tu recomendación de continuidad con su razonamiento, sin cifrar como los demás archivos. Los informes que guardas a partir de él son archivos normales, donde tú los pongas.</li>
+          <li>La carpeta de biblioteca de onboarding que eliges en <a href="#settings-onboarding">Settings → Onboarding</a>: las plantillas y los archivos a los que apuntan los pasos. Está donde tú la pongas, no en la carpeta de datos, y las copias de seguridad no la incluyen.</li>
           <li><code>trustline.log</code>: un pequeño registro de diagnóstico. Anota ubicaciones de archivos e identificadores de registros, nunca nombres ni nada que hayas escrito: cada fragmento entrecomillado se sustituye antes de escribirse. Cuando supera 1 MiB se renombra a <code>trustline.log.1</code> en el siguiente arranque, reemplazando cualquier anterior, de modo que ocupa unos dos megabytes como máximo. Nunca sale de tu equipo; puedes abrirlo, o enviárselo a alguien a mano si quieres ayuda.</li>
         </ul>
         <p>Un pequeño <code>preferences.json</code> recuerda tus ajustes, incluidos el host y el usuario del correo (nunca la contraseña), la carpeta y la programación de las copias de seguridad y, si usas las copias en GitHub, el nombre del repositorio. El token de GitHub y la contraseña de cifrado de las copias van al llavero de tu sistema, nunca a un archivo. Siempre está en la carpeta predeterminada de datos de aplicación, incluso si mueves los datos, para que la aplicación pueda encontrar el resto. En macOS y Linux, los archivos solo son legibles por tu cuenta de usuario. Se escriben de forma atómica para que un guardado interrumpido nunca deje un registro a medias, y un archivo en un formato antiguo se copia a una copia <code>.bak</code> a su lado (por ejemplo <code>reports.json.v0.bak</code>) la primera vez que lo lee la nueva versión, antes de que se guarde nada encima. Esa copia nunca se sobrescribe, de modo que se mantiene como la copia previa a la actualización, y puedes borrarla cuando estés satisfecho con la actualización. Si un archivo no puede leerse al arrancar, Trustline lo deja exactamente como estaba, nunca guarda sobre él y lo nombra en un diálogo con un botón <em>Open data folder</em>. Tus datos no están cifrados en reposo; solo las copias de seguridad pueden estarlo, cuando lo activas.</p>
