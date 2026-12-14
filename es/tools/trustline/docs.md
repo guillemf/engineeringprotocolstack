@@ -2,7 +2,7 @@
 layout: default
 title: "Guía de Usuario de Trustline y Documentación del Protocolo LAN"
 subtitle: "La capa LAN de The Engineering Protocol Stack"
-description: "Guía completa y referencia de Trustline v1.3.0: lleva one-to-ones estructurados, mantén un plan de carrera que tu equipo pueda ver y haz visible la salud del equipo como líder de ingeniería."
+description: "Guía completa y referencia de Trustline v1.4.0: lleva one-to-ones estructurados, mantén un plan de carrera que tu equipo pueda ver y haz visible la salud del equipo como líder de ingeniería."
 needs_tools: true
 permalink: /es/tools/trustline/docs/
 lang: es
@@ -12,7 +12,7 @@ alt_lang_url: /tools/trustline/docs/
 <div class="docs-wrap">
   <header class="docs-header">
     <div class="docs-meta">
-      <span class="badge">App v1.3.0</span>
+      <span class="badge">App v1.4.0</span>
       <span class="badge">Arquitectura de la capa LAN</span>
       <span>Publicado para <a href="https://engineeringprotocolstack.com">The Engineering Protocol Stack</a></span>
     </div>
@@ -41,6 +41,7 @@ alt_lang_url: /tools/trustline/docs/
           <li><a href="#sessions">Sesiones y tareas</a></li>
           <li><a href="#replies">Consultar respuestas</a></li>
           <li><a href="#exports">Exportaciones y correo</a></li>
+          <li><a href="#onboarding">Onboarding</a></li>
         </ul>
       </div>
 
@@ -72,7 +73,7 @@ alt_lang_url: /tools/trustline/docs/
       <div class="docs-nav-group">
         <div class="docs-nav-title">Referencia del sistema</div>
         <ul class="docs-nav-list">
-          <li><a href="#preferences">Preferencias</a></li>
+          <li><a href="#settings">Ajustes</a></li>
           <li><a href="#updates">Actualizaciones</a></li>
           <li><a href="#privacy">Privacidad y datos</a></li>
           <li><a href="#keyboard-shortcuts">Atajos de teclado</a></li>
@@ -133,7 +134,7 @@ alt_lang_url: /tools/trustline/docs/
         </table>
 
         <h3>Cómo se relaciona Trustline con Threadline</h3>
-        <p>Threadline protege tu atención; Trustline protege tus relaciones. Comparten lenguaje de diseño y modelo de privacidad, y las une un único puente deliberadamente pequeño: las tareas que te corresponden en los one-to-ones pueden entregarse a la Inbox de Threadline como archivos de texto plano (consulta <a href="#preferences-handoff">Threadline hand-off</a>). Las aplicaciones no comparten proceso, base de datos ni llamadas de red. Un compromiso que adquieres con una persona de tu equipo en Trustline se convierte en una tarea que procesas en Threadline, que es exactamente lo que el libro propone: el compromiso se adquiere en la capa LAN y se cumple en la capa CPU.</p>
+        <p>Threadline protege tu atención; Trustline protege tus relaciones. Comparten lenguaje de diseño y modelo de privacidad, y las une un único puente deliberadamente pequeño: las tareas que te corresponden en los one-to-ones pueden entregarse a la Inbox de Threadline como archivos de texto plano (consulta <a href="#settings-handoff">Threadline hand-off</a>). Las aplicaciones no comparten proceso, base de datos ni llamadas de red. Un compromiso que adquieres con una persona de tu equipo en Trustline se convierte en una tarea que procesas en Threadline, que es exactamente lo que el libro propone: el compromiso se adquiere en la capa LAN y se cumple en la capa CPU.</p>
 
         <figure class="docs-figure">
           <img src="{{ '/assets/images/trustline/docs/Trustline-Shell-direct-reports-overview.png' | relative_url }}" alt="Trustline main window with the Direct reports section open and a scheduled one-to-one session for Mara Lindqvist displayed">
@@ -189,7 +190,7 @@ alt_lang_url: /tools/trustline/docs/
             <tr>
               <td><strong>Un camino de incorporación deliberado</strong></td>
               <td>Solo de forma indirecta: una <a href="#direct-reports">cadencia</a> semanal para quien se incorpora, el espacio <em>Career development</em> para las conversaciones de 30/60/90, los acuerdos de trabajo como el "cómo trabajamos" escrito, y el plan de carrera como respuesta a "qué aspecto tiene hacerlo bien aquí".</td>
-              <td>El plan de incorporación en sí. Trustline incluye un módulo de onboarding: plantillas en una carpeta de biblioteca, mensajes a la persona que se incorpora y a cada rol, puntos de control en el 1:1 con notas privadas y un informe de recomendación de continuidad. La <a href="{{ '/tools/trustline/docs/' | relative_url }}#onboarding">guía en inglés</a> lo describe en detalle.</td>
+              <td>El plan de incorporación en sí. El <a href="#onboarding">módulo de onboarding</a>: el plan del capítulo 9 con sus puntos de control a 30/60/90 días, guardado por cada persona que se incorpora, con los correos que requiere y una recomendación de continuidad por escrito al final.</td>
             </tr>
             <tr>
               <td><strong>Crecimiento visible</strong></td>
@@ -229,7 +230,7 @@ alt_lang_url: /tools/trustline/docs/
           <li><strong>Windows:</strong> Windows 10 o posterior, de 64 bits. El instalador aún no está firmado con un certificado de desarrollador de pago, así que Windows indicará que no puede verificar el editor. Elige <strong>More info</strong> y después <strong>Run anyway</strong>.</li>
           <li><strong>Linux:</strong> un AppImage para Ubuntu 22.04 y equivalentes, o un paquete <code>.deb</code> para Debian 12+, Ubuntu 22.04+ y derivadas.</li>
         </ul>
-        <p>La ventana se abre a 1100 por 720 píxeles y no puede hacerse más pequeña, de modo que la cabecera del equipo, la fila de pestañas y las tarjetas conservan su disposición completa.</p>
+        <p>La ventana se abre a 1100 por 720 píxeles y puede estrecharse hasta 768 píxeles de ancho. Todas las pantallas funcionan con esa anchura.</p>
 
         <h3>Primer arranque</h3>
         <p>Trustline se abre sin secuencia de bienvenida y sin datos de ejemplo. El panel principal dice <em>"Select a direct report on the left, or add your first one, to start a 1-on-1."</em></p>
@@ -248,7 +249,7 @@ alt_lang_url: /tools/trustline/docs/
         </ol>
 
         <h3>La ventana de un vistazo</h3>
-        <p>La <strong>barra de actividad</strong> estrecha de la izquierda elige la sección de datos con la que trabajas. Sus tres secciones son <strong>Direct reports</strong> (personas a tu cargo), <strong>Career path</strong> (plan de carrera) y <strong>Teams</strong> (equipos); más abajo hay dos botones. <strong>Help</strong> (un icono de interrogación) está sobre el separador del pie y abre esta guía de usuario en tu navegador, y <strong>Preferences</strong> (el engranaje) está en el pie, a la altura del pie de la propia barra lateral. La <strong>barra lateral</strong> lista los registros de esa sección y contiene sus formularios "Add". El <strong>panel principal</strong> muestra el registro que hayas seleccionado.</p>
+        <p>La <strong>barra de actividad</strong> estrecha de la izquierda elige la sección de datos con la que trabajas. Sus tres secciones son <strong>Direct reports</strong> (personas a tu cargo), <strong>Career path</strong> (plan de carrera) y <strong>Teams</strong> (equipos); más abajo hay dos botones. <strong>Help</strong> (un icono de interrogación) está sobre el separador del pie y abre esta guía de usuario en tu navegador, y <strong>Settings</strong> (el engranaje) está en el pie, a la altura del pie de la propia barra lateral. La <strong>barra lateral</strong> lista los registros de esa sección y contiene sus formularios "Add". El <strong>panel principal</strong> muestra el registro que hayas seleccionado.</p>
 
         <h3>Dónde viven tus datos</h3>
         <p>Todo se guarda en la carpeta estándar de datos de aplicación de tu sistema operativo, en una carpeta llamada <code>trustline</code>:</p>
@@ -257,10 +258,10 @@ alt_lang_url: /tools/trustline/docs/
           <li><strong>Windows:</strong> <code>%APPDATA%\trustline</code></li>
           <li><strong>Linux:</strong> <code>~/.local/share/trustline</code></li>
         </ul>
-        <p>Puedes elegir otra ubicación en <a href="#preferences-data">Preferences → Data</a>. Los archivos se pueden leer sin la aplicación: cada one-to-one es un archivo Markdown y el resto es JSON plano. <a href="#privacy">Privacidad y datos</a> los enumera.</p>
+        <p>Puedes elegir otra ubicación en <a href="#settings-data">Settings → Data</a>. Los archivos se pueden leer sin la aplicación: cada one-to-one es un archivo Markdown y el resto es JSON plano. <a href="#privacy">Privacidad y datos</a> los enumera.</p>
 
         <h3>Claro, oscuro o la elección del sistema</h3>
-        <p>Trustline sigue la elección de tres opciones de Obsidian: <strong>Adapt to system</strong>, <strong>Light</strong> o <strong>Dark</strong>. Cámbiala en <a href="#preferences-appearance">Preferences → Appearance</a>; se aplica al instante y, con "Adapt to system", sigue al sistema operativo en directo.</p>
+        <p>Trustline sigue la elección de tres opciones de Obsidian: <strong>Adapt to system</strong>, <strong>Light (Forest Slate)</strong> o <strong>Dark (Forest Night)</strong>. Cámbiala en <a href="#settings-appearance">Settings → Appearance</a>; se aplica al instante y, con "Adapt to system", sigue al sistema operativo en directo.</p>
 
         <figure class="docs-figure">
           <img src="{{ '/assets/images/trustline/docs/Trustline-Start-dark-theme.png' | relative_url }}" alt="Trustline in dark theme with the Direct reports section open and a one-to-one displayed">
@@ -301,7 +302,7 @@ alt_lang_url: /tools/trustline/docs/
         </figure>
 
         <h3>La página de la persona</h3>
-        <p>Al seleccionar a una persona se abre su página. La cabecera muestra el nombre, después una línea como <em>Payments Engineer (Level N) · Mid trust · biweekly cadence</em> (el nivel aparece cuando está definido) y la dirección de correo, si consta. A su lado hay tres botones: <strong>Edit</strong>, <strong>Export this report's data</strong> y <strong>Delete report</strong>. Debajo de la cabecera están el selector de sesión y la sesión actual, que se tratan en la sección siguiente.</p>
+        <p>Al seleccionar a una persona se abre su página. La cabecera muestra el nombre, después una línea como <em>Payments Engineer (Level N) · Mid trust · biweekly cadence</em> (el nivel aparece cuando está definido) y la dirección de correo, si consta. Cuando tienes una línea de dependencia sobre la persona en algún equipo (consulta <a href="#team-schema">Schema</a>), una etiqueta junto al correo indica cómo te relacionas con ella: <em>Disciplinary</em>, <em>Functional</em> o <em>Disciplinary &amp; Functional</em>. Es texto, no solo color, y no aparece cuando ninguna de las dos líneas es tuya. A su lado hay tres botones: <strong>Edit</strong>, <strong>Export this report's data</strong> y <strong>Delete report</strong>. Debajo de la cabecera están el selector de sesión y la sesión actual, que se tratan en la sección siguiente.</p>
 
         <h3>Editar a una persona</h3>
         <p><strong>Edit</strong> sustituye la página por un formulario titulado <em>Edit &lt;name&gt;</em> con los mismos seis campos. Aquí se registra una promoción: cambia la <strong>Position</strong> (y el <strong>Level</strong>) y el grado de confianza que muestra la página cambia con ellos, porque siempre se lee a través de la posición. El formulario termina con <strong>Save</strong>, <strong>Cancel</strong> y <strong>Delete report</strong>.</p>
@@ -324,11 +325,11 @@ alt_lang_url: /tools/trustline/docs/
           <figcaption>La confirmación de eliminación. Como la acción es destructiva, el foco empieza en Cancel para que un Enter accidental no elimine nada.</figcaption>
         </figure>
 
-        <p>Una persona eliminada sale de la plantilla y se retira de todos los equipos en los que estaba. Aparece entonces un aviso que dice <em>"&lt;name&gt; moved to Trash."</em> con un botón <strong>Undo</strong> que permanece quince segundos. Pasado ese tiempo, la persona espera en <a href="#preferences-trash">Preferences → Data → Trash</a> durante 30 días, junto con sus sesiones y pertenencias a equipos, y puede restaurarse desde allí. Al restaurar se recuperan las tres cosas.</p>
+        <p>Una persona eliminada sale de la plantilla y se retira de todos los equipos en los que estaba. Aparece entonces un aviso que dice <em>"&lt;name&gt; moved to Trash."</em> con un botón <strong>Undo</strong> que permanece quince segundos. Pasado ese tiempo, la persona espera en <a href="#settings-trash">Settings → Data → Recovery &amp; trash</a> durante 30 días, junto con sus sesiones y pertenencias a equipos, y puede restaurarse desde allí. Al restaurar se recuperan las tres cosas.</p>
 
         <figure class="docs-figure">
           <img src="{{ '/assets/images/trustline/docs/Trustline-Reports-undo-toast.png' | relative_url }}" alt="Toast reading Noor Haddadi moved to Trash with an Undo button in the corner of the window">
-          <figcaption>El aviso Undo tras eliminar: quince segundos para cambiar de opinión sin abrir Preferences.</figcaption>
+          <figcaption>El aviso Undo tras eliminar: quince segundos para cambiar de opinión sin abrir Settings.</figcaption>
         </figure>
       </section>
 
@@ -435,7 +436,7 @@ alt_lang_url: /tools/trustline/docs/
           <p><em>"Create a shared agenda where both of you contribute topics before the meeting."</em> El Chapter 10 pide una plantilla que lleve el seguimiento de las reuniones anteriores y que enumere de qué quieren hablar ambas personas. El Chapter 9.1 añade que un one-to-one es el lugar para hablar de <em>la persona</em>, lo cual solo es posible si ha tenido antes la oportunidad de decirlo.</p>
         </div>
 
-        <p>El relé de correo permite compartir la agenda antes de la reunión y hace que las propuestas de la persona vuelvan a la sesión. Es opcional, funciona a través de las cuentas de correo que configuras tú y está desactivado hasta que lo configuras en <a href="#preferences-email">Preferences → Email relay</a>.</p>
+        <p>El relé de correo permite compartir la agenda antes de la reunión y hace que las propuestas de la persona vuelvan a la sesión. Es opcional, funciona a través de las cuentas de correo que configuras tú y está desactivado hasta que lo configuras en <a href="#settings-email">Settings → Email relay</a>.</p>
 
         <h3>Send agenda</h3>
         <p>En la parte superior de una sesión abierta, <strong>Send agenda</strong> envía por correo a la persona la agenda actual. El correo se titula <em>"Agenda for our 1-on-1 on September 29"</em> (con la fecha de esa sesión), saluda a la persona por su nombre y lista las cinco categorías con lo que ya hayas escrito en cada una, o <em>"(nothing noted yet)"</em>. Termina invitando a responder, pidiendo este formato para poder leerlo limpiamente:</p>
@@ -453,7 +454,7 @@ Your message here.
         </figure>
 
         <h3>Check for replies</h3>
-        <p>El botón de flechas circulares de la cabecera de Direct reports, <strong>Check for replies</strong>, busca en tu buzón respuestas a las agendas que has enviado. Necesita los ajustes IMAP opcionales (consulta <a href="#preferences-email">Email relay</a>). Mientras se ejecuta, un aviso dice <em>"Checking for replies…"</em>; después se convierte en uno de estos:</p>
+        <p>El botón de flechas circulares de la cabecera de Direct reports, <strong>Check for replies</strong>, busca en tu buzón respuestas a las agendas que has enviado. Necesita los ajustes IMAP opcionales (consulta <a href="#settings-email">Email relay</a>). Mientras se ejecuta, un aviso dice <em>"Checking for replies…"</em>; después se convierte en uno de estos:</p>
         <ul>
           <li><em>"No new replies."</em></li>
           <li><em>"Added N proposed topics."</em> (o <em>topic</em> si es uno)</li>
@@ -477,12 +478,12 @@ Your message here.
       <!-- SECTION: EXPORTS -->
       <section id="exports" class="docs-section">
         <h2>📤 Exportaciones y correo</h2>
-        <p>Trustline exporta a cuatro escalas: una sesión, una persona, el plan de carrera y un equipo. (La exportación completa de datos y la copia de seguridad están en <a href="#preferences-backup">Preferences</a>.) No se sube nada a ningún sitio; cada exportación es un archivo o una carpeta que eliges tú.</p>
+        <p>Trustline exporta a cuatro escalas: una sesión, una persona, el plan de carrera y un equipo. (La exportación completa de datos y la copia de seguridad están en <a href="#settings-backup">Settings</a>.) Una exportación nunca se sube a ningún sitio; cada una es un archivo o una carpeta que eliges tú. (La única excepción es la <a href="#settings-github-backup">copia de seguridad en GitHub</a>, opcional, que es una copia de seguridad y no una exportación.)</p>
 
         <h3 id="exports-session">Exportar una sesión</h3>
         <p>El menú <strong>Export</strong>, junto a <em>Save notes</em> al pie de una sesión abierta, convierte la sesión que estás viendo en un archivo. Tiene cuatro acciones:</p>
         <ul>
-          <li><strong>Save as Markdown</strong> y <strong>Save as PDF</strong> abren el diálogo de guardado del sistema, y junto al botón aparece un breve <em>Saved.</em></li>
+          <li><strong>Save as Markdown</strong> y <strong>Save as PDF</strong> abren el diálogo de guardado del sistema. Un aviso confirma después que se ha guardado y ofrece <strong>Show in folder</strong>, que abre la carpeta en Finder o en el Explorador con el archivo nuevo seleccionado.</li>
           <li><strong>Email as Markdown</strong> y <strong>Email as PDF</strong> preguntan <em>"Send to this email address:"</em>, rellenado con la dirección de la persona (puedes introducir otra), y envían el archivo como adjunto a través del relé configurado; después confirman con <em>Sent to &lt;address&gt;.</em></li>
         </ul>
 
@@ -491,13 +492,50 @@ Your message here.
           <figcaption>El menú Export de la sesión: el mismo resultado tanto si lo guardas como si lo envías.</figcaption>
         </figure>
 
-        <p>Los PDF se componen con la tipografía Inter incrustada, de modo que los nombres con caracteres latinos extendidos, griegos y cirílicos se conservan. Un carácter que la fuente no puede dibujar, como un emoji, aparece como un rombo (◇) en lugar de desaparecer, y Trustline te avisa cuando ocurre. Las tareas abiertas llevan una casilla vacía y las terminadas una casilla marcada. El aspecto del PDF sigue a <a href="#preferences-appearance">Preferences → Appearance → PDF export theme</a>. Una exportación enviada por correo puede llevar la marca de Trustline y una línea de crédito, o ir como texto plano, según el ajuste <em>Signature</em> de Email relay.</p>
+        <p>El PDF se compone como un documento impreso: una portada con la fecha de la sesión y el nombre de la persona, una cabecera corrida y <em>Page X of Y</em> en cada página, incluso en una exportación de una sola página. El nombre de la persona figura también en cada pie. Las notas de varias líneas conservan sus saltos de línea y se ajustan limpiamente bajo su viñeta. Las tareas abiertas llevan una casilla vacía y las terminadas una casilla marcada. Los PDF usan las tipografías propias del diseño y, como alternativa, una Inter incrustada, de modo que los nombres con caracteres latinos extendidos, griegos y cirílicos se conservan. Un carácter que ninguna de las dos fuentes puede dibujar, como un emoji, aparece como un rombo (◇) en lugar de desaparecer, y Trustline te avisa cuando ocurre. El aspecto del PDF sigue a <a href="#settings-appearance">Settings → Appearance → PDF export theme</a>. Una exportación enviada por correo puede llevar la marca de Trustline y una línea de crédito, o ir como texto plano, según el ajuste <em>Signature</em> de Email relay.</p>
 
         <h3 id="exports-report">Exportar los datos de una persona</h3>
-        <p><strong>Export this report's data</strong>, en la cabecera de la persona, te entrega todo lo que Trustline guarda sobre ella, por ejemplo para atender una solicitud de acceso a datos. Elige una carpeta; Trustline crea una subcarpeta con el nombre de la dirección de correo de la persona (o su identificador si no la tiene) que contiene <code>report.md</code>, con su nombre, rol, posición, nivel, grado de confianza, correo, cadencia y los equipos en los que está, con su rol en cada uno, además de un archivo Markdown por sesión. Un aviso confirma <em>"Exported &lt;name&gt;'s record and N sessions to &lt;folder&gt;."</em> Exportar de nuevo sobrescribe los mismos nombres de archivo. Los registros de equipo no están vinculados a una persona y quedan fuera de esta exportación.</p>
+        <p><strong>Export this report's data</strong>, en la cabecera de la persona, te entrega todo lo que Trustline guarda sobre ella, por ejemplo para atender una solicitud de acceso a datos. Elige una carpeta; Trustline crea una subcarpeta con el nombre de la dirección de correo de la persona (o su identificador si no la tiene) que contiene <code>report.md</code>, con su nombre, rol, posición, nivel, grado de confianza, correo, cadencia y los equipos en los que está, con su rol en cada uno, además de un archivo Markdown por sesión. Un aviso confirma <em>"Exported &lt;name&gt;'s record and N sessions to &lt;folder&gt;."</em> El aviso incluye un botón <strong>Show in folder</strong>. Exportar de nuevo sobrescribe los mismos nombres de archivo. Los registros de equipo no están vinculados a una persona y quedan fuera de esta exportación.</p>
 
         <h3>Exportar el plan de carrera y la página de un equipo</h3>
-        <p>El plan de carrera se exporta como Markdown o PDF desde su propio menú <strong>Export</strong> (consulta <a href="#career-export">Plan de carrera</a>), y la parte compartible de un equipo se exporta como un único archivo Markdown (consulta <a href="#team-page">Exportar la página del equipo</a>).</p>
+        <p>El plan de carrera se exporta como Markdown o PDF desde su propio menú <strong>Export</strong> (consulta <a href="#career-export">Plan de carrera</a>), y la parte compartible de un equipo se exporta como un único archivo Markdown o como PDF (consulta <a href="#team-page">Exportar la página del equipo</a>). El informe de continuidad de un onboarding (consulta <a href="#onboarding">Onboarding</a>) se guarda como Markdown o PDF con el mismo diseño impreso que el PDF de sesión, con una tabla de datos, y también ofrece <strong>Show in folder</strong>.</p>
+      </section>
+
+      <!-- SECTION: ONBOARDING -->
+      <section id="onboarding" class="docs-section">
+        <h2>🧵 Onboarding (incorporación)</h2>
+        <div class="protocol-box">
+          <div class="protocol-box__title">📖 Referencia del libro: Chapter 9 — Onboarding</div>
+          <p>El capítulo 9 describe un plan por fases (pre-boarding, preparation, orientation, guided contributions, independence) con revisiones a los 30, 60 y 90 días. Trustline convierte ese plan en un registro que conservas para cada persona que se incorpora, y envía los correos que el plan requiere solo cuando pulsas enviar.</p>
+        </div>
+
+        <h3>La carpeta de biblioteca y las plantillas</h3>
+        <p>Los planes salen de plantillas que son tuyas. En <a href="#settings-onboarding">Settings → Onboarding</a>, elige una <em>library folder</em>. Si eliges una carpeta vacía, Trustline escribe en ella la plantilla Engineer que incluye la aplicación, en <code>templates/engineer.md</code>; una carpeta que ya tiene contenido se deja como está y un archivo existente nunca se sobrescribe. Cada archivo <code>.md</code> que esté directamente dentro de <code>templates/</code> es una plantilla. El resto de la carpeta es tuyo: los archivos a los que apuntan los pasos. Si quieres versionarla, guárdala en Git o en una unidad sincronizada; Trustline la lee tal como está en el disco y no hace ninguna petición de red para ello. Una <em>Base URL</em> opcional permite enviar los archivos grandes como enlaces en lugar de adjuntos.</p>
+        <p>Una plantilla es un archivo Markdown con una cabecera breve (<code>name</code>, <code>family</code>, <code>roles</code>) y una línea por paso: un desfase en días (negativo si es anterior a la fecha de inicio), un rol, un tipo (<em>do</em>, <em>delegate</em>, <em>schedule</em> o <em>checkpoint</em>) y un título. Unas líneas opcionales bajo un paso lo precisan:</p>
+        <ul>
+          <li><code>files:</code> lista los documentos de la biblioteca que se envían con el paso, como rutas dentro de la carpeta de biblioteca. Las rutas que salen de ella se rechazan.</li>
+          <li><code>question:</code> añade a un punto de control una pregunta para llevar al 1:1.</li>
+          <li><code>shared: joiner</code> marca el paso como uno de los que se muestran a la persona que se incorpora en su propio mensaje.</li>
+          <li><code>tiers:</code> limita un paso a perfiles junior, mid o senior.</li>
+        </ul>
+        <p>Un error en una plantilla se indica con su línea y nunca oculta las plantillas válidas que la acompañan.</p>
+
+        <h3>Iniciar un onboarding</h3>
+        <p>Un onboarding se crea para quien se incorpora, ya sea una persona nueva o alguien que ya está a tu cargo, con la plantilla cuya familia coincide con su grupo del plan de carrera, o con otra que elijas. Asignas a una persona a cada rol de la plantilla (manager, buddy, RR. HH., TI y quien se incorpora). Los pasos guardan un desfase en días, no una fecha, así que al cambiar la fecha de inicio se mueven todos los pasos pendientes; un paso que ya has terminado conserva su fecha de finalización. Una fecha que caería en fin de semana pasa al día laborable más cercano, y una fecha que fijas a mano se respeta tal como la pusiste.</p>
+        <p>Un onboarding nuevo pregunta <strong>The joiner will be</strong>: <em>Your direct report</em> o <em>A colleague (not your direct report)</em>, por ejemplo un Product Owner que reporta a otra persona. Puedes cambiar la elección hasta <em>Joiner started</em>. En el caso de un colega, <em>Joiner started</em> pregunta <em>Who is joining?</em> y pide un correo de trabajo; después lo crea como colega (o enlaza uno que ya tengas) y lo añade al equipo. No pasa a estar a tu cargo y no tiene one-to-ones. Sus puntos de control aparecen en el propio onboarding, con las preguntas y tu nota privada, y esa nota queda fuera de todos los mensajes y exportaciones salvo del informe de continuidad. Cuando envías esa recomendación por correo, se ofrece como destinatario al manager del colega, junto a RR. HH. y a ti como manager. Los onboardings existentes siguen siendo planes de personas a tu cargo.</p>
+
+        <h3>Mensajes a quien se incorpora y a los roles</h3>
+        <p>Trustline redacta el plan, los próximos pasos y los archivos de cada paso como correos para quien se incorpora y para cada rol. Todos los mensajes se abren en una vista previa que puedes leer y copiar; no se envía nada hasta que pulsas enviar, y sale por tu propio <a href="#settings-email">relé de correo</a>. Los archivos viajan como adjuntos hasta un total de 7 MB. En la vista previa puedes enviar cualquier archivo como enlace, y cuando los adjuntos superarían el límite Trustline los enlaza a través de la Base URL; si no hay Base URL, te pide que enlaces algunos archivos antes de enviar. El mensaje para quien se incorpora contiene sus propios pasos y los pasos marcados con <code>shared: joiner</code>; una plantilla sin marcas mantiene la regla anterior (los pasos del manager y del buddy desde el primer día). Cada uno de los demás roles, como el buddy, TI o RR. HH., recibe solo sus propios pasos. Si quien se incorpora aún no tiene correo de trabajo, su mensaje va a RR. HH. para que lo reenvíe.</p>
+
+        <h3>Puntos de control en el one-to-one</h3>
+        <p>Cuando un one-to-one cae en un punto de control, la página de la sesión muestra un panel de punto de control con las preguntas de la plantilla y un cuadro para tus <strong>notas privadas</strong>. Las notas se quedan en el onboarding: nunca se escriben en la agenda de la sesión, nunca se envían en un correo de agenda y nunca se incluyen en una exportación de sesión. <strong>Add questions to agenda</strong> copia las preguntas del punto de control en la agenda como temas normales, sin repetir los que ya estén. El panel es de solo lectura cuando el one-to-one se ha cerrado u omitido, o cuando el onboarding ya no está activo.</p>
+        <p>Si un one-to-one se retrasa, muévelo a una fecha nueva, u omítelo si no va a celebrarse; el panel sigue a la nueva fecha, y una sesión omitida conserva solo las notas de punto de control que ya se hubieran tomado en ella.</p>
+
+        <h3>La recomendación de continuidad</h3>
+        <p>Al final del periodo de prueba registras una recomendación: <em>Continue</em> o <em>End</em>, con tu razonamiento por escrito. A partir de ella puedes crear un informe de continuidad, y es el único lugar donde aparecen las notas de los puntos de control. Guárdalo como Markdown o PDF, o envíalo por correo a las direcciones que escribas; nunca se envía a quien se incorpora. El informe es tu propia valoración escrita: no es un documento legal y no sustituye a tu proceso de RR. HH. Un informe guardado es un archivo normal de tu dispositivo, así que consérvalo o bórralo como cualquier otro archivo privado.</p>
+
+        <h3>Privacidad de los datos de onboarding</h3>
+        <p>Un onboarding se guarda en <code>onboardings.json</code> dentro de tu <a href="#privacy">carpeta de datos</a>, sin cifrar como el resto de los datos de Trustline. Contiene los nombres y las direcciones de correo de quien se incorpora, de RR. HH., de TI, del buddy y de cualquier otra persona que asignes, el plan y sus pasos, tus notas privadas de los puntos de control, y tu recomendación con su razonamiento. Las copias de seguridad y las exportaciones completas de datos incluyen ese archivo. La carpeta de biblioteca no forma parte de ellas: es tu propia carpeta, y la versionas tú.</p>
       </section>
 
       <!-- SECTION: CAREER PATH -->
@@ -565,6 +603,8 @@ Your message here.
 
         <p>Al seleccionar un itinerario se abre su editor: su <strong>Track name</strong> y <strong>What this track is for</strong> con un botón <strong>Save</strong>; una lista de casillas <strong>Positions on this track</strong> con <strong>Save positions</strong> (una posición pertenece a un único itinerario, así que marcar una que está en otro la mueve, y la lista indica <em>— on &lt;track&gt;</em> a su lado); y un botón rojo <strong>Delete track</strong>. Al eliminar se pregunta <em>"Delete this track? The positions on it stay on the ladder — they just stop being grouped."</em></p>
 
+        <p>Un itinerario también puede indicar quién puede dirigir a personas en el día a día. Su editor tiene un campo opcional <strong>Can direct day to day from:</strong>. Las opciones son <em>Anyone in this family</em> o una de las posiciones y niveles de contribuidor individual del itinerario, en orden de escalera. Las posiciones de Leadership siempre cumplen el requisito, y las posiciones sin itinerario, o en un itinerario sin peldaño, no tienen restricción. El peldaño se aplica cuando fijas una <a href="#team-schema">línea del día a día</a>: un rechazo nombra a la persona y su posición. Una línea que deja de cumplir el requisito más adelante se conserva, y su tarjeta en la pestaña Schema lo indica con calma. Las escaleras de ejemplo que añadas fijan el peldaño en su primera posición senior, y las exportaciones del plan de carrera nombran el peldaño de cada itinerario.</p>
+
         <figure class="docs-figure">
           <img src="{{ '/assets/images/trustline/docs/Trustline-Career-track-editor.png' | relative_url }}" alt="Track editor for Individual contributor showing name, purpose, a checklist of positions on the track and a Delete track button">
           <figcaption>El editor de un itinerario. Los itinerarios son presentación: eliminar uno nunca elimina una posición.</figcaption>
@@ -592,7 +632,8 @@ Your message here.
         </figure>
 
         <h3 id="career-export">Exportar el plan de carrera</h3>
-        <p>El menú <strong>Export</strong> de la cabecera de la barra lateral ofrece <strong>Save as Markdown</strong> y <strong>Save as PDF</strong>, un documento de toda la escalera que puedes llevar a una reunión de calibración, a un comité de promociones o a una conversación con tu propio manager. Un aviso confirma <em>"Career path saved as Markdown."</em> (o PDF). Escape cierra el menú y devuelve el foco a su botón.</p>
+        <p>El menú <strong>Export</strong> de la cabecera de la barra lateral ofrece <strong>Save as Markdown</strong> y <strong>Save as PDF</strong>, un documento de toda la escalera que puedes llevar a una reunión de calibración, a un comité de promociones o a una conversación con tu propio manager. Un aviso confirma <em>"Career path saved as Markdown."</em> (o PDF) y ofrece <strong>Show in folder</strong>. Escape cierra el menú y devuelve el foco a su botón.</p>
+        <p>La exportación sigue a la pestaña en la que estás: <em>All families</em> exporta todo, la pestaña de una familia exporta solo esa familia (una promoción hacia otra familia sigue nombrándose, y el nombre del archivo incluye la familia) y <em>Unassigned</em> exporta solo las posiciones que no están en ninguna familia. El PDF se compone como un documento impreso: una portada con la fecha de exportación y los recuentos, un índice de familias y, para cada familia, un mapa de progresión (posiciones en columnas por paso de promoción, unidas por flechas en ángulo recto, con una leyenda de los grados de confianza) seguido de una tarjeta por posición con su alcance, sus criterios de promoción y sus niveles. Las tarjetas nunca se parten entre páginas, y cada página lleva una cabecera corrida y <em>Page X of Y</em>. El mapa usa la disposición automática, no la que hayas hecho en el canvas, así que el PDF se ve igual sea cual sea la disposición del canvas. El archivo Markdown no cambia.</p>
 
         <figure class="docs-figure">
           <img src="{{ '/assets/images/trustline/docs/Trustline-Career-export-menu.png' | relative_url }}" alt="Export menu open in the Career path sidebar header offering Save as Markdown and Save as PDF">
@@ -604,7 +645,7 @@ Your message here.
           <p><em>"Everyone should be paid in line with their level. New joiners should be hired within the compensation boundaries of the level they are joining."</em> El método de niveles del Chapter 8 (alcance, autonomía e impacto, evaluados por la propia persona, el manager y sus pares, y luego calibrados) es una práctica, no un formulario. Trustline guarda la escalera y el lugar de cada persona en ella; las evidencias y la conversación de calibración siguen siendo tuyas, y las bandas salariales quedan fuera de su alcance.</p>
         </div>
 
-        <p>También se admite una escalera compartida: en <a href="#preferences-shared-path">Preferences → Data → Shared career path</a> puedes apuntar el plan de carrera a una carpeta compartida con otros managers, de modo que todos trabajen con la misma definición de lo que significa un nivel. La regla del libro es que un rol debe significar lo mismo en todos los equipos.</p>
+        <p>También se admite una escalera compartida: en <a href="#settings-shared-path">Settings → Data → Shared career path</a> puedes apuntar el plan de carrera a una carpeta compartida con otros managers, de modo que todos trabajen con la misma definición de lo que significa un nivel. La regla del libro es que un rol debe significar lo mismo en todos los equipos.</p>
       </section>
 
       <!-- SECTION: TEAMS -->
@@ -622,7 +663,7 @@ Your message here.
           <figcaption>Añadir un equipo. El propósito responde a la primera afirmación de la capa LAN: una comprensión compartida de por qué existe el equipo.</figcaption>
         </figure>
 
-        <p>Al seleccionar un equipo se abre una cabecera con su nombre y propósito, un selector <strong>Topology</strong> y un botón <strong>Export team page…</strong>, sobre siete pestañas: <strong>Roster</strong>, <strong>Working agreements</strong>, <strong>Decisions</strong>, <strong>Health</strong>, <strong>Experiments</strong>, <strong>Scoreboard</strong> e <strong>Interactions</strong>.</p>
+        <p>Al seleccionar un equipo se abre una cabecera con su nombre y propósito, un selector <strong>Topology</strong> y un botón <strong>Export team page…</strong>, sobre ocho pestañas: <strong>Roster</strong>, <strong>Schema</strong>, <strong>Working agreements</strong>, <strong>Decisions</strong>, <strong>Health</strong>, <strong>Experiments</strong>, <strong>Scoreboard</strong> e <strong>Interactions</strong>.</p>
 
         <h3>Topología</h3>
         <p>La sección de Team Topologies del Chapter 10 dice: <em>"Structure is not bureaucracy—it is clarity."</em> El selector <strong>Topology</strong> clasifica el equipo en uno de los cuatro tipos que describe el capítulo:</p>
@@ -662,7 +703,7 @@ Your message here.
         <p>El resumen de rituales que hay debajo muestra cuatro grupos breves: <strong>Last health check</strong> (<em>fecha · N of 5 on average</em>, o <em>Never checked.</em>), <strong>Active experiments</strong> (cada uno con su fecha de revisión, marcada <em>overdue</em> cuando ha pasado), <strong>Scoreboard</strong> (<em>metric: now → target</em>) e <strong>Interactions</strong> (<em>other team · mode</em>).</p>
 
         <p>Bajo el resumen está la lista de miembros. Cada fila muestra un avatar, el nombre y <em>job title · career position</em>. Un campo de texto contiene <strong>el rol de la persona en este equipo</strong> (cambia al salir del campo), y un botón <strong>Remove</strong> la saca del equipo tras preguntar <em>"Remove from team?"</em>. Al quitarla sigue siendo una persona a tu cargo. Tres campos son deliberadamente distintos: la <em>posición</em> es su peldaño en la escalera, el <em>job title</em> es como la llama su empresa y el <em>team role</em> es el papel que desempeña aquí.</p>
-        <p>El desplegable <strong>Add member</strong> ofrece una lista <strong>Direct report</strong> (solo personas que aún no están en el equipo) y <strong>Role on this team</strong>, un campo de texto libre que sugiere los roles anteriores. <strong>Team settings</strong> contiene <strong>Name</strong> y <strong>Purpose</strong> con <strong>Save</strong>, y un botón rojo <strong>Delete team</strong> que advierte <em>"Its working agreements, decisions log, health checks, experiments, scoreboard and interactions with other teams all go with it. Everyone on it stays one of your direct reports. This can't be undone."</em></p>
+        <p>El desplegable <strong>Add member</strong> pregunta primero <strong>Who you are adding</strong>: <em>Direct report</em> o <em>Colleague</em> (consulta más abajo). Para una persona a tu cargo ofrece una lista con las que aún no están en el equipo; en ambos casos <strong>Role on this team</strong> es un campo de texto libre que sugiere los roles anteriores. <strong>Team settings</strong> contiene <strong>Name</strong> y <strong>Purpose</strong> con <strong>Save</strong>, y un botón rojo <strong>Delete team</strong> que advierte <em>"Its working agreements, decisions log, health checks, experiments, scoreboard and interactions with other teams all go with it. Everyone on it stays one of your direct reports. This can't be undone."</em></p>
 
         <figure class="docs-figure">
           <img src="{{ '/assets/images/trustline/docs/Trustline-Teams-roster-members.png' | relative_url }}" alt="Member rows for Mara Lindqvist, Priya Raghunathan and Noor Haddadi each with an editable team role and a Remove button, with the Add member and Team settings disclosures open below">
@@ -670,6 +711,21 @@ Your message here.
         </figure>
 
         <p>El libro es claro: una instantánea no es una fotografía, sino una señal en directo; revísala cada trimestre, tras una reorganización y tras un incidente grave. En la práctica, es cuando editas los roles aquí.</p>
+
+        <h4>Colegas que no son personas a tu cargo</h4>
+        <p>Un equipo puede incluir a personas que no dependen de ti, como un Product Owner que reporta a otra persona. En <strong>Add member</strong> elige <em>Colleague</em> y después un colega que ya tengas o crea uno en el momento (nombre, cargo y, opcionalmente, correo). Un colega cuenta en el número de miembros y en los roles del equipo y aparece en la plantilla como <em>Not a direct report</em>. Nunca aparece en Direct reports y no tiene one-to-ones. <strong>Remove</strong> saca al colega del equipo pero lo conserva entre tus colegas. Un colega que está en un equipo no puede eliminarse hasta que lo quites.</p>
+        <p>Cuando hay una línea de dependencia definida, la fila de la plantilla añade <em>Disciplinary: … · Functional: …</em>, y un manager de fuera del equipo se muestra como <em>(external)</em>.</p>
+
+        <h3 id="team-schema">Schema: quién dirige a quién</h3>
+        <p>La pestaña <strong>Schema</strong>, junto a Roster, dibuja un árbol con tu raíz en ti. Alterna entre <strong>Day-to-day (functional)</strong> y <strong>HR line (disciplinary)</strong>: en cada vista, cada miembro cuelga de su manager real, y la otra línea aparece como una pequeña etiqueta cuando difiere. Los managers de fuera del equipo aparecen como raíces propias y nunca cuentan en el número de miembros, y los miembros sin línea en la vista actual se listan aparte. Selecciona a un miembro para fijar sus líneas en un panel lateral; desde allí también puedes añadir, editar o eliminar colegas (eliminar pregunta antes, y un colega que sigue en uso en un equipo o en una línea se rechaza, indicando dónde). Trustline rechaza una línea que haría que alguien fuera el manager de su propio manager, en cualquiera de las dos líneas. Solo una persona a tu cargo en una posición de Leadership puede ser el manager de RR. HH. de alguien; los colegas y tú siempre podéis. Para la línea del día a día decide <a href="#career-tracks">el peldaño del itinerario</a> quién cumple el requisito, y el panel lateral ofrece solo a esas personas. Los equipos existentes se ven igual hasta que fijas una línea.</p>
+
+        <figure class="docs-figure">
+          <img src="{{ '/assets/images/trustline/docs/Trustline-Teams-schema.png' | relative_url }}" alt="Schema tab of a team with the Day-to-day and HR line toggle, the manager at the root and members below with their reporting lines">
+          <figcaption>La pestaña Schema: un árbol por vista, con la raíz en ti.</figcaption>
+        </figure>
+
+        <h3 id="team-colleagues">La lista Colleagues</h3>
+        <p><strong>Colleagues</strong>, bajo la lista de equipos, muestra a cada colega con su cargo y dónde se usa (por ejemplo <em>Member of Payments; Disciplinary manager of Ada Lovelace</em>, o <em>Not used</em>). Abre uno para editarlo o eliminarlo, o pulsa <strong>New colleague</strong>. Un cambio de nombre se ve a la vez en todas las tarjetas de Schema, y un colega que no está en ningún equipo y no dirige a nadie puede encontrarse aquí y eliminarse.</p>
 
         <h3 id="team-agreements">Acuerdos de trabajo (Working agreements)</h3>
         <div class="protocol-box">
@@ -771,14 +827,17 @@ Your message here.
 
         <p>La pestaña <strong>Experiments</strong> es donde los hallazgos de un chequeo se convierten en acción. Cuando está vacía dice <em>"Nothing being tried yet. One to three small experiments out of a health check is the usual dose."</em> Los experimentos activos se listan primero. Cada uno muestra su título y una insignia de estado, un <em>Review &lt;date&gt;</em>, una insignia <em>Review overdue</em> cuando esa fecha ha pasado con el experimento aún activo, su <em>Success signal</em> y, si se han definido, la hipótesis, el responsable, las notas y el chequeo de salud que lo motivó.</p>
         <p>El estado puede cambiarse directamente en la fila, desde un desplegable: <em>Planned</em>, <em>In progress</em>, <em>Reviewed — it worked</em>, <em>Reviewed — it didn't</em> o <em>Cancelled</em>. Cada fila tiene también <strong>Edit</strong> y <strong>Delete</strong>. Marcar un experimento como cancelado conserva el registro de que se probó, lo cual es mejor que eliminarlo.</p>
+
+        <p>Un experimento revisado o cancelado muestra <em>Concluded &lt;date&gt;</em>, el día en que pasó a ese estado, y los <strong>Learnings</strong> que anotó el equipo. Los experimentos antiguos siguen mostrando su fecha de revisión prevista. Un botón <strong>Run again</strong> en un experimento revisado o cancelado abre el formulario <em>Start an experiment</em> con su título, hipótesis, responsable, señal de éxito y chequeo de salud ya rellenados, listo para una nueva fecha de revisión. No se guarda nada hasta que pulses <strong>Start</strong>, y el original queda como estaba.</p>
         <p><strong>Start an experiment</strong> pide:</p>
         <ul>
           <li><strong>Title:</strong> obligatorio.</li>
-          <li><strong>Hypothesis (optional) — what you expect to happen.</strong></li>
+          <li><strong>Hypothesis (optional) — what you expect to happen.</strong> Mientras está vacío, el cuadro sugiere la forma <em>We believe … will … measured by …</em>.</li>
           <li><strong>Owner (optional):</strong> un miembro del equipo, o quien corresponda.</li>
           <li><strong>Success signal — how you'll know it worked:</strong> obligatorio. La indicación del libro es una medida concreta y observable.</li>
           <li><strong>Review date:</strong> obligatorio. Es la fecha de revisión que pide el libro.</li>
           <li><strong>Notes (optional).</strong></li>
+          <li><strong>Learnings (optional) — what the team learned:</strong> lo que el equipo sacó de él una vez terminado.</li>
           <li><strong>Prompted by:</strong> se ofrece al crear uno, si el equipo tiene algún chequeo: vincula el experimento con el chequeo que lo sugirió. Un vínculo no puede reasignarse después.</li>
         </ul>
         <p>Pulsa <strong>Start</strong> (o <strong>Save</strong> al editar). En la demostración, Payments Platform tiene tres experimentos en tres estados: <em>"Rotate an interrupt shield weekly"</em> está en curso, <em>"Stop deploying on Fridays"</em> está revisado y funcionó (ahora es un acuerdo de trabajo) y <em>"Hand the ledger service to its consumers"</em> está planificado.</p>
@@ -803,8 +862,9 @@ Your message here.
         <ul>
           <li><strong>Metric:</strong> el nombre, como <em>Change failure rate</em>.</li>
           <li><strong>What it measures (optional).</strong></li>
-          <li><strong>Where it is now</strong> y <strong>Where it should be:</strong> texto libre, de modo que un porcentaje, una duración y un simple recuento puedan convivir en la misma tabla.</li>
+          <li><strong>Where it is now</strong> y <strong>Where it should be:</strong> texto libre por defecto, de modo que un porcentaje, una duración y un simple recuento puedan convivir en la misma tabla. Cuando fijas una dirección (más abajo), ambos deben ser números, escritos y mostrados en tu propio formato numérico (por ejemplo <em>2,5</em> o <em>1.200,5</em>), y el formulario muestra cómo se guardará cada valor antes de que guardes.</li>
           <li><strong>Unit (optional):</strong> por ejemplo <em>ms</em>, <em>%</em>, <em>per week</em>.</li>
+          <li><strong>Direction (optional) — which way is better:</strong> <em>Higher is better</em>, <em>Lower is better</em> o <em>Hit the target</em>. Con una dirección, la fila indica <em>on track</em> u <em>off track</em>. Las métricas sin dirección conservan el texto libre, como <em>green</em>, exactamente igual que antes.</li>
         </ul>
         <p>Cada fila muestra <em>now → target</em> y un <em>Updated &lt;date&gt;</em> que la aplicación fija cada vez que guardas. Las filas tienen <strong>Edit</strong> y <strong>Delete</strong> (<em>"Drop metric?"</em>). En la demostración, Payments Platform sigue la tasa de fallos de cambios (14 %, objetivo por debajo del 10 %), el tiempo de restauración (42 min, objetivo por debajo de 1 hora), el trabajo no planificado (38 %, objetivo por debajo del 20 %) y los endpoints del ledger traspasados (5, objetivo 12).</p>
 
@@ -824,10 +884,11 @@ Your message here.
         <ul>
           <li><strong>The other team:</strong> obligatorio, elegido entre tus otros equipos (queda fijo una vez registrado).</li>
           <li><strong>Mode:</strong> <em>Collaboration</em> (trabajar estrechamente durante un periodo definido; es costoso y debe ser temporal), <em>X-as-a-Service</em> (un equipo consume lo que el otro ofrece, con un mínimo de idas y venidas; debe ser duradero) o <em>Facilitation</em> (un equipo acompaña al otro y se retira).</li>
+          <li><strong>Who provides? / Who facilitates?</strong> (solo X-as-a-Service y Facilitation): cuál de los dos equipos ofrece el servicio o facilita. Collaboration es simétrica y no tiene este campo.</li>
           <li><strong>Notes (optional).</strong></li>
           <li><strong>Review date (optional):</strong> cuándo preguntarse si el modo sigue siendo el adecuado.</li>
         </ul>
-        <p>Cada fila muestra el nombre del otro equipo, su modo, las notas, si las hay, y un <em>Review &lt;date&gt;</em>, con <strong>Edit</strong> y <strong>Delete</strong>. Eliminar borra el registro de ambos equipos. En la demostración, Checkout Experience consume la API de pagos de Payments Platform como <em>X-as-a-Service</em>, con fecha de revisión 2026-11-30.</p>
+        <p>Cada fila muestra el nombre del otro equipo, su modo, las notas, si las hay, y un <em>Review &lt;date&gt;</em>, con <strong>Edit</strong> y <strong>Delete</strong>. Eliminar borra el registro de ambos equipos. Cuando hay una dirección definida, cada equipo la lee desde su propio lado: <em>We provide to &lt;team&gt;</em> y <em>&lt;team&gt; provides to us</em>, o <em>We facilitate &lt;team&gt;</em> y <em>&lt;team&gt; facilitates us</em>. En la demostración, Checkout Experience consume la API de pagos de Payments Platform como <em>X-as-a-Service</em>, con fecha de revisión 2026-11-30.</p>
 
         <figure class="docs-figure">
           <img src="{{ '/assets/images/trustline/docs/Trustline-Teams-interactions.png' | relative_url }}" alt="Interactions tab for Checkout Experience showing one record with Payments Platform in X-as-a-Service mode, notes and a review date">
@@ -843,20 +904,22 @@ Your message here.
           <p><em>"Always keep in mind that this is a team exercise, and you are not looking for guilty individuals… present it as a whole and don't point to specific behaviors or individuals."</em></p>
         </div>
 
-        <p>Una página de equipo es la parte del registro de un equipo que pertenece al equipo, escrita como un único archivo Markdown que puedes dejar en una wiki o en un repositorio. En la cabecera del equipo, <strong>Export team page…</strong> abre un pequeño menú con dos opciones sin marcar y un botón <strong>Export…</strong>. Púlsalo, elige una carpeta y Trustline escribe allí <code>&lt;team name&gt;.md</code> y confirma <em>"Team page saved to &lt;path&gt;."</em> Exportar de nuevo reemplaza el mismo archivo y no toca nada más de la carpeta. Escape cierra el menú.</p>
+        <p>Una página de equipo es la parte del registro de un equipo que pertenece al equipo, escrita como un único archivo que puedes dejar en una wiki o en un repositorio, o repartir. En la cabecera del equipo, <strong>Export team page…</strong> abre un pequeño menú con tres opciones sin marcar, una elección <strong>Format</strong> y un botón <strong>Export…</strong>. <strong>Format</strong> es <em>Markdown</em> (por defecto) o <em>PDF</em>. Pulsa <strong>Export…</strong>, elige una carpeta y Trustline escribe allí <code>&lt;team name&gt;.md</code> (o <code>.pdf</code>) y confirma <em>"Team page saved to &lt;path&gt;."</em> con un botón <strong>Show in folder</strong>. Exportar de nuevo reemplaza el mismo archivo y no toca nada más de la carpeta. Escape cierra el menú.</p>
 
         <figure class="docs-figure">
           <img src="{{ '/assets/images/trustline/docs/Trustline-TeamPage-export-menu.png' | relative_url }}" alt="Export team page menu open showing the Include latest health scores and Include career path checkboxes and an Export button">
           <figcaption>El menú de exportación: las dos secciones opcionales empiezan sin marcar, porque lo que sale de tus notas privadas es decisión tuya.</figcaption>
         </figure>
 
-        <p><strong>Siempre se incluye:</strong> el nombre y el propósito del equipo, la fecha de exportación, los miembros con sus roles en el equipo, el registro de decisiones, el tipo de equipo y sus interacciones con otros equipos (modo y fecha de revisión), el marcador y los experimentos (estado, hipótesis, señal de éxito, responsable y fecha de revisión).</p>
+        <p><strong>Siempre se incluye:</strong> el nombre y el propósito del equipo, la fecha de exportación, los miembros con sus roles en el equipo (un colega se marca como <em>(not a direct report)</em> y nunca se escribe su correo), el registro de decisiones, el tipo de equipo y sus interacciones con otros equipos (modo y fecha de revisión), el marcador y los experimentos (estado, hipótesis, señal de éxito, responsable y fecha de revisión).</p>
         <p><strong>Se incluye solo si lo marcas para esa exportación:</strong></p>
         <ul>
           <li><strong>Include latest health scores:</strong> añade una sección <em>Team health</em> con la puntuación más reciente de cada tema y la fecha en que se evaluó.</li>
           <li><strong>Include career path:</strong> añade todo el plan de carrera como una sección anidada.</li>
+          <li><strong>Include reporting lines:</strong> añade una sección <em>Reporting lines</em> que replica la <a href="#team-schema">pestaña Schema</a>: un árbol Day to day y otro HR line, con los managers de fuera marcados y los miembros sin manager listados aparte. Cada miembro muestra además las dos líneas, contigo escrito con tu propio nombre, y una sección <em>Managers outside the team</em> da el cargo de cada uno. Un equipo sin líneas se exporta como antes, y no aparece ningún correo.</li>
         </ul>
         <p><strong>Nunca se incluye, por diseño:</strong> nada de tus one-to-ones (sesiones, notas de agenda, tareas), el correo ni el cargo de una persona, las notas de los chequeos de salud ni las notas de experimentos o interacciones. El documento no tiene sitio donde ponerlos, así que ningún ajuste puede filtrarlos.</p>
+        <p>El <strong>PDF</strong> se compone como un resumen impreso: una portada con el nombre del equipo, su propósito, el número de miembros y su topología; una tabla de plantilla que marca a los colegas y a los managers de fuera del equipo, con las líneas de dependencia una junto a otra; y una cuadrícula para decisiones, métricas, experimentos y salud. Con el plan de carrera marcado añade una vista general de familias y una tarjeta por posición, pero solo para las familias que cubren un rol que alguien del equipo desempeña (el archivo Markdown sigue listándolas todas). Las tablas repiten su cabecera en cada página y un título nunca queda al final de una página. El PDF usa el tema que elegiste en <a href="#settings-appearance">Settings → Appearance → PDF export theme</a>.</p>
 
         <figure class="docs-figure">
           <img src="{{ '/assets/images/trustline/docs/Trustline-TeamPage-exported-markdown.png' | relative_url }}" alt="The exported Payments Platform Markdown file open in a text editor showing members, decisions, team topology, scoreboard and experiments sections">
@@ -864,52 +927,40 @@ Your message here.
         </figure>
       </section>
 
-      <!-- SECTION: PREFERENCES -->
-      <section id="preferences" class="docs-section">
-        <h2>⚙️ Preferencias (Preferences)</h2>
-        <p>El engranaje al pie de la barra de actividad abre <strong>Preferences</strong>, un diálogo con cuatro páginas: <strong>Appearance</strong>, <strong>Data</strong>, <strong>Email relay</strong> y <strong>About</strong>. Ciérralo con la <strong>×</strong> de la esquina o haciendo clic fuera. La mayoría de los selectores se guardan en el momento en que los cambias.</p>
+      <!-- SECTION: SETTINGS -->
+      <section id="settings" class="docs-section">
+        <h2>⚙️ Ajustes (Settings)</h2>
+        <p>El engranaje al pie de la barra de actividad abre <strong>Settings</strong>, una pantalla completa propia. (Antes de la 1.4.0 era una ventana emergente llamada Preferences; tus ajustes se conservaron tal cual.) Sus secciones aparecen en la lista de la izquierda: <strong>Appearance</strong>, <strong>Data</strong>, <strong>Onboarding</strong>, <strong>Email relay</strong> y <strong>About</strong>. Cada una agrupa sus opciones en tarjetas con título, y el pie de la lista muestra la versión instalada y <em>Local-first storage</em>. Pulsa <kbd>Esc</kbd> o elige cualquier sección de la barra de actividad para volver donde estabas. No hay botón × y hacer clic fuera no la cierra. La mayoría de los selectores se guardan en el momento en que los cambias.</p>
 
-        <h3 id="preferences-appearance">Appearance</h3>
+        <h3 id="settings-appearance">Appearance</h3>
         <ul>
-          <li><strong>Base color scheme:</strong> <em>Adapt to system</em>, <em>Light</em> o <em>Dark</em>. Se aplica al instante.</li>
-          <li><strong>PDF export theme:</strong> con cuál de los aspectos propios de la aplicación se genera una sesión al exportarla como PDF, independientemente del esquema en pantalla: <em>Paper (light)</em>, <em>Circuit (dark)</em> o <em>Signal (light, cyan accent)</em>.</li>
+          <li><strong>Interface theme → Base color scheme:</strong> <em>Adapt to system</em>, <em>Light (Forest Slate)</em> o <em>Dark (Forest Night)</em>. Se aplica al instante.</li>
+          <li><strong>PDF export theme → Theme:</strong> con qué aspecto se genera un PDF, independientemente del esquema en pantalla: <em>Paper (light)</em>, <em>Forest Slate</em> o <em>High contrast</em> (negro puro sobre blanco, fácil de leer impreso). Se aplica a todos los PDF: sesiones, informes de continuidad, el plan de carrera y las páginas de equipo. Un tema elegido en una versión anterior se conserva: Circuit pasa a ser Forest Slate y Signal pasa a ser Paper.</li>
         </ul>
         <figure class="docs-figure">
-          <img src="{{ '/assets/images/trustline/docs/Trustline-Preferences-appearance.png' | relative_url }}" alt="Preferences Appearance page with the base color scheme selector and the PDF export theme selector">
+          <img src="{{ '/assets/images/trustline/docs/Trustline-Preferences-appearance.png' | relative_url }}" alt="Settings Appearance page with the base color scheme selector and the PDF export theme selector">
           <figcaption>Appearance: el esquema en pantalla y el tema del PDF se fijan de forma independiente.</figcaption>
         </figure>
 
-        <h3 id="preferences-data">Data</h3>
-        <p>La página Data es la más larga y contiene todo lo relativo a dónde viven tus registros y cómo salen.</p>
+        <h3 id="settings-data">Data</h3>
+        <p>La sección Data es la más larga. Tiene cuatro tarjetas y contiene todo lo relativo a dónde viven tus registros, cómo se copian y cómo salen: <strong>Storage locations</strong>, <strong>Threadline hand-off</strong>, <strong>Export &amp; backup</strong> y <strong>Recovery &amp; trash</strong>.</p>
 
         <h4>Ubicación del almacenamiento</h4>
-        <p>La página muestra <em>"Currently storing data at:"</em> y la carpeta activa. Para usar otra, escribe una ruta en <strong>Custom location</strong> (déjalo en blanco para usar la predeterminada) y pulsa <strong>Save</strong>; <strong>Reset to default</strong> vuelve atrás. El cambio surte efecto en el siguiente arranque, y la página dice <em>"Restart the app to start using &lt;path&gt;."</em> Cambiar la ubicación no mueve los archivos existentes. Cópialos primero, o empezarás con un registro vacío.</p>
+        <p>La tarjeta muestra <em>"Currently storing data at:"</em> y la carpeta activa. Para usar otra, escribe una ruta en <strong>Custom location</strong> (déjalo en blanco para usar la predeterminada) y pulsa <strong>Save</strong>; <strong>Reset to default</strong> vuelve atrás. El cambio surte efecto en el siguiente arranque, y la tarjeta dice <em>"Restart the app to start using &lt;path&gt;."</em> Cambiar la ubicación no mueve los archivos existentes. Cópialos primero, o empezarás con un registro vacío. Si la carpeta de datos está dentro de iCloud Drive, Dropbox, Google Drive, OneDrive o Box, la tarjeta indica qué servicio la sincroniza y te recuerda que la carpeta contiene tus notas privadas. No se bloquea nada y la carpeta se guarda como antes.</p>
         <figure class="docs-figure">
-          <img src="{{ '/assets/images/trustline/docs/Trustline-Preferences-data-location.png' | relative_url }}" alt="Preferences Data page showing the current data folder, a custom location field and Save and Reset to default buttons">
+          <img src="{{ '/assets/images/trustline/docs/Trustline-Preferences-data-location.png' | relative_url }}" alt="Settings Data page showing the current data folder, a custom location field and Save and Reset to default buttons">
           <figcaption>Ubicación de los datos: la predeterminada es la carpeta de datos de aplicación de tu sistema operativo.</figcaption>
         </figure>
 
-        <h4 id="preferences-trash">Trash</h4>
-        <p>Una persona eliminada espera aquí <strong>30 días</strong> con sus sesiones y pertenencias a equipos, y después se borra en el siguiente arranque. La papelera vacía dice <em>"The trash is empty."</em> Cada entrada muestra el nombre y bien <em>"N days until it is erased"</em>, bien <em>"Erased at the next launch"</em>, con dos botones:</p>
-        <ul>
-          <li><strong>Restore:</strong> recupera a la persona con sus sesiones y pertenencias a equipos.</li>
-          <li><strong>Delete forever:</strong> pide confirmación y después borra a esa persona al instante.</li>
-        </ul>
-        <p><strong>Empty trash</strong> (en rojo) borra todas las entradas tras confirmar. Las copias que exportaste o respaldaste conservan los datos, ya que Trustline nunca llega a ellas.</p>
+        <h4 id="settings-shared-path">Shared career path</h4>
+        <p>Un bloque dentro de Storage locations. Apunta el plan de carrera a una carpeta compartida con otras instalaciones (una carpeta de Dropbox, iCloud u OneDrive, o un recurso de red) para que todos trabajéis con la misma escalera. <em>"Reports and session notes above stay private — this only affects the career ladder."</em> Tiene su propio <strong>Custom location</strong>, <strong>Save</strong> y <strong>Reset to default</strong> y, como la ubicación de los datos, surte efecto tras un reinicio. Esta instalación se identifica como <em>user@device</em> en la línea de debajo, y esa etiqueta aparece en el error si otra instalación está guardando justo en el mismo momento. Que dos personas editen con segundos de diferencia es un riesgo raro y aceptado, y Trustline pide a una de ellas que lo intente de nuevo en lugar de sobrescribir en silencio a la otra.</p>
         <figure class="docs-figure">
-          <img src="{{ '/assets/images/trustline/docs/Trustline-Preferences-trash.png' | relative_url }}" alt="Trash list in Preferences with one deleted report showing days until it is erased and Restore and Delete forever buttons">
-          <figcaption>La papelera: treinta días de red de seguridad para una persona eliminada.</figcaption>
-        </figure>
-
-        <h4 id="preferences-shared-path">Shared career path</h4>
-        <p>Apunta el plan de carrera a una carpeta compartida con otras instalaciones (una carpeta de Dropbox, iCloud u OneDrive, o un recurso de red) para que todos trabajéis con la misma escalera. <em>"Reports and session notes above stay private — this only affects the career ladder."</em> Tiene su propio <strong>Custom location</strong>, <strong>Save</strong> y <strong>Reset to default</strong> y, como la ubicación de los datos, surte efecto tras un reinicio. Esta instalación se identifica como <em>user@device</em> en la línea de debajo, y esa etiqueta aparece en el error si otra instalación está guardando justo en el mismo momento. Que dos personas editen con segundos de diferencia es un riesgo raro y aceptado, y Trustline pide a una de ellas que lo intente de nuevo en lugar de sobrescribir en silencio a la otra.</p>
-        <figure class="docs-figure">
-          <img src="{{ '/assets/images/trustline/docs/Trustline-Preferences-shared-career-path.png' | relative_url }}" alt="Shared career path section of Preferences Data with the active location, a custom location field and the writer label line">
+          <img src="{{ '/assets/images/trustline/docs/Trustline-Preferences-shared-career-path.png' | relative_url }}" alt="Shared career path section of Settings Data with the active location, a custom location field and the writer label line">
           <figcaption>Una escalera compartida: una sola definición de lo que significa cada nivel, entre managers.</figcaption>
         </figure>
 
-        <h4 id="preferences-handoff">Threadline hand-off</h4>
-        <p>El puente hacia la Inbox de Threadline. <strong>Folder Threadline watches</strong> es la carpeta que has configurado como conector de texto plano en Threadline (déjala en blanco para que te la pida en la siguiente exportación). <strong>Save</strong> la guarda, <strong>Reset</strong> la olvida y <strong>Export my open action items</strong> escribe los archivos e informa <em>"Exported N open action items to Threadline (M removed)."</em></p>
+        <h4 id="settings-handoff">Threadline hand-off</h4>
+        <p>El puente hacia la Inbox de Threadline. <strong>Folder Threadline watches</strong> es la carpeta que has configurado como conector de texto plano en Threadline (déjala en blanco para que te la pida en la siguiente exportación). <strong>Save</strong> la guarda, <strong>Reset</strong> la olvida y <strong>Export my open action items</strong> escribe los archivos e informa <em>"Exported N open action items to Threadline (M removed)."</em> con un botón <strong>Show in folder</strong>.</p>
         <ul>
           <li><strong>Qué se exporta:</strong> las tareas abiertas que te corresponden. Las tareas de la otra persona, las terminadas y las notas de agenda nunca se exportan, y una tarea arrastrada durante varias sesiones se exporta una sola vez.</li>
           <li><strong>Formato:</strong> un archivo por tarea, llamado <code>trustline-action-&lt;id&gt;.md</code>, con exactamente una línea <code>- [ ] description</code>. Sin nombre de la persona y sin metadatos.</li>
@@ -917,35 +968,80 @@ Your message here.
           <li><strong>La redacción importa:</strong> Threadline identifica una línea por archivo y contenido, así que cambiar la redacción de una tarea exportada crea un segundo elemento en la Inbox. Escribe descripciones que se sostengan solas y nombren el proyecto o el tema.</li>
         </ul>
         <figure class="docs-figure">
-          <img src="{{ '/assets/images/trustline/docs/Trustline-Preferences-threadline-handoff.png' | relative_url }}" alt="Threadline hand-off section of Preferences Data with the folder field, Save, Reset and Export my open action items buttons">
+          <img src="{{ '/assets/images/trustline/docs/Trustline-Preferences-threadline-handoff.png' | relative_url }}" alt="Threadline hand-off section of Settings Data with the folder field, Save, Reset and Export my open action items buttons">
           <figcaption>El traspaso: un compromiso adquirido en la capa LAN se convierte en un elemento de la Inbox en la capa CPU.</figcaption>
         </figure>
 
-        <h4 id="preferences-backup">Exportación y copia de seguridad</h4>
-        <p><strong>Export all data</strong> copia todos los archivos de personas, sesiones, equipos y plan de carrera, exactamente como están en el disco, en una carpeta nueva llamada <em>Trustline export YYYY-MM-DD HHMMSS</em> dentro de una carpeta que eliges cada vez. <strong>Back up now</strong> hace lo mismo en la <strong>Backup folder</strong> que fijas una sola vez (déjala en blanco para que te la pida en la siguiente copia), en una carpeta llamada <em>trustline-backup-YYYYMMDD-HHMMSS</em>. <strong>Save</strong> y <strong>Reset</strong> gestionan esa carpeta.</p>
+        <h4 id="settings-backup">Exportación y copia de seguridad (Export &amp; backup)</h4>
+        <div class="protocol-box amber">
+          <div class="protocol-box__title">⚠️ Portátiles de trabajo y datos de la empresa</div>
+          <p>Las notas sobre las personas que gestionas son datos de trabajo. Si usas Trustline en un portátil de la empresa, pueden estar sujetas a la política de seguridad de tu empleador y al RGPD (GDPR). Guarda las copias de seguridad, y sobre todo cualquier repositorio de GitHub, solo en una ubicación que tu empresa haya aprobado.</p>
+        </div>
+        <p><strong>Export all data</strong> copia todos los archivos de personas, sesiones, equipos y plan de carrera, exactamente como están en el disco, en una carpeta nueva llamada <em>Trustline export YYYY-MM-DD HHMMSS</em> dentro de una carpeta que eliges cada vez. Una exportación es siempre una carpeta simple, nunca cifrada. <strong>Back up now</strong> hace una copia de seguridad en la <strong>Backup folder</strong> que fijas una sola vez (déjala en blanco para que te la pida en la siguiente copia): una carpeta llamada <em>trustline-backup-YYYYMMDD-HHMMSS</em> o, si activaste el <a href="#settings-encrypted-backups">cifrado</a>, un único archivo cifrado. <strong>Save</strong> y <strong>Reset</strong> gestionan esa carpeta. Cada una de estas acciones termina con un aviso y un botón <strong>Show in folder</strong>.</p>
         <ul>
-          <li>Nunca se reemplaza ni se elimina nada. Se rechaza un destino que ya existe, y una copia interrumpida se elimina en lugar de quedar con apariencia de terminada.</li>
+          <li>Nunca se reemplaza ni se elimina nada. Se rechaza un destino que ya existe, y una copia interrumpida se elimina en lugar de quedar con apariencia de terminada. Las copias antiguas permanecen hasta que las borras.</li>
           <li>La carpeta de copia de seguridad nunca se crea por ti, así que una unidad desconectada se notifica en lugar de sustituirse en silencio por una carpeta en el disco del sistema.</li>
           <li>Se excluyen el registro de diagnóstico y el archivo que contiene tu nombre de usuario de correo.</li>
-          <li>Las copias <strong>no están cifradas</strong> y conservan todo tal como estaba, papelera incluida. Eliminar definitivamente a una persona más adelante no alcanza a una copia que ya hiciste. Guárdalas en un lugar de confianza.</li>
-          <li>No hay programación ni limpieza: una copia se hace cuando pulsas el botón, y las antiguas permanecen hasta que las borras. Para restaurar, cierra la aplicación y copia los archivos de vuelta a la carpeta de datos.</li>
+          <li>Si no activas el cifrado, las copias <strong>no están cifradas</strong> y conservan todo tal como estaba, papelera incluida. Eliminar definitivamente a una persona más adelante no alcanza a una copia que ya hiciste. Guárdalas en un lugar de confianza.</li>
+          <li>Si la carpeta de copias está dentro de iCloud Drive, Dropbox, Google Drive, OneDrive o Box, Settings indica qué servicio la sincroniza y que las copias contienen tus notas privadas. No se bloquea nada.</li>
         </ul>
+        <p><strong>Back up automatically</strong> es <em>Off</em> (por defecto), <em>Daily</em> o <em>Weekly</em>. Si eliges Daily o Weekly sin una carpeta de copias guardada, se abre antes el selector de carpeta. Mientras Trustline está abierta, comprueba un minuto después de arrancar y después cada hora, y hace una copia cuando la última tiene más de 24 horas (Daily) o 7 días (Weekly), de modo que un portátil que estuvo cerrado el fin de semana hace la copia poco después de abrirlo. Hace la misma copia que Back up now y nunca se solapa con una copia manual ni con una restauración. <em>Last backup:</em> muestra cuándo terminó la última, y Back up now reinicia el contador. Si una copia no puede ejecutarse (la unidad no está conectada, falla la copia o el llavero no puede dar la contraseña de cifrado), no se abre ningún diálogo: Settings indica el motivo y Trustline lo intenta de nuevo una hora después.</p>
         <figure class="docs-figure">
-          <img src="{{ '/assets/images/trustline/docs/Trustline-Preferences-export-backup.png' | relative_url }}" alt="Export and backup section of Preferences Data with Export all data, a backup folder field and Back up now">
-          <figcaption>Exportación y copia de seguridad: una copia simple de archivos simples.</figcaption>
+          <img src="{{ '/assets/images/trustline/docs/Trustline-Preferences-export-backup.png' | relative_url }}" alt="Export and backup section of Settings Data with Export all data, a backup folder field and Back up now">
+          <figcaption>Exportación y copia de seguridad: una copia simple de archivos simples, o una cifrada.</figcaption>
         </figure>
 
-        <h3 id="preferences-email">Email relay</h3>
-        <p>El relé es lo que usan <em>Send agenda</em>, <em>Check for replies</em> y <em>Email as…</em>. Trustline envía a través de tu propia cuenta de correo; no tiene servidor de correo propio. La página empieza explicando dónde va la contraseña: en el almacén de credenciales del propio sistema operativo (Keychain, Credential Manager o Secret Service), nunca en un archivo que escriba esta aplicación.</p>
+        <h4 id="settings-encrypted-backups">Cifrar las copias de seguridad (Encrypt backups)</h4>
+        <p>Activa <strong>Encrypt backups with a passphrase</strong> (desactivado por defecto) y Back up now escribe un único archivo <code>trustline-backup-….tlbak</code> que no contiene nada en claro. Escribe la <strong>Passphrase (12 to 1,024 characters)</strong> y repítela en <strong>Repeat the passphrase</strong>, y pulsa <strong>Save passphrase</strong>. La contraseña de cifrado se guarda en el llavero de tu sistema y nunca en un archivo, un registro, una exportación o una copia de seguridad. Si la olvidas, Trustline no puede recuperar tus copias. Cambiarla protege solo las copias nuevas.</p>
+
+        <h4 id="settings-github-backup">Copias de seguridad en GitHub (GitHub backups)</h4>
+        <p>Desactivado por defecto. Cada copia de seguridad se sube además a un repositorio privado de GitHub que eliges, como un único archivo cifrado. Si lo activas, se envía una copia cifrada de tus datos a ese repositorio.</p>
         <ul>
-          <li><strong>Sending:</strong> <strong>SMTP host</strong> (p. ej. <em>smtp.example.com</em>), <strong>Port</strong> (p. ej. 587), <strong>Username</strong> y <strong>Password</strong>. Deja la contraseña en blanco en un guardado posterior para conservar la almacenada; si hay una definida, la etiqueta dice <em>"Password (already set — leave blank to keep it)"</em>.</li>
+          <li><strong>Configuración:</strong> escribe <strong>Repository (owner/name)</strong> y un <strong>Token</strong>, y pulsa <strong>Turn on</strong>. El token es un token de acceso personal de grano fino para ese único repositorio, con <em>Contents</em> en <em>Read and write</em>. Se guarda en el llavero de tu sistema y nunca en un archivo, un registro, una exportación o una copia de seguridad.</li>
+          <li><strong>El cifrado es obligatorio.</strong> Activarlo exige cifrar con una contraseña, porque toda copia en GitHub está cifrada, y el cifrado no puede desactivarse mientras las copias en GitHub estén activas. Trustline comprueba antes que el repositorio sea privado: uno público se rechaza y no se envía nada.</li>
+          <li><strong>Qué se envía:</strong> tras cada copia, manual o programada, el mismo archivo cifrado se sube como <code>trustline-backup.tlbak</code> con el mensaje <em>Trustline backup</em> y la fecha. El repositorio contiene un solo archivo y ningún nombre. <em>Every backup stays in the repository's history.</em></li>
+          <li><strong>Si falla:</strong> si no se puede llegar a GitHub, el token se rechaza, el repositorio es público o está lleno, o la copia supera los 50 MiB, tu copia local se completa igualmente, Settings indica el motivo y Trustline lo reintenta en su siguiente comprobación horaria sin hacer otra copia local.</li>
+          <li><strong>Turn off</strong> olvida el repositorio y borra el token del llavero. Las copias que ya están en GitHub permanecen allí hasta que las elimines en GitHub.</li>
+        </ul>
+
+        <figure class="docs-figure">
+          <img src="{{ '/assets/images/trustline/docs/Trustline-Settings-encrypted-github-backups.png' | relative_url }}" alt="Encrypt backups checkbox and the GitHub backups section of Settings Data with Repository and Token fields and a Turn on button">
+          <figcaption>Copias cifradas y la copia cifrada opcional en GitHub.</figcaption>
+        </figure>
+
+        <h4 id="settings-trash">Recuperación y papelera (Recovery &amp; trash)</h4>
+        <p>Esta tarjeta restaura desde una copia de seguridad y contiene la papelera. <strong>Restore from backup file…</strong> y <strong>Restore from backup folder…</strong> recuperan una copia, incluidas las carpetas simples hechas por versiones anteriores. Trustline siempre pide la contraseña de cifrado del archivo que restauras, y rechaza un archivo dañado, manipulado o inseguro y una copia hecha por una Trustline más reciente. Antes de restaurar guarda en tu carpeta de copias una copia <code>trustline-before-restore-…</code> de tus datos actuales y después se reabre con los datos restaurados. Un plan de carrera guardado en una carpeta compartida se deja como está. Cuando las copias en GitHub están activas aparece también <strong>Restore from GitHub…</strong>: elige una versión en la lista <strong>GitHub backup</strong>, que muestra cada una con su fecha y hora, y pulsa <strong>Restore this one…</strong>. Se restaura igual que un archivo de copia.</p>
+        <p>La papelera muestra cuántas personas contiene. Una persona eliminada espera aquí <strong>30 días</strong> con sus sesiones y pertenencias a equipos, y después se borra en el siguiente arranque. La papelera vacía dice <em>"The trash is empty."</em> Cada entrada muestra el nombre y bien <em>"N days until it is erased"</em>, bien <em>"Erased at the next launch"</em>, con dos botones:</p>
+        <ul>
+          <li><strong>Restore:</strong> recupera a la persona con sus sesiones y pertenencias a equipos.</li>
+          <li><strong>Delete forever:</strong> pide confirmación y después borra a esa persona al instante.</li>
+        </ul>
+        <p><strong>Empty trash</strong> (en rojo) borra todas las entradas tras confirmar. Las copias que exportaste o respaldaste conservan los datos, ya que Trustline nunca llega a ellas. Eso incluye las copias de un repositorio de GitHub.</p>
+        <figure class="docs-figure">
+          <img src="{{ '/assets/images/trustline/docs/Trustline-Preferences-trash.png' | relative_url }}" alt="Trash list in Settings with one deleted report showing days until it is erased and Restore and Delete forever buttons">
+          <figcaption>La papelera: treinta días de red de seguridad para una persona eliminada.</figcaption>
+        </figure>
+
+        <h3 id="settings-onboarding">Onboarding</h3>
+        <p>La biblioteca de plantillas con la que se crean los planes de <a href="#onboarding">onboarding</a>. La tarjeta <strong>Template library</strong> tiene:</p>
+        <ul>
+          <li><strong>Library folder:</strong> <strong>Choose folder</strong> la elige y <strong>Forget folder</strong> deja de usarla. Una carpeta vacía recibe la plantilla Engineer como punto de partida. Las copias de seguridad no copian esta carpeta.</li>
+          <li><strong>Base URL for links to library files (optional):</strong> la dirección web donde pueden abrirse los archivos de la biblioteca. Los correos enlazan un archivo como esta dirección seguida de la ruta del archivo en la biblioteca. Déjala vacía para adjuntar siempre los archivos.</li>
+          <li><strong>Your name, for the end of onboarding emails</strong>, y después <strong>Save</strong>.</li>
+        </ul>
+        <p>La tarjeta <strong>Templates found</strong> lista cada plantilla de la carpeta con su número de pasos, archivo, familia, fases y roles, y cualquier archivo que no pueda usarse.</p>
+
+        <h3 id="settings-email">Email relay</h3>
+        <p>El relé es lo que usan <em>Send agenda</em>, <em>Check for replies</em> y <em>Email as…</em>. Trustline envía a través de tu propia cuenta de correo; no tiene servidor de correo propio. La sección empieza explicando dónde va la contraseña: en el almacén de credenciales del propio sistema operativo (Keychain, Credential Manager o Secret Service), nunca en un archivo que escriba esta aplicación.</p>
+        <ul>
+          <li><strong>Sending (SMTP):</strong> <strong>SMTP host</strong> (p. ej. <em>smtp.example.com</em>), <strong>Port</strong> (p. ej. 587), <strong>Username</strong> y <strong>Password</strong>. Deja la contraseña en blanco en un guardado posterior para conservar la almacenada; si hay una definida, la etiqueta dice <em>"Password (already set — leave blank to keep it)"</em>.</li>
           <li><strong>Checking for replies (optional):</strong> <strong>IMAP host</strong> y <strong>Port</strong> (p. ej. 993). Usa el mismo usuario y la misma contraseña. Déjalo en blanco para enviar agendas sin recoger respuestas.</li>
-          <li><strong>Emailed exports → Signature:</strong> <em>Trustline mark and credit</em> o <em>None</em>. Se aplica a las exportaciones de sesión enviadas desde el menú Export; la agenda nunca se firma.</li>
+          <li><strong>Emailed exports → Signature:</strong> <em>Trustline mark and credit</em> o <em>Plain text only</em>. Se aplica a las exportaciones de sesión enviadas desde el menú Export; la agenda nunca se firma.</li>
           <li><strong>Save</strong> guarda los ajustes (<em>"Email relay settings saved."</em>), y <strong>Clear</strong> elimina el host, el puerto, el usuario y la contraseña almacenada.</li>
         </ul>
-        <p>Si el llavero del sistema no está disponible, por ejemplo en una sesión de Linux sin Secret Service, la página lo indica bajo el campo de contraseña: <em>"Kept for this session only — the system keychain isn't available. You'll be asked for it again next launch."</em> La contraseña se mantiene entonces en memoria durante esa sesión y nunca se escribe en el disco.</p>
+        <p>Si el llavero del sistema no está disponible, por ejemplo en una sesión de Linux sin Secret Service, la sección lo indica bajo el campo de contraseña: <em>"Kept for this session only — the system keychain isn't available. You'll be asked for it again next launch."</em> La contraseña se mantiene entonces en memoria durante esa sesión y nunca se escribe en el disco.</p>
         <figure class="docs-figure">
-          <img src="{{ '/assets/images/trustline/docs/Trustline-Preferences-email-relay-sending.png' | relative_url }}" alt="Email relay page of Preferences with SMTP host, port, username and password fields">
+          <img src="{{ '/assets/images/trustline/docs/Trustline-Preferences-email-relay-sending.png' | relative_url }}" alt="Email relay page of Settings with SMTP host, port, username and password fields">
           <figcaption>La mitad de envío del relé. El campo de contraseña nunca se rellena previamente.</figcaption>
         </figure>
         <figure class="docs-figure">
@@ -953,11 +1049,11 @@ Your message here.
           <figcaption>Consultar respuestas es opcional, y la firma de las exportaciones por correo puede desactivarse.</figcaption>
         </figure>
 
-        <h3 id="preferences-about">About</h3>
-        <p>La página About muestra el logotipo de Trustline, la versión instalada (por ejemplo <em>Version 1.3.0</em>), una línea que indica si existe una versión más reciente (<em>"Up to date."</em> o <em>"Version X is available."</em>), la nota <em>"Built on The Engineering Protocol Stack,"</em> y el selector de comprobación de actualizaciones que se describe a continuación.</p>
+        <h3 id="settings-about">About</h3>
+        <p>La sección About tiene dos tarjetas. La tarjeta <strong>Trustline</strong> muestra el logotipo, la versión instalada (por ejemplo <em>Version 1.4.0</em>), una línea que indica si existe una versión más reciente (<em>"Up to date."</em> o <em>"Version X is available."</em>) y la nota <em>"Built on The Engineering Protocol Stack."</em> La tarjeta <strong>Update check</strong> contiene el selector que se describe en <a href="#updates">Actualizaciones</a>.</p>
         <figure class="docs-figure">
-          <img src="{{ '/assets/images/trustline/docs/Trustline-Preferences-about.png' | relative_url }}" alt="About page of Preferences showing the Trustline logo, the version number, an up to date line and the Check for new versions selector">
-          <figcaption>About: la versión, si está al día y el único ajuste de red que tiene la aplicación.</figcaption>
+          <img src="{{ '/assets/images/trustline/docs/Trustline-Preferences-about.png' | relative_url }}" alt="About page of Settings showing the Trustline logo, the version number, an up to date line and the Check for new versions selector">
+          <figcaption>About: la versión, si está al día y la comprobación de actualizaciones.</figcaption>
         </figure>
       </section>
 
@@ -966,8 +1062,14 @@ Your message here.
         <h2>⬆️ Actualizaciones (Updates)</h2>
         <p>Trustline puede avisarte cuando existe una versión más reciente y puede instalarla en el sitio. Ambas cosas son decisión tuya.</p>
 
-        <h3>La comprobación diaria</h3>
-        <p><strong>Preferences → About → Check for new versions</strong> tiene dos ajustes: <em>Check once a day</em> (por defecto) y <em>Never check</em>. Con la comprobación activada, Trustline pregunta a GitHub, como máximo una vez al día al arrancar, cuál es la última versión publicada. La petición es una simple lectura de una página pública: lleva la versión de la aplicación en su User-Agent y nada más, sin identificador y sin nada sobre ti ni tus notas. Desactivar la comprobación significa que la aplicación no contacta con ningún servidor que no hayas nombrado tú mismo. El cambio se aplica desde el siguiente arranque, porque la comprobación se ejecuta una vez al iniciar.</p>
+        <h3>La comprobación de actualizaciones</h3>
+        <p><strong>Settings → About → Update check → Check for new versions</strong> tiene tres ajustes:</p>
+        <ul>
+          <li><em>Check once a day</em> (por defecto): al arrancar, como máximo una vez al día, Trustline descarga el pequeño archivo público <code>latest.json</code> que nombra la versión más reciente.</li>
+          <li><em>Check manually only</em>: Trustline no hace ninguna petición por su cuenta. Aparece un botón <strong>Check now</strong>, y al pulsarlo siempre se contacta con GitHub, aunque la comprobación automática de hoy ya se haya hecho.</li>
+          <li><em>Never check</em>: Trustline no pregunta nunca.</li>
+        </ul>
+        <p>La petición es una simple descarga, no una consulta a la API de GitHub. Envía solo el nombre y la versión de la aplicación en su User-Agent, sin identificador y sin nada sobre ti ni tus notas. GitHub cuenta la descarga, y quien creó la aplicación solo ve un total diario, que no contiene ninguna identidad. Con la comprobación desactivada, o en modo manual sin pulsar nunca el botón, la aplicación no contacta con ningún servidor que no hayas nombrado tú mismo. En la comprobación diaria el cambio se aplica desde el siguiente arranque, porque se ejecuta una vez al iniciar.</p>
 
         <h3>El aviso de actualización</h3>
         <p>Cuando existe una versión más reciente, aparece un aviso en la esquina que dice <em>"Trustline X is available. You have Y."</em> Permanece hasta que lo respondes. El botón depende de cómo instalaste Trustline:</p>
@@ -975,7 +1077,7 @@ Your message here.
           <li><strong>Install now:</strong> disponible en macOS, Windows y el AppImage de Linux. Al pulsarlo descarga la actualización, verifica que lleva la firma de Trustline, la instala y reinicia la aplicación. Una actualización que no lleve la firma se rechaza, y Trustline sigue funcionando como estaba. No se descarga nada hasta que pulses el botón.</li>
           <li><strong>Download:</strong> para instalaciones que no pueden actualizarse por sí mismas, como un paquete <code>.deb</code>. Abre la página del producto en tu navegador para que descargues el nuevo instalador a mano.</li>
         </ul>
-        <p>Descarta el aviso con su botón de cierre o con Escape. Esa versión ya no se vuelve a anunciar, aunque la página About sigue indicando que está disponible. Si falla una instalación, el aviso da una frase llana y un botón <strong>Download</strong>. Si tienes la versión 0.3.0 o anterior, actualiza una vez desde el sitio web; las versiones posteriores se instalan en el sitio.</p>
+        <p>Descarta el aviso con su botón de cierre o con Escape. Esa versión ya no se vuelve a anunciar, aunque la tarjeta About sigue indicando que está disponible. Si falla una instalación, el aviso da una frase llana y un botón <strong>Download</strong>. Si tienes la versión 0.3.0 o anterior, actualiza una vez desde el sitio web; las versiones posteriores se instalan en el sitio.</p>
 
         <figure class="docs-figure">
           <img src="{{ '/assets/images/trustline/docs/Trustline-Updates-notice-install-now.png' | relative_url }}" alt="Trustline with a one-to-one open and an update notice in the corner naming the new version and the installed one with an Install now button">
@@ -983,7 +1085,7 @@ Your message here.
         </figure>
 
         <figure class="docs-figure">
-          <img src="{{ '/assets/images/trustline/docs/Trustline-Updates-about-update-available.png' | relative_url }}" alt="About page of Preferences with a line saying a newer version is available above the update check selector">
+          <img src="{{ '/assets/images/trustline/docs/Trustline-Updates-about-update-available.png' | relative_url }}" alt="About page of Settings with a line saying a newer version is available above the update check selector">
           <figcaption>La línea de About conserva el dato después de descartar el aviso: descartar detiene la interrupción, no la información.</figcaption>
         </figure>
       </section>
@@ -996,7 +1098,7 @@ Your message here.
           <p><em>"Start with trust: create safety for vulnerability (admitting errors, asking for help) or everything else becomes theater."</em> Una herramienta que guarda tus observaciones privadas sobre las personas que confían en ti tiene que merecer ella misma esa confianza.</p>
         </div>
 
-        <p>La materia de Trustline son notas privadas sobre personas identificables, así que su modelo de privacidad es deliberadamente simple: tus registros viven en tu equipo y en ningún otro sitio.</p>
+        <p>La materia de Trustline son notas privadas sobre personas identificables, así que su modelo de privacidad es deliberadamente simple: tus registros viven en tu equipo y en ningún otro sitio, salvo que actives las copias de seguridad en GitHub, que envían una copia cifrada a un repositorio privado que eliges tú.</p>
 
         <h3>Qué se guarda y dónde</h3>
         <p>Todo está en tu <a href="#getting-started">carpeta de datos</a>, como archivos planos:</p>
@@ -1006,9 +1108,11 @@ Your message here.
           <li><code>positions.json</code>, <code>groups.json</code> y <code>career-path-layout.json</code>: el plan de carrera (viven en la carpeta compartida si has definido una).</li>
           <li><code>teams.json</code> y <code>team-interactions.json</code>, además de una carpeta <code>teams/&lt;id&gt;/</code> para cada equipo con <code>working-agreements.md</code>, <code>health-checks.json</code>, <code>experiments.json</code> y <code>scoreboard.json</code>.</li>
           <li><code>trash.json</code>: las personas que esperan a que pasen sus treinta días.</li>
+          <li><code>onboardings.json</code>: tus <a href="#onboarding">onboardings</a>. Contiene los nombres y las direcciones de correo de quien se incorpora, de RR. HH., de TI, del buddy y de otras personas asignadas, el plan y sus pasos, tus notas privadas de los puntos de control y tu recomendación de continuidad con su razonamiento, sin cifrar como los demás archivos. Los informes que guardas a partir de él son archivos normales, donde tú los pongas.</li>
+          <li>La carpeta de biblioteca de onboarding que eliges en <a href="#settings-onboarding">Settings → Onboarding</a>: las plantillas y los archivos a los que apuntan los pasos. Está donde tú la pongas, no en la carpeta de datos, y las copias de seguridad no la incluyen.</li>
           <li><code>trustline.log</code>: un pequeño registro de diagnóstico. Anota ubicaciones de archivos e identificadores de registros, nunca nombres ni nada que hayas escrito: cada fragmento entrecomillado se sustituye antes de escribirse. Cuando supera 1 MiB se renombra a <code>trustline.log.1</code> en el siguiente arranque, reemplazando cualquier anterior, de modo que ocupa unos dos megabytes como máximo. Nunca sale de tu equipo; puedes abrirlo, o enviárselo a alguien a mano si quieres ayuda.</li>
         </ul>
-        <p>Un pequeño <code>preferences.json</code> recuerda tus ajustes, incluidos el host y el usuario del correo pero nunca la contraseña. Siempre está en la carpeta predeterminada de datos de aplicación, incluso si mueves los datos, para que la aplicación pueda encontrar el resto. En macOS y Linux, los archivos solo son legibles por tu cuenta de usuario. Se escriben de forma atómica para que un guardado interrumpido nunca deje un registro a medias, y un archivo en un formato antiguo se copia a una copia <code>.bak</code> a su lado (por ejemplo <code>reports.json.v0.bak</code>) la primera vez que lo lee la nueva versión, antes de que se guarde nada encima. Esa copia nunca se sobrescribe, de modo que se mantiene como la copia previa a la actualización, y puedes borrarla cuando estés satisfecho con la actualización. Si un archivo no puede leerse al arrancar, Trustline lo deja exactamente como estaba, nunca guarda sobre él y lo nombra en un diálogo con un botón <em>Open data folder</em>.</p>
+        <p>Un pequeño <code>preferences.json</code> recuerda tus ajustes, incluidos el host y el usuario del correo (nunca la contraseña), la carpeta y la programación de las copias de seguridad y, si usas las copias en GitHub, el nombre del repositorio. El token de GitHub y la contraseña de cifrado de las copias van al llavero de tu sistema, nunca a un archivo. Siempre está en la carpeta predeterminada de datos de aplicación, incluso si mueves los datos, para que la aplicación pueda encontrar el resto. En macOS y Linux, los archivos solo son legibles por tu cuenta de usuario. Se escriben de forma atómica para que un guardado interrumpido nunca deje un registro a medias, y un archivo en un formato antiguo se copia a una copia <code>.bak</code> a su lado (por ejemplo <code>reports.json.v0.bak</code>) la primera vez que lo lee la nueva versión, antes de que se guarde nada encima. Esa copia nunca se sobrescribe, de modo que se mantiene como la copia previa a la actualización, y puedes borrarla cuando estés satisfecho con la actualización. Si un archivo no puede leerse al arrancar, Trustline lo deja exactamente como estaba, nunca guarda sobre él y lo nombra en un diálogo con un botón <em>Open data folder</em>. Tus datos no están cifrados en reposo; solo las copias de seguridad pueden estarlo, cuando lo activas.</p>
 
         <figure class="docs-figure">
           <img src="{{ '/assets/images/trustline/docs/Trustline-Privacy-data-folder.png' | relative_url }}" alt="File manager showing the trustline data folder with reports.json, sessions, teams and other plain files">
@@ -1027,14 +1131,19 @@ Your message here.
           </thead>
           <tbody>
             <tr>
-              <td><strong>GitHub</strong> (la página pública de versiones)</td>
-              <td>Al arrancar, como máximo una vez al día, salvo que fijes <em>Never check</em>.</td>
-              <td>Una simple lectura de la última versión. La versión de la aplicación en el User-Agent; ningún identificador, ningún dato sobre ti.</td>
+              <td><strong>GitHub</strong> (<code>github.com</code>, el <code>latest.json</code> público)</td>
+              <td>Al arrancar, como máximo una vez al día, con <em>Check once a day</em>. Con <em>Check manually only</em>, nunca por su cuenta, solo cuando pulsas <em>Check now</em>. Nunca con <em>Never check</em>.</td>
+              <td>Una simple descarga del pequeño <code>latest.json</code> público que nombra la versión más reciente. Solo el nombre y la versión de la aplicación en el User-Agent; ningún identificador, ningún dato sobre ti. GitHub cuenta la descarga y quien creó la aplicación solo ve un total diario.</td>
             </tr>
             <tr>
               <td><strong>GitHub</strong> (el instalador)</td>
               <td>Solo después de que pulses <em>Install now</em>.</td>
               <td>La descarga de la actualización, aceptada solo si su firma coincide con la clave integrada de Trustline.</td>
+            </tr>
+            <tr>
+              <td><strong>GitHub</strong> (<code>api.github.com</code>, tu repositorio de copias de seguridad)</td>
+              <td>Solo cuando se ejecuta una copia o una restauración con las copias en GitHub activadas, manual o programada. Desactivado por defecto.</td>
+              <td>Tu token de grano fino y el archivo de copia cifrado. También lee si el repositorio es privado, su lista de commits y el archivo que restauras. Se desactiva en Settings → Data → GitHub backups → Turn off.</td>
             </tr>
             <tr>
               <td><strong>Tu servidor SMTP</strong></td>
@@ -1048,13 +1157,13 @@ Your message here.
             </tr>
           </tbody>
         </table>
-        <p>No hay <strong>telemetría, analítica ni informes de fallos</strong>. Un manager que no ha configurado el correo y ha desactivado la comprobación de actualizaciones no hace ninguna petición. El correo usa TLS o STARTTLS. La página del producto en este sitio solo se abre en tu navegador cuando eliges <em>Download</em>, y es el navegador, no la aplicación, quien hace esa petición.</p>
+        <p>No hay <strong>telemetría, analítica ni informes de fallos</strong>. Un manager que no ha configurado el correo, no ha activado las copias en GitHub y ha fijado la comprobación de actualizaciones en <em>Never check</em> o en <em>Check manually only</em> (sin pulsar <em>Check now</em>) no hace ninguna petición. El correo usa TLS o STARTTLS. La página del producto en este sitio solo se abre en tu navegador cuando eliges <em>Download</em>, y es el navegador, no la aplicación, quien hace esa petición.</p>
 
         <h3>Sacar tus datos y borrarlos</h3>
         <ul>
           <li>El registro completo de una persona: <a href="#exports-report">Export this report's data</a>.</li>
-          <li>Todo: <a href="#preferences-backup">Export all data</a> o <a href="#preferences-backup">Back up now</a>.</li>
-          <li>Borrar a una persona: elimina a la persona y después <a href="#preferences-trash">Delete forever</a> desde la papelera. Recuerda que las copias que exportaste o respaldaste conservan los datos hasta que las borres tú mismo.</li>
+          <li>Todo: <a href="#settings-backup">Export all data</a> o <a href="#settings-backup">Back up now</a>.</li>
+          <li>Borrar a una persona: elimina a la persona y después <a href="#settings-trash">Delete forever</a> desde la papelera. Recuerda que las copias que exportaste o respaldaste conservan los datos hasta que las borres tú mismo, y eso incluye las copias ya enviadas a un repositorio de GitHub: <em>Delete forever</em> no llega a ellas, y permanecen en el historial del repositorio hasta que las elimines en GitHub.</li>
         </ul>
       </section>
 
@@ -1135,7 +1244,7 @@ Your message here.
           </tbody>
         </table>
 
-        <p>El diálogo Preferences se cierra con su botón <strong>×</strong> o haciendo clic fuera de él.</p>
+        <p>Settings se cierra con <kbd>Esc</kbd>, o al elegir cualquier sección de la barra de actividad. No tiene botón <strong>×</strong>.</p>
       </section>
 
     </article>

@@ -2,7 +2,7 @@
 layout: default
 title: "Trustline User Guide & LAN Protocol Documentation"
 subtitle: "The LAN Layer of The Engineering Protocol Stack"
-description: "Comprehensive guide and reference for Trustline v1.3.0 — run structured one-to-ones, keep a career path your team can see, and make team health visible as an engineering leader."
+description: "Comprehensive guide and reference for Trustline v1.4.0 — run structured one-to-ones, keep a career path your team can see, and make team health visible as an engineering leader."
 needs_tools: true
 permalink: /tools/trustline/docs/
 lang: en
@@ -12,7 +12,7 @@ alt_lang_url: /es/tools/trustline/docs/
 <div class="docs-wrap">
   <header class="docs-header">
     <div class="docs-meta">
-      <span class="badge">App v1.3.0</span>
+      <span class="badge">App v1.4.0</span>
       <span class="badge">LAN Layer Architecture</span>
       <span>Published for <a href="https://engineeringprotocolstack.com">The Engineering Protocol Stack</a></span>
     </div>
@@ -72,7 +72,7 @@ alt_lang_url: /es/tools/trustline/docs/
       <div class="docs-nav-group">
         <div class="docs-nav-title">System Reference</div>
         <ul class="docs-nav-list">
-          <li><a href="#preferences">Preferences</a></li>
+          <li><a href="#settings">Settings</a></li>
           <li><a href="#updates">Updates</a></li>
           <li><a href="#privacy">Privacy &amp; Data</a></li>
           <li><a href="#keyboard-shortcuts">Keyboard Shortcuts</a></li>
@@ -133,7 +133,7 @@ alt_lang_url: /es/tools/trustline/docs/
         </table>
 
         <h3>How Trustline relates to Threadline</h3>
-        <p>Threadline protects your attention; Trustline protects your relationships. They share a design language and a privacy model, and they are linked by a single, deliberately small bridge: the action items you own in one-to-ones can be handed to Threadline's Inbox as plain files (see <a href="#preferences-handoff">Threadline hand-off</a>). The apps share no process, database, or network call. A commitment you make to a report in Trustline becomes a task you process in Threadline, which is exactly how the book wants it: the commitment is made at the LAN layer and kept at the CPU layer.</p>
+        <p>Threadline protects your attention; Trustline protects your relationships. They share a design language and a privacy model, and they are linked by a single, deliberately small bridge: the action items you own in one-to-ones can be handed to Threadline's Inbox as plain files (see <a href="#settings-handoff">Threadline hand-off</a>). The apps share no process, database, or network call. A commitment you make to a report in Trustline becomes a task you process in Threadline, which is exactly how the book wants it: the commitment is made at the LAN layer and kept at the CPU layer.</p>
 
         <figure class="docs-figure">
           <img src="{{ '/assets/images/trustline/docs/Trustline-Shell-direct-reports-overview.png' | relative_url }}" alt="Trustline main window with the Direct reports section open and a scheduled one-to-one session for Mara Lindqvist displayed">
@@ -229,7 +229,7 @@ alt_lang_url: /es/tools/trustline/docs/
           <li><strong>Windows:</strong> Windows 10 or later, 64-bit. The installer is not yet signed with a paid developer certificate, so Windows will say the publisher cannot be verified. Choose <strong>More info</strong>, then <strong>Run anyway</strong>.</li>
           <li><strong>Linux:</strong> an AppImage for Ubuntu 22.04 and equivalents, or a <code>.deb</code> package for Debian 12+, Ubuntu 22.04+, and derivatives.</li>
         </ul>
-        <p>The window opens at 1100 by 720 pixels and cannot be made smaller, so the team header, the tab row, and the cards keep their full layout.</p>
+        <p>The window opens at 1100 by 720 pixels and can be narrowed to 768 pixels. Every screen works at that width.</p>
 
         <h3>First launch</h3>
         <p>Trustline opens with no onboarding sequence and no sample data. The main pane reads <em>"Select a direct report on the left, or add your first one, to start a 1-on-1."</em></p>
@@ -248,7 +248,7 @@ alt_lang_url: /es/tools/trustline/docs/
         </ol>
 
         <h3>The window at a glance</h3>
-        <p>The narrow <strong>activity bar</strong> on the far left picks which section's data you are working on. Its three sections are <strong>Direct reports</strong>, <strong>Career path</strong>, and <strong>Teams</strong>; two buttons sit lower down. <strong>Help</strong> (a question-mark icon) sits above the footer divider and opens this user guide in your browser, and <strong>Preferences</strong> (the gear) sits in the footer, level with the sidebar's own footer. The <strong>sidebar</strong> lists that section's records and holds its "Add" forms. The <strong>main pane</strong> shows whichever record you have selected.</p>
+        <p>The narrow <strong>activity bar</strong> on the far left picks which section's data you are working on. Its three sections are <strong>Direct reports</strong>, <strong>Career path</strong>, and <strong>Teams</strong>; two buttons sit lower down. <strong>Help</strong> (a question-mark icon) sits above the footer divider and opens this user guide in your browser, and <strong>Settings</strong> (the gear) sits in the footer, level with the sidebar's own footer. The <strong>sidebar</strong> lists that section's records and holds its "Add" forms. The <strong>main pane</strong> shows whichever record you have selected.</p>
 
         <h3>Where your data lives</h3>
         <p>Everything is stored in your operating system's standard application-data folder, in a folder named <code>trustline</code>:</p>
@@ -257,10 +257,10 @@ alt_lang_url: /es/tools/trustline/docs/
           <li><strong>Windows:</strong> <code>%APPDATA%\trustline</code></li>
           <li><strong>Linux:</strong> <code>~/.local/share/trustline</code></li>
         </ul>
-        <p>You can choose a different location in <a href="#preferences-data">Preferences → Data</a>. The files are readable without the app: each one-to-one is a Markdown file, and the rest are plain JSON. <a href="#privacy">Privacy &amp; Data</a> lists them.</p>
+        <p>You can choose a different location in <a href="#settings-data">Settings → Data</a>. The files are readable without the app: each one-to-one is a Markdown file, and the rest are plain JSON. <a href="#privacy">Privacy &amp; Data</a> lists them.</p>
 
         <h3>Light, dark, or the system's choice</h3>
-        <p>Trustline follows Obsidian's three-way choice: <strong>Adapt to system</strong>, <strong>Light</strong>, or <strong>Dark</strong>. Change it in <a href="#preferences-appearance">Preferences → Appearance</a>; it applies immediately, and in the "Adapt to system" setting it follows the operating system live.</p>
+        <p>Trustline follows Obsidian's three-way choice: <strong>Adapt to system</strong>, <strong>Light (Forest Slate)</strong>, or <strong>Dark (Forest Night)</strong>. Change it in <a href="#settings-appearance">Settings → Appearance</a>; it applies immediately, and in the "Adapt to system" setting it follows the operating system live.</p>
 
         <figure class="docs-figure">
           <img src="{{ '/assets/images/trustline/docs/Trustline-Start-dark-theme.png' | relative_url }}" alt="Trustline in dark theme with the Direct reports section open and a one-to-one displayed">
@@ -301,7 +301,7 @@ alt_lang_url: /es/tools/trustline/docs/
         </figure>
 
         <h3>The report's page</h3>
-        <p>Selecting a report opens their page. The header shows the name, then a line such as <em>Payments Engineer (Level N) · Mid trust · biweekly cadence</em> (the level appears when one is set), and the email address if one is on file. Three buttons sit beside it: <strong>Edit</strong>, <strong>Export this report's data</strong>, and <strong>Delete report</strong>. Below the header are the session picker and the current session, covered in the next section.</p>
+        <p>Selecting a report opens their page. The header shows the name, then a line such as <em>Payments Engineer (Level N) · Mid trust · biweekly cadence</em> (the level appears when one is set), and the email address if one is on file. When you hold a reporting line over the person on any team (see <a href="#team-schema">Schema</a>), a label beside the email says how you relate to them: <em>Disciplinary</em>, <em>Functional</em>, or <em>Disciplinary &amp; Functional</em>. It is text, not only colour, and it is absent when neither line is yours. Three buttons sit beside it: <strong>Edit</strong>, <strong>Export this report's data</strong>, and <strong>Delete report</strong>. Below the header are the session picker and the current session, covered in the next section.</p>
 
         <h3>Editing a report</h3>
         <p><strong>Edit</strong> replaces the page with a form titled <em>Edit &lt;name&gt;</em> carrying the same six fields. A promotion is recorded here: change the <strong>Position</strong> (and <strong>Level</strong>) and the trust tier shown on the page changes with it, because it is always read through the position. The form ends with <strong>Save</strong>, <strong>Cancel</strong>, and <strong>Delete report</strong>.</p>
@@ -324,11 +324,11 @@ alt_lang_url: /es/tools/trustline/docs/
           <figcaption>The delete confirmation. Because the action is destructive, focus starts on Cancel so a stray Enter cannot delete anything.</figcaption>
         </figure>
 
-        <p>A deleted report leaves the roster, and is taken off every team they were on. A toast then reads <em>"&lt;name&gt; moved to Trash."</em> with an <strong>Undo</strong> button that stays for fifteen seconds. After that, the report waits in <a href="#preferences-trash">Preferences → Data → Trash</a> for 30 days, together with their sessions and team memberships, and can be restored from there. Restoring brings back all three.</p>
+        <p>A deleted report leaves the roster, and is taken off every team they were on. A toast then reads <em>"&lt;name&gt; moved to Trash."</em> with an <strong>Undo</strong> button that stays for fifteen seconds. After that, the report waits in <a href="#settings-trash">Settings → Data → Recovery &amp; trash</a> for 30 days, together with their sessions and team memberships, and can be restored from there. Restoring brings back all three.</p>
 
         <figure class="docs-figure">
           <img src="{{ '/assets/images/trustline/docs/Trustline-Reports-undo-toast.png' | relative_url }}" alt="Toast reading Noor Haddadi moved to Trash with an Undo button in the corner of the window">
-          <figcaption>The Undo toast after a delete: fifteen seconds to change your mind without opening Preferences.</figcaption>
+          <figcaption>The Undo toast after a delete: fifteen seconds to change your mind without opening Settings.</figcaption>
         </figure>
       </section>
 
@@ -435,7 +435,7 @@ alt_lang_url: /es/tools/trustline/docs/
           <p><em>"Create a shared agenda where both of you contribute topics before the meeting."</em> Chapter 10 asks for a template that keeps track of previous meetings while listing what both people want to talk about. Chapter 9.1 adds that a one-to-one is the place to talk about <em>the person</em>, which is only possible if they have a chance to say so first.</p>
         </div>
 
-        <p>The email relay lets the agenda be shared before the meeting and lets the person's proposals come back into the session. It is optional, it runs through the mail accounts you configure yourself, and it is off until you set it up in <a href="#preferences-email">Preferences → Email relay</a>.</p>
+        <p>The email relay lets the agenda be shared before the meeting and lets the person's proposals come back into the session. It is optional, it runs through the mail accounts you configure yourself, and it is off until you set it up in <a href="#settings-email">Settings → Email relay</a>.</p>
 
         <h3>Send agenda</h3>
         <p>At the top of an open session, <strong>Send agenda</strong> emails the report the current agenda. The email is titled <em>"Agenda for our 1-on-1 on September 29"</em> (for that session's date), greets the person by name, and lists the five categories with whatever you have already written under each, or <em>"(nothing noted yet)"</em>. It ends by inviting a reply, asking for this shape so it can be read cleanly:</p>
@@ -453,7 +453,7 @@ Your message here.
         </figure>
 
         <h3>Check for replies</h3>
-        <p>The circular-arrows button in the Direct reports header, <strong>Check for replies</strong>, looks in your mailbox for answers to agendas you sent. It needs the optional IMAP settings (see <a href="#preferences-email">Email relay</a>). While it runs, a toast reads <em>"Checking for replies…"</em>; it then becomes one of:</p>
+        <p>The circular-arrows button in the Direct reports header, <strong>Check for replies</strong>, looks in your mailbox for answers to agendas you sent. It needs the optional IMAP settings (see <a href="#settings-email">Email relay</a>). While it runs, a toast reads <em>"Checking for replies…"</em>; it then becomes one of:</p>
         <ul>
           <li><em>"No new replies."</em></li>
           <li><em>"Added N proposed topics."</em> (or <em>topic</em> for one)</li>
@@ -477,12 +477,12 @@ Your message here.
       <!-- SECTION: EXPORTS -->
       <section id="exports" class="docs-section">
         <h2>📤 Exports &amp; Email</h2>
-        <p>Trustline exports at four scales: one session, one report, the career path, and one team. (The whole-data export and backup are in <a href="#preferences-backup">Preferences</a>.) Nothing is uploaded anywhere; each export is a file or a folder you choose.</p>
+        <p>Trustline exports at four scales: one session, one report, the career path, and one team. (The whole-data export and backup are in <a href="#settings-backup">Settings</a>.) An export is never uploaded anywhere; each one is a file or a folder you choose. (The one exception is the optional <a href="#settings-github-backup">GitHub backup</a>, which is a backup, not an export.)</p>
 
         <h3 id="exports-session">Exporting a session</h3>
         <p>The <strong>Export</strong> menu, beside <em>Save notes</em> at the foot of an open session, turns the session you are looking at into a file. It has four actions:</p>
         <ul>
-          <li><strong>Save as Markdown</strong> and <strong>Save as PDF</strong> open the system's save dialog, and a short <em>Saved.</em> appears beside the button.</li>
+          <li><strong>Save as Markdown</strong> and <strong>Save as PDF</strong> open the system's save dialog. A message then confirms the save and offers <strong>Show in folder</strong>, which opens the folder in Finder or Explorer with the new file selected.</li>
           <li><strong>Email as Markdown</strong> and <strong>Email as PDF</strong> ask <em>"Send to this email address:"</em>, pre-filled with the report's address (you may enter another), and send the file as an attachment through your configured relay, then confirm <em>Sent to &lt;address&gt;.</em></li>
         </ul>
 
@@ -491,13 +491,13 @@ Your message here.
           <figcaption>The session Export menu: the same rendering whether you save it or send it.</figcaption>
         </figure>
 
-        <p>PDFs are set in an embedded Inter typeface, so extended Latin, Greek, and Cyrillic names survive. A character the font cannot draw, such as an emoji, appears as a diamond (◇) rather than disappearing, and Trustline tells you when that happened. Open action items have an empty box and finished ones a ticked box. The look of the PDF follows <a href="#preferences-appearance">Preferences → Appearance → PDF export theme</a>. An emailed export can carry the Trustline mark and a line of credit, or go as plain text, depending on the <em>Signature</em> setting under Email relay.</p>
+        <p>The PDF is laid out as a printed document: a cover with the session date and the person's name, a running header, and <em>Page X of Y</em> on every page, even a one-page export. The person's name is also in every footer. Notes with several lines keep their line breaks and wrap neatly under their bullet. Open action items have an empty box and finished ones a ticked box. PDFs use the design's own fonts and fall back to an embedded Inter, so extended Latin, Greek, and Cyrillic names survive. A character neither font can draw, such as an emoji, appears as a diamond (◇) rather than disappearing, and Trustline tells you when that happened. The look of the PDF follows <a href="#settings-appearance">Settings → Appearance → PDF export theme</a>. An emailed export can carry the Trustline mark and a line of credit, or go as plain text, depending on the <em>Signature</em> setting under Email relay.</p>
 
         <h3 id="exports-report">Exporting a report's data</h3>
-        <p><strong>Export this report's data</strong>, in the report header, hands you everything Trustline holds about one person, for example to answer a data access request. Choose a folder; Trustline creates a subfolder named after the report's email address (or their identifier if they have none) containing <code>report.md</code>, with their name, role, position, level, trust tier, email, cadence, and the teams they are on with their role in each, plus one Markdown file per session. A toast confirms <em>"Exported &lt;name&gt;'s record and N sessions to &lt;folder&gt;."</em> Exporting again overwrites the same file names. Team-level records are not linked to a person and stay out of this export.</p>
+        <p><strong>Export this report's data</strong>, in the report header, hands you everything Trustline holds about one person, for example to answer a data access request. Choose a folder; Trustline creates a subfolder named after the report's email address (or their identifier if they have none) containing <code>report.md</code>, with their name, role, position, level, trust tier, email, cadence, and the teams they are on with their role in each, plus one Markdown file per session. A toast confirms <em>"Exported &lt;name&gt;'s record and N sessions to &lt;folder&gt;."</em> The toast has a <strong>Show in folder</strong> button. Exporting again overwrites the same file names. Team-level records are not linked to a person and stay out of this export.</p>
 
         <h3>Exporting the career path and a team page</h3>
-        <p>The career path exports as Markdown or PDF from its own <strong>Export</strong> menu (see <a href="#career-export">Career path</a>), and a team's shared side exports as one Markdown file (see <a href="#team-page">Team page export</a>).</p>
+        <p>The career path exports as Markdown or PDF from its own <strong>Export</strong> menu (see <a href="#career-export">Career path</a>), and a team's shared side exports as one Markdown file or a PDF (see <a href="#team-page">Team page export</a>). The continuation report of an <a href="#onboarding">onboarding</a> saves as Markdown or PDF in the same printed layout as the session PDF, with a table of facts, and offers <strong>Show in folder</strong> too.</p>
       </section>
 
       <!-- SECTION: ONBOARDING -->
@@ -509,7 +509,7 @@ Your message here.
         </div>
 
         <h3>The library folder and templates</h3>
-        <p>Plans come from templates you own. In <strong>Preferences → Onboarding</strong>, choose a <em>library folder</em>. If you choose an empty folder, Trustline writes the shipped Engineer template to <code>templates/engineer.md</code> there; a folder that already has content is left alone, and an existing file is never overwritten. Every <code>.md</code> file directly inside <code>templates/</code> is a template. The rest of the folder is yours: the files that steps point at. Keep the folder in Git or a synced drive if you want it versioned; Trustline reads it as it is on disk and makes no network request for it. An optional <em>Base URL</em> lets large files go as links instead of attachments.</p>
+        <p>Plans come from templates you own. In <a href="#settings-onboarding">Settings → Onboarding</a>, choose a <em>library folder</em>. If you choose an empty folder, Trustline writes the shipped Engineer template to <code>templates/engineer.md</code> there; a folder that already has content is left alone, and an existing file is never overwritten. Every <code>.md</code> file directly inside <code>templates/</code> is a template. The rest of the folder is yours: the files that steps point at. Keep the folder in Git or a synced drive if you want it versioned; Trustline reads it as it is on disk and makes no network request for it. An optional <em>Base URL</em> lets large files go as links instead of attachments.</p>
         <p>A template is a Markdown file with a short header (<code>name</code>, <code>family</code>, <code>roles</code>) and one line per step: a day offset (negative for before the start date), a role, a type (<em>do</em>, <em>delegate</em>, <em>schedule</em> or <em>checkpoint</em>) and a title. Optional lines under a step refine it:</p>
         <ul>
           <li><code>files:</code> lists documents from the library to send with the step, as paths inside the library folder. Paths that leave it are rejected.</li>
@@ -521,9 +521,10 @@ Your message here.
 
         <h3>Starting an onboarding</h3>
         <p>An onboarding is created for a joiner, new or an existing report, using the template whose family matches their career-path group, or one you choose. You assign a person to each role in the template (manager, buddy, HR, IT and the joiner). Steps store a day offset rather than a date, so changing the start date moves every pending step; a step you have finished keeps its completion date. A date that would land on a weekend moves to the nearest workday, and a date you set by hand is kept as you chose it.</p>
+        <p>A new onboarding asks <strong>The joiner will be</strong>: <em>Your direct report</em> or <em>A colleague (not your direct report)</em>, such as a Product Owner who reports to someone else. You can switch the choice until <em>Joiner started</em>. For a colleague, <em>Joiner started</em> asks <em>Who is joining?</em> and a work email, then creates them as a colleague (or links one you already have) and adds them to the team. They do not become a direct report and get no one-to-ones. Their checkpoints appear on the onboarding itself, with the questions and your private note, and that note stays out of every message and export except the continuation report. When you email that recommendation, the colleague's own manager is offered as a recipient beside HR and the manager. Existing onboardings stay direct-report plans.</p>
 
         <h3>Messages to the joiner and the roles</h3>
-        <p>Trustline writes the plan, the upcoming steps and the step files as emails to the joiner and to each role. Every message opens in a preview you can read and copy; nothing is sent until you press send, and it goes through your own <a href="#preferences-email">email relay</a>. Files travel as attachments up to 7 MB in total. In the preview you can send any file as a link instead, and when the attachments would exceed the limit Trustline links them through the Base URL; without a Base URL it asks you to link some files before it sends. The joiner's message holds the joiner's own steps plus the steps marked <code>shared: joiner</code>; a template without markers keeps the earlier rule (manager and buddy steps from day one). Each other role, such as the buddy, IT or HR, receives only its own steps. When the joiner has no work email yet, the joiner's message goes to HR to forward.</p>
+        <p>Trustline writes the plan, the upcoming steps and the step files as emails to the joiner and to each role. Every message opens in a preview you can read and copy; nothing is sent until you press send, and it goes through your own <a href="#settings-email">email relay</a>. Files travel as attachments up to 7 MB in total. In the preview you can send any file as a link instead, and when the attachments would exceed the limit Trustline links them through the Base URL; without a Base URL it asks you to link some files before it sends. The joiner's message holds the joiner's own steps plus the steps marked <code>shared: joiner</code>; a template without markers keeps the earlier rule (manager and buddy steps from day one). Each other role, such as the buddy, IT or HR, receives only its own steps. When the joiner has no work email yet, the joiner's message goes to HR to forward.</p>
 
         <h3>Checkpoints on the one-to-one</h3>
         <p>When a one-to-one falls on a checkpoint, the session page shows a checkpoint panel with the questions from the template and a box for your <strong>private notes</strong>. Notes stay on the onboarding. They are never written into the session's agenda, never sent in an agenda email and never included in a session export. <strong>Add questions to agenda</strong> copies the checkpoint's questions into the agenda as ordinary topics, skipping any already there. The panel is read-only once the one-to-one is closed or skipped, or the onboarding is no longer active.</p>
@@ -600,6 +601,7 @@ Your message here.
         </figure>
 
         <p>Selecting a track opens its editor: its <strong>Track name</strong> and <strong>What this track is for</strong> with a <strong>Save</strong> button; a <strong>Positions on this track</strong> checklist with <strong>Save positions</strong> (a position sits on one track, so ticking one that is on another moves it, and the list says <em>— on &lt;track&gt;</em> beside it); and a red <strong>Delete track</strong>. Deleting asks <em>"Delete this track? The positions on it stay on the ladder — they just stop being grouped."</em></p>
+        <p>A track can also say who may direct people day to day. The track editor has an optional <strong>Can direct day to day from:</strong> field. Its options are <em>Anyone in this family</em> or one of the track's individual-contributor positions and levels, in ladder order. Leadership positions always qualify, and positions on no track, or on a track with no rung, are unrestricted. The rung is applied when you set a <a href="#team-schema">day-to-day line</a>: a refusal names the person and their position. A line that stops qualifying later is kept, and its card on the Schema tab says so calmly. Starter ladders you add set the rung to their first senior position, and career path exports name each track's rung.</p>
 
         <figure class="docs-figure">
           <img src="{{ '/assets/images/trustline/docs/Trustline-Career-track-editor.png' | relative_url }}" alt="Track editor for Individual contributor showing name, purpose, a checklist of positions on the track and a Delete track button">
@@ -628,7 +630,8 @@ Your message here.
         </figure>
 
         <h3 id="career-export">Exporting the career path</h3>
-        <p>The <strong>Export</strong> menu in the sidebar header offers <strong>Save as Markdown</strong> and <strong>Save as PDF</strong>, a whole-ladder document you can take into a calibration meeting, a promotion committee, or a conversation with your own manager. A toast confirms <em>"Career path saved as Markdown."</em> (or PDF). Escape closes the menu and returns focus to its button.</p>
+        <p>The <strong>Export</strong> menu in the sidebar header offers <strong>Save as Markdown</strong> and <strong>Save as PDF</strong>, a whole-ladder document you can take into a calibration meeting, a promotion committee, or a conversation with your own manager. A message confirms <em>"Career path saved as Markdown."</em> (or PDF) and offers <strong>Show in folder</strong>. Escape closes the menu and returns focus to its button.</p>
+        <p>The export follows the tab you are on: <em>All families</em> exports everything, a family tab exports only that family (a promotion into another family is still named, and the file name includes the family), and <em>Unassigned</em> exports only the positions on no family. The PDF is laid out like a printed document: a cover with the export date and counts, a families index, and for each family a progression map (positions in columns by promotion step, joined by right-angled arrows, with a legend for the trust tiers) followed by a card for every position with its scope, promotion criteria, and levels. Cards never split across pages, and every page has a running header and <em>Page X of Y</em>. The map uses the automatic layout, not the arrangement you made on the canvas, so the PDF looks the same however the canvas is arranged. The Markdown file is unchanged.</p>
 
         <figure class="docs-figure">
           <img src="{{ '/assets/images/trustline/docs/Trustline-Career-export-menu.png' | relative_url }}" alt="Export menu open in the Career path sidebar header offering Save as Markdown and Save as PDF">
@@ -640,7 +643,7 @@ Your message here.
           <p><em>"Everyone should be paid in line with their level. New joiners should be hired within the compensation boundaries of the level they are joining."</em> Chapter 8's leveling method (scope, autonomy and impact, assessed by self, manager, and peers, then calibrated) is a practice, not a form. Trustline stores the ladder and each person's place on it; the evidence and the calibration conversation stay with you, and compensation bands are outside its scope.</p>
         </div>
 
-        <p>A shared ladder is also supported: in <a href="#preferences-shared-path">Preferences → Data → Shared career path</a> you can point the career path at a folder shared with other managers, so everyone works from the same definition of what a level means. The book's rule is that a role should mean the same thing in every team.</p>
+        <p>A shared ladder is also supported: in <a href="#settings-shared-path">Settings → Data → Shared career path</a> you can point the career path at a folder shared with other managers, so everyone works from the same definition of what a level means. The book's rule is that a role should mean the same thing in every team.</p>
       </section>
 
       <!-- SECTION: TEAMS -->
@@ -658,7 +661,7 @@ Your message here.
           <figcaption>Adding a team. The purpose answers the first LAN-layer statement: a shared understanding of why the team exists.</figcaption>
         </figure>
 
-        <p>Selecting a team opens a header with the team's name and purpose, a <strong>Topology</strong> selector, and an <strong>Export team page…</strong> button, above seven tabs: <strong>Roster</strong>, <strong>Working agreements</strong>, <strong>Decisions</strong>, <strong>Health</strong>, <strong>Experiments</strong>, <strong>Scoreboard</strong>, and <strong>Interactions</strong>.</p>
+        <p>Selecting a team opens a header with the team's name and purpose, a <strong>Topology</strong> selector, and an <strong>Export team page…</strong> button, above eight tabs: <strong>Roster</strong>, <strong>Schema</strong>, <strong>Working agreements</strong>, <strong>Decisions</strong>, <strong>Health</strong>, <strong>Experiments</strong>, <strong>Scoreboard</strong>, and <strong>Interactions</strong>.</p>
 
         <h3>Topology</h3>
         <p>Chapter 10's Team Topologies section says: <em>"Structure is not bureaucracy—it is clarity."</em> The <strong>Topology</strong> selector classifies the team as one of the four types the chapter describes:</p>
@@ -698,7 +701,7 @@ Your message here.
         <p>The ritual summary beneath it shows four short groups: <strong>Last health check</strong> (<em>date · N of 5 on average</em>, or <em>Never checked.</em>), <strong>Active experiments</strong> (each with its review date, marked <em>overdue</em> when past), <strong>Scoreboard</strong> (<em>metric: now → target</em>), and <strong>Interactions</strong> (<em>other team · mode</em>).</p>
 
         <p>Under the summary is the member list. Each member row shows an avatar, the name, and <em>job title · career position</em>. A text field holds <strong>the person's role on this team</strong> (changes when you leave the field), and a <strong>Remove</strong> button takes them off the team after asking <em>"Remove from team?"</em>. Removing keeps them as a direct report. Three fields are deliberately distinct: the <em>position</em> is their rung on the ladder, the <em>job title</em> is what their employer calls them, and the <em>team role</em> is the part they play here.</p>
-        <p>The <strong>Add member</strong> disclosure offers a <strong>Direct report</strong> drop-down (only reports not already on the team) and <strong>Role on this team</strong>, a free-text field that suggests the roles above. <strong>Team settings</strong> holds <strong>Name</strong> and <strong>Purpose</strong> with <strong>Save</strong>, and a red <strong>Delete team</strong> that warns <em>"Its working agreements, decisions log, health checks, experiments, scoreboard and interactions with other teams all go with it. Everyone on it stays one of your direct reports. This can't be undone."</em></p>
+        <p>The <strong>Add member</strong> disclosure first asks <strong>Who you are adding</strong>: <em>Direct report</em> or <em>Colleague</em> (see below). For a direct report it offers a drop-down of the reports not already on the team; in both cases <strong>Role on this team</strong> is a free-text field that suggests the roles above. <strong>Team settings</strong> holds <strong>Name</strong> and <strong>Purpose</strong> with <strong>Save</strong>, and a red <strong>Delete team</strong> that warns <em>"Its working agreements, decisions log, health checks, experiments, scoreboard and interactions with other teams all go with it. Everyone on it stays one of your direct reports. This can't be undone."</em></p>
 
         <figure class="docs-figure">
           <img src="{{ '/assets/images/trustline/docs/Trustline-Teams-roster-members.png' | relative_url }}" alt="Member rows for Mara Lindqvist, Priya Raghunathan and Noor Haddadi each with an editable team role and a Remove button, with the Add member and Team settings disclosures open below">
@@ -706,6 +709,21 @@ Your message here.
         </figure>
 
         <p>The book is clear that a snapshot is not a photograph but a live feed: revisit it quarterly, after a reorganization, and after a major incident. In practice, that is when you edit roles here.</p>
+
+        <h4>Colleagues who are not direct reports</h4>
+        <p>A team can include people who do not report to you, such as a Product Owner who reports to someone else. In <strong>Add member</strong>, choose <em>Colleague</em>, then pick a colleague you already have or create one on the spot (name, role title, and an optional email). A colleague counts in the team's headcount and roles and shows in the roster as <em>Not a direct report</em>. They never appear under Direct reports and have no one-to-ones. <strong>Remove</strong> takes a colleague off the team but keeps them in your colleagues. A colleague who is on a team cannot be deleted until you remove them.</p>
+        <p>When a reporting line is set, a roster row adds <em>Disciplinary: … · Functional: …</em>, and a manager from outside the team reads <em>(external)</em>.</p>
+
+        <h3 id="team-schema">Schema: who directs whom</h3>
+        <p>The <strong>Schema</strong> tab, beside Roster, draws a tree rooted at you. Switch between <strong>Day-to-day (functional)</strong> and <strong>HR line (disciplinary)</strong>: in each view every member hangs under their actual manager, with the other line shown as a small tag when it differs. Managers outside the team appear as their own roots and never count in the headcount, and members with no line in the current view are listed apart. Select a member to set their lines in a side panel; you can add, edit, or delete colleagues from there too (delete asks first, and a colleague still used on a team or a line is refused, with where). Trustline refuses a line that would make someone their own manager's manager, on either line. Only a report in a Leadership position can be someone's HR manager; colleagues and you always can. For the day-to-day line, <a href="#career-tracks">a track's rung</a> decides who qualifies, and the side panel offers only people who do. Existing teams look the same until you set a line.</p>
+
+        <figure class="docs-figure">
+          <img src="{{ '/assets/images/trustline/docs/Trustline-Teams-schema.png' | relative_url }}" alt="Schema tab of a team with the Day-to-day and HR line toggle, the manager at the root and members below with their reporting lines">
+          <figcaption>The Schema tab: one tree per view, rooted at you.</figcaption>
+        </figure>
+
+        <h3 id="team-colleagues">The Colleagues list</h3>
+        <p><strong>Colleagues</strong>, under the team list, shows every colleague with their role title and where they are used (for example <em>Member of Payments; Disciplinary manager of Ada Lovelace</em>, or <em>Not used</em>). Open one to edit or delete them, or press <strong>New colleague</strong>. A rename shows on every Schema card at once, and a colleague who is on no team and manages no one can be found here and removed.</p>
 
         <h3 id="team-agreements">Working agreements</h3>
         <div class="protocol-box">
@@ -807,14 +825,16 @@ Your message here.
 
         <p>The <strong>Experiments</strong> tab is where a check's findings become action. It reads, when empty, <em>"Nothing being tried yet. One to three small experiments out of a health check is the usual dose."</em> Active experiments are listed first. Each shows its title and a status badge, a <em>Review &lt;date&gt;</em>, a <em>Review overdue</em> badge once that date has passed with the experiment still active, its <em>Success signal</em>, and, where set, hypothesis, owner, notes, and the health check that prompted it.</p>
         <p>The status can be changed directly on the row, from a drop-down: <em>Planned</em>, <em>In progress</em>, <em>Reviewed — it worked</em>, <em>Reviewed — it didn't</em>, or <em>Cancelled</em>. Each row also has <strong>Edit</strong> and <strong>Delete</strong>. Marking an experiment cancelled keeps the record that it was tried, which is better than deleting it.</p>
+        <p>A reviewed or cancelled experiment shows <em>Concluded &lt;date&gt;</em>, the day it moved to that status, and the <strong>Learnings</strong> the team wrote down. Older experiments keep showing their planned review date. A <strong>Run again</strong> button on a reviewed or cancelled experiment opens the <em>Start an experiment</em> form with its title, hypothesis, owner, success signal, and health check filled in, ready for a new review date. Nothing is saved until you press <strong>Start</strong>, and the original stays as it was.</p>
         <p><strong>Start an experiment</strong> asks for:</p>
         <ul>
           <li><strong>Title:</strong> required.</li>
-          <li><strong>Hypothesis (optional) — what you expect to happen.</strong></li>
+          <li><strong>Hypothesis (optional) — what you expect to happen.</strong> While it is empty, the box suggests the shape <em>We believe … will … measured by …</em>.</li>
           <li><strong>Owner (optional):</strong> a team member, or whoever it is.</li>
           <li><strong>Success signal — how you'll know it worked:</strong> required. The book's guidance is a concrete, observable measure.</li>
           <li><strong>Review date:</strong> required. This is the check-in date the book asks for.</li>
           <li><strong>Notes (optional).</strong></li>
+          <li><strong>Learnings (optional) — what the team learned:</strong> what the team took from it once it has finished.</li>
           <li><strong>Prompted by:</strong> offered when creating one, if the team has any checks: link the experiment to the check that suggested it. A link cannot be re-pointed afterwards.</li>
         </ul>
         <p>Press <strong>Start</strong> (or <strong>Save</strong> when editing). In the demo, Payments Platform has three experiments in three states: <em>"Rotate an interrupt shield weekly"</em> is in progress, <em>"Stop deploying on Fridays"</em> is reviewed and worked (it is now a working agreement), and <em>"Hand the ledger service to its consumers"</em> is planned.</p>
@@ -839,8 +859,9 @@ Your message here.
         <ul>
           <li><strong>Metric:</strong> the name, such as <em>Change failure rate</em>.</li>
           <li><strong>What it measures (optional).</strong></li>
-          <li><strong>Where it is now</strong> and <strong>Where it should be:</strong> free text, so a percentage, a duration, and a plain count can sit in the same table.</li>
+          <li><strong>Where it is now</strong> and <strong>Where it should be:</strong> free text by default, so a percentage, a duration, and a plain count can sit in the same table. When you set a direction (below), both must be numbers, written and shown in your own number format (for example <em>2,5</em> or <em>1.200,5</em>), and the form shows how each value will be saved before you save it.</li>
           <li><strong>Unit (optional):</strong> for example <em>ms</em>, <em>%</em>, <em>per week</em>.</li>
+          <li><strong>Direction (optional) — which way is better:</strong> <em>Higher is better</em>, <em>Lower is better</em>, or <em>Hit the target</em>. With a direction, the row says <em>on track</em> or <em>off track</em>. Metrics without a direction keep free text such as <em>green</em>, exactly as before.</li>
         </ul>
         <p>Each row shows <em>now → target</em> and an <em>Updated &lt;date&gt;</em> that the app sets whenever you save. Rows have <strong>Edit</strong> and <strong>Delete</strong> (<em>"Drop metric?"</em>). In the demo, Payments Platform tracks change failure rate (14%, target under 10%), time to restore (42 min, target under 1 hour), unplanned work (38%, target under 20%), and ledger endpoints handed over (5, target 12).</p>
 
@@ -860,10 +881,11 @@ Your message here.
         <ul>
           <li><strong>The other team:</strong> required, chosen from your other teams (fixed once recorded).</li>
           <li><strong>Mode:</strong> <em>Collaboration</em> (work closely for a defined period, expensive and meant to be temporary), <em>X-as-a-Service</em> (one team consumes what the other provides, with minimal back-and-forth, meant to be durable), or <em>Facilitation</em> (one team coaches the other and steps away).</li>
+          <li><strong>Who provides? / Who facilitates?</strong> (X-as-a-Service and Facilitation only): which of the two teams provides, or facilitates. Collaboration is symmetric and has no such field.</li>
           <li><strong>Notes (optional).</strong></li>
           <li><strong>Review date (optional):</strong> when to ask whether the mode is still right.</li>
         </ul>
-        <p>Each row shows the other team's name, its mode, any notes and a <em>Review &lt;date&gt;</em>, with <strong>Edit</strong> and <strong>Delete</strong>. Deleting removes the record from both teams. In the demo, Checkout Experience consumes the payments API from Payments Platform as <em>X-as-a-Service</em>, with a review date of 2026-11-30.</p>
+        <p>Each row shows the other team's name, its mode, any notes and a <em>Review &lt;date&gt;</em>, with <strong>Edit</strong> and <strong>Delete</strong>. Deleting removes the record from both teams. When a direction is set, each team reads it from its own side: <em>We provide to &lt;team&gt;</em> and <em>&lt;team&gt; provides to us</em>, or <em>We facilitate &lt;team&gt;</em> and <em>&lt;team&gt; facilitates us</em>. In the demo, Checkout Experience consumes the payments API from Payments Platform as <em>X-as-a-Service</em>, with a review date of 2026-11-30.</p>
 
         <figure class="docs-figure">
           <img src="{{ '/assets/images/trustline/docs/Trustline-Teams-interactions.png' | relative_url }}" alt="Interactions tab for Checkout Experience showing one record with Payments Platform in X-as-a-Service mode, notes and a review date">
@@ -879,20 +901,22 @@ Your message here.
           <p><em>"Always keep in mind that this is a team exercise, and you are not looking for guilty individuals… present it as a whole and don't point to specific behaviors or individuals."</em></p>
         </div>
 
-        <p>A team page is the part of a team's record that belongs to the team, written as a single Markdown file you can drop into a wiki or repository. In the team header, <strong>Export team page…</strong> opens a small menu with two unticked options and an <strong>Export…</strong> button. Press it, choose a folder, and Trustline writes <code>&lt;team name&gt;.md</code> there and confirms <em>"Team page saved to &lt;path&gt;."</em> Exporting again replaces the same file and touches nothing else in the folder. Escape closes the menu.</p>
+        <p>A team page is the part of a team's record that belongs to the team, written as a single file you can drop into a wiki or repository or hand around. In the team header, <strong>Export team page…</strong> opens a small menu with three unticked options, a <strong>Format</strong> choice, and an <strong>Export…</strong> button. <strong>Format</strong> is <em>Markdown</em> (the default) or <em>PDF</em>. Press <strong>Export…</strong>, choose a folder, and Trustline writes <code>&lt;team name&gt;.md</code> (or <code>.pdf</code>) there and confirms <em>"Team page saved to &lt;path&gt;."</em> with a <strong>Show in folder</strong> button. Exporting again replaces the same file and touches nothing else in the folder. Escape closes the menu.</p>
 
         <figure class="docs-figure">
           <img src="{{ '/assets/images/trustline/docs/Trustline-TeamPage-export-menu.png' | relative_url }}" alt="Export team page menu open showing the Include latest health scores and Include career path checkboxes and an Export button">
           <figcaption>The export menu: both optional sections start unticked, because what leaves your private notes is your decision.</figcaption>
         </figure>
 
-        <p><strong>Always included:</strong> the team's name and purpose, the date of export, the members with their roles on the team, the decisions log, the team type and its interactions with other teams (mode and review date), the scoreboard, and the experiments (status, hypothesis, success signal, owner, and review date).</p>
+        <p><strong>Always included:</strong> the team's name and purpose, the date of export, the members with their roles on the team (a colleague is marked <em>(not a direct report)</em> and their email is never written), the decisions log, the team type and its interactions with other teams (mode and review date), the scoreboard, and the experiments (status, hypothesis, success signal, owner, and review date).</p>
         <p><strong>Included only if you tick it for that export:</strong></p>
         <ul>
           <li><strong>Include latest health scores:</strong> adds a <em>Team health</em> section with the most recent score for each theme and the date it was checked.</li>
           <li><strong>Include career path:</strong> adds the whole career path as a nested section.</li>
+          <li><strong>Include reporting lines:</strong> adds a <em>Reporting lines</em> section that mirrors the <a href="#team-schema">Schema tab</a>: a Day to day and an HR line tree, with outside managers marked and the members with no manager listed apart. Each member also shows the two lines, with you written as your own name, and a <em>Managers outside the team</em> section gives each one's role title. A team with no lines exports as before, and no emails appear.</li>
         </ul>
         <p><strong>Never included, by design:</strong> anything from your one-to-ones (sessions, agenda notes, action items), a report's email or job title, health-check notes, and experiment or interaction notes. The document has no place to put them, so no setting can leak one.</p>
+        <p>The <strong>PDF</strong> is laid out like a printed summary: a cover with the team name, purpose, member count, and topology; a roster table that marks colleagues and managers outside the team, with the reporting lines side by side; and a grid for decisions, metrics, experiments, and health. With the career path ticked it adds a families overview and a card for every position, but only for the families that cover a role someone on the team holds (the Markdown file still lists them all). Tables repeat their header on each page and headings never end a page. The PDF uses the theme you chose under <a href="#settings-appearance">Settings → Appearance → PDF export theme</a>.</p>
 
         <figure class="docs-figure">
           <img src="{{ '/assets/images/trustline/docs/Trustline-TeamPage-exported-markdown.png' | relative_url }}" alt="The exported Payments Platform Markdown file open in a text editor showing members, decisions, team topology, scoreboard and experiments sections">
@@ -900,52 +924,40 @@ Your message here.
         </figure>
       </section>
 
-      <!-- SECTION: PREFERENCES -->
-      <section id="preferences" class="docs-section">
-        <h2>⚙️ Preferences</h2>
-        <p>The gear at the bottom of the activity bar opens <strong>Preferences</strong>, a dialog with four pages: <strong>Appearance</strong>, <strong>Data</strong>, <strong>Email relay</strong>, and <strong>About</strong>. Close it with the <strong>×</strong> in the corner, or by clicking outside it. Most selectors save the moment you change them.</p>
+      <!-- SECTION: SETTINGS -->
+      <section id="settings" class="docs-section">
+        <h2>⚙️ Settings</h2>
+        <p>The gear at the bottom of the activity bar opens <strong>Settings</strong>, a full screen of its own. (Before 1.4.0 it was a pop-up called Preferences; your settings carried over unchanged.) Its sections are listed down the left side: <strong>Appearance</strong>, <strong>Data</strong>, <strong>Onboarding</strong>, <strong>Email relay</strong>, and <strong>About</strong>. Each groups its options in titled cards, and the foot of the list shows the installed version and <em>Local-first storage</em>. Press <kbd>Esc</kbd> or choose any section in the activity bar to go back where you were. There is no × button, and clicking elsewhere does not close it. Most selectors save the moment you change them.</p>
 
-        <h3 id="preferences-appearance">Appearance</h3>
+        <h3 id="settings-appearance">Appearance</h3>
         <ul>
-          <li><strong>Base color scheme:</strong> <em>Adapt to system</em>, <em>Light</em>, or <em>Dark</em>. Applies immediately.</li>
-          <li><strong>PDF export theme:</strong> which of the app's own looks a session renders into when exported as a PDF, independent of the on-screen scheme: <em>Paper (light)</em>, <em>Circuit (dark)</em>, or <em>Signal (light, cyan accent)</em>.</li>
+          <li><strong>Interface theme → Base color scheme:</strong> <em>Adapt to system</em>, <em>Light (Forest Slate)</em>, or <em>Dark (Forest Night)</em>. Applies immediately.</li>
+          <li><strong>PDF export theme → Theme:</strong> which look a PDF renders into, independent of the on-screen scheme: <em>Paper (light)</em>, <em>Forest Slate</em>, or <em>High contrast</em> (pure black on white, easy to read in print). It applies to every PDF: sessions, continuation reports, the career path, and team pages. A theme chosen in an earlier version carries over: Circuit becomes Forest Slate and Signal becomes Paper.</li>
         </ul>
         <figure class="docs-figure">
-          <img src="{{ '/assets/images/trustline/docs/Trustline-Preferences-appearance.png' | relative_url }}" alt="Preferences Appearance page with the base color scheme selector and the PDF export theme selector">
+          <img src="{{ '/assets/images/trustline/docs/Trustline-Preferences-appearance.png' | relative_url }}" alt="Settings Appearance page with the base color scheme selector and the PDF export theme selector">
           <figcaption>Appearance: the on-screen scheme and the PDF theme are set independently.</figcaption>
         </figure>
 
-        <h3 id="preferences-data">Data</h3>
-        <p>The Data page is the longest, and holds everything that concerns where your records live and how they leave.</p>
+        <h3 id="settings-data">Data</h3>
+        <p>The Data section is the longest. It has four cards, and holds everything that concerns where your records live, how they are copied, and how they leave: <strong>Storage locations</strong>, <strong>Threadline hand-off</strong>, <strong>Export &amp; backup</strong>, and <strong>Recovery &amp; trash</strong>.</p>
 
-        <h4>Storage location</h4>
-        <p>The page shows <em>"Currently storing data at:"</em> and the active folder. To use another, type a path into <strong>Custom location</strong> (leave blank to use the default) and press <strong>Save</strong>; <strong>Reset to default</strong> goes back. A change takes effect at the next launch, and the page says <em>"Restart the app to start using &lt;path&gt;."</em> Changing the location does not move existing files. Copy them across first, or you will start from an empty record.</p>
+        <h4>Storage locations</h4>
+        <p>The card shows <em>"Currently storing data at:"</em> and the active folder. To use another, type a path into <strong>Custom location</strong> (leave blank to use the default) and press <strong>Save</strong>; <strong>Reset to default</strong> goes back. A change takes effect at the next launch, and the card says <em>"Restart the app to start using &lt;path&gt;."</em> Changing the location does not move existing files. Copy them across first, or you will start from an empty record. If the data folder is inside iCloud Drive, Dropbox, Google Drive, OneDrive, or Box, the card says which service syncs it and reminds you that the folder holds your private notes. Nothing is blocked, and the folder is saved as before.</p>
         <figure class="docs-figure">
-          <img src="{{ '/assets/images/trustline/docs/Trustline-Preferences-data-location.png' | relative_url }}" alt="Preferences Data page showing the current data folder, a custom location field and Save and Reset to default buttons">
+          <img src="{{ '/assets/images/trustline/docs/Trustline-Preferences-data-location.png' | relative_url }}" alt="Settings Data page showing the current data folder, a custom location field and Save and Reset to default buttons">
           <figcaption>Data location: the default is your operating system's application-data folder.</figcaption>
         </figure>
 
-        <h4 id="preferences-trash">Trash</h4>
-        <p>A deleted report waits here for <strong>30 days</strong> with their sessions and team memberships, then is erased at the next launch. The empty trash reads <em>"The trash is empty."</em> Each entry shows the name and either <em>"N days until it is erased"</em> or <em>"Erased at the next launch"</em>, with two buttons:</p>
-        <ul>
-          <li><strong>Restore:</strong> brings the report back with their sessions and team memberships.</li>
-          <li><strong>Delete forever:</strong> asks for confirmation, then erases that report now.</li>
-        </ul>
-        <p><strong>Empty trash</strong> (red) erases every entry after confirming. Copies you exported or backed up keep the data, since Trustline never reaches into them.</p>
+        <h4 id="settings-shared-path">Shared career path</h4>
+        <p>A sub-block of Storage locations. Point the career path at a folder shared with other installations (a Dropbox, iCloud, or OneDrive folder, or a network share) so you all work from the same ladder. <em>"Reports and session notes above stay private — this only affects the career ladder."</em> It has its own <strong>Custom location</strong>, <strong>Save</strong>, and <strong>Reset to default</strong>, and, like the data location, takes effect after a restart. This install is identified as <em>user@device</em> in the line beneath, and that label appears in the error if another installation happens to be saving at the same moment. Two people editing within moments of each other is a rare, accepted risk, and Trustline asks one of them to try again rather than silently overwriting the other.</p>
         <figure class="docs-figure">
-          <img src="{{ '/assets/images/trustline/docs/Trustline-Preferences-trash.png' | relative_url }}" alt="Trash list in Preferences with one deleted report showing days until it is erased and Restore and Delete forever buttons">
-          <figcaption>The Trash: thirty days of safety net for a deleted report.</figcaption>
-        </figure>
-
-        <h4 id="preferences-shared-path">Shared career path</h4>
-        <p>Point the career path at a folder shared with other installations (a Dropbox, iCloud, or OneDrive folder, or a network share) so you all work from the same ladder. <em>"Reports and session notes above stay private — this only affects the career ladder."</em> It has its own <strong>Custom location</strong>, <strong>Save</strong>, and <strong>Reset to default</strong>, and, like the data location, takes effect after a restart. This install is identified as <em>user@device</em> in the line beneath, and that label appears in the error if another installation happens to be saving at the same moment. Two people editing within moments of each other is a rare, accepted risk, and Trustline asks one of them to try again rather than silently overwriting the other.</p>
-        <figure class="docs-figure">
-          <img src="{{ '/assets/images/trustline/docs/Trustline-Preferences-shared-career-path.png' | relative_url }}" alt="Shared career path section of Preferences Data with the active location, a custom location field and the writer label line">
+          <img src="{{ '/assets/images/trustline/docs/Trustline-Preferences-shared-career-path.png' | relative_url }}" alt="Shared career path section of Settings Data with the active location, a custom location field and the writer label line">
           <figcaption>A shared ladder: one definition of what each level means, across managers.</figcaption>
         </figure>
 
-        <h4 id="preferences-handoff">Threadline hand-off</h4>
-        <p>The bridge to Threadline's Inbox. <strong>Folder Threadline watches</strong> is the folder you have set up as a plain-text connector in Threadline (leave blank to be asked on the next export). <strong>Save</strong> stores it, <strong>Reset</strong> forgets it, and <strong>Export my open action items</strong> writes the files and reports <em>"Exported N open action items to Threadline (M removed)."</em></p>
+        <h4 id="settings-handoff">Threadline hand-off</h4>
+        <p>The bridge to Threadline's Inbox. <strong>Folder Threadline watches</strong> is the folder you have set up as a plain-text connector in Threadline (leave blank to be asked on the next export). <strong>Save</strong> stores it, <strong>Reset</strong> forgets it, and <strong>Export my open action items</strong> writes the files and reports <em>"Exported N open action items to Threadline (M removed)."</em> with a <strong>Show in folder</strong> button.</p>
         <ul>
           <li><strong>What is exported:</strong> the open items you own. Report-owned items, finished items, and agenda notes are never exported, and an item carried over several sessions is exported once.</li>
           <li><strong>Format:</strong> one file per item, named <code>trustline-action-&lt;id&gt;.md</code>, holding exactly one <code>- [ ] description</code> line. No report name and no metadata.</li>
@@ -953,35 +965,80 @@ Your message here.
           <li><strong>Wording matters:</strong> Threadline identifies a line by file and content, so changing an exported item's wording creates a second Inbox item. Write descriptions that stand alone and name the project or topic.</li>
         </ul>
         <figure class="docs-figure">
-          <img src="{{ '/assets/images/trustline/docs/Trustline-Preferences-threadline-handoff.png' | relative_url }}" alt="Threadline hand-off section of Preferences Data with the folder field, Save, Reset and Export my open action items buttons">
+          <img src="{{ '/assets/images/trustline/docs/Trustline-Preferences-threadline-handoff.png' | relative_url }}" alt="Threadline hand-off section of Settings Data with the folder field, Save, Reset and Export my open action items buttons">
           <figcaption>The hand-off: a commitment made at the LAN layer becomes an Inbox item at the CPU layer.</figcaption>
         </figure>
 
-        <h4 id="preferences-backup">Export and backup</h4>
-        <p><strong>Export all data</strong> copies every report, session, team, and career-path file, exactly as it is on disk, into a new folder named <em>Trustline export YYYY-MM-DD HHMMSS</em> inside a folder you pick each time. <strong>Back up now</strong> does the same into the <strong>Backup folder</strong> you set once (leave blank to be asked on the next backup), in a folder named <em>trustline-backup-YYYYMMDD-HHMMSS</em>. <strong>Save</strong> and <strong>Reset</strong> manage that folder.</p>
+        <h4 id="settings-backup">Export &amp; backup</h4>
+        <div class="protocol-box amber">
+          <div class="protocol-box__title">⚠️ Work laptops and company data</div>
+          <p>Notes about the people you manage are work data. If you use Trustline on a work laptop, they may be subject to your employer's security policy and to GDPR. Keep backups, and above all any GitHub repository, only in a storage location your company has approved.</p>
+        </div>
+        <p><strong>Export all data</strong> copies every report, session, team, and career-path file, exactly as it is on disk, into a new folder named <em>Trustline export YYYY-MM-DD HHMMSS</em> inside a folder you pick each time. An export is always a plain folder, never encrypted. <strong>Back up now</strong> makes a backup into the <strong>Backup folder</strong> you set once (leave blank to be asked on the next backup): a folder named <em>trustline-backup-YYYYMMDD-HHMMSS</em>, or one encrypted file if you turned on <a href="#settings-encrypted-backups">encryption</a>. <strong>Save</strong> and <strong>Reset</strong> manage that folder. Each of these ends with a message and a <strong>Show in folder</strong> button.</p>
         <ul>
-          <li>Nothing is ever replaced or deleted. A destination that already exists is refused, and a copy that is interrupted is removed rather than left looking finished.</li>
+          <li>Nothing is ever replaced or deleted. A destination that already exists is refused, and a copy that is interrupted is removed rather than left looking finished. Old backups stay until you remove them.</li>
           <li>The backup folder is never created for you, so an unplugged drive is reported instead of being silently replaced by a folder on your system disk.</li>
           <li>The diagnostics log and the file holding your email username are left out.</li>
-          <li>Copies are <strong>not encrypted</strong>, and they keep everything as it was, the trash included. Deleting a report forever later does not reach a copy you already made. Keep them somewhere you trust.</li>
-          <li>There is no scheduling and no pruning: a backup happens when you press the button, and old ones stay until you delete them. To restore, close the app and copy the files back into the data folder.</li>
+          <li>Unless you turn on encryption, copies are <strong>not encrypted</strong>, and they keep everything as it was, the trash included. Deleting a report forever later does not reach a copy you already made. Keep them somewhere you trust.</li>
+          <li>If the backup folder is inside iCloud Drive, Dropbox, Google Drive, OneDrive, or Box, Settings says which service syncs it and that backups hold your private notes. Nothing is blocked.</li>
         </ul>
+        <p><strong>Back up automatically</strong> is <em>Off</em> (the default), <em>Daily</em>, or <em>Weekly</em>. Choosing Daily or Weekly with no backup folder saved opens the folder picker first. While Trustline is open it checks a minute after launch and then every hour, and backs up when the last backup is older than 24 hours (Daily) or 7 days (Weekly), so a laptop that was closed over the weekend backs up soon after you open it. It makes the same backup as Back up now, and never overlaps a manual backup or a restore. <em>Last backup:</em> shows when the last one finished, and Back up now restarts the clock. If a backup cannot run (the drive is not connected, the copy fails, or the keychain cannot give the passphrase), no dialog opens: Settings says why, and Trustline tries again an hour later.</p>
         <figure class="docs-figure">
-          <img src="{{ '/assets/images/trustline/docs/Trustline-Preferences-export-backup.png' | relative_url }}" alt="Export and backup section of Preferences Data with Export all data, a backup folder field and Back up now">
-          <figcaption>Export and backup: a plain copy of plain files.</figcaption>
+          <img src="{{ '/assets/images/trustline/docs/Trustline-Preferences-export-backup.png' | relative_url }}" alt="Export and backup section of Settings Data with Export all data, a backup folder field and Back up now">
+          <figcaption>Export and backup: a plain copy of plain files, or an encrypted one.</figcaption>
         </figure>
 
-        <h3 id="preferences-email">Email relay</h3>
-        <p>The relay is what <em>Send agenda</em>, <em>Check for replies</em>, and <em>Email as…</em> use. Trustline sends through your own mail account; it has no mail server of its own. The page is introduced by where the password goes: in your operating system's own credential store (Keychain, Credential Manager, or Secret Service), never in a file this app writes.</p>
+        <h4 id="settings-encrypted-backups">Encrypt backups</h4>
+        <p>Turn on <strong>Encrypt backups with a passphrase</strong> (off by default) and Back up now writes one <code>trustline-backup-….tlbak</code> file that holds nothing in clear text. Enter the <strong>Passphrase (12 to 1,024 characters)</strong> twice, in <strong>Repeat the passphrase</strong>, and press <strong>Save passphrase</strong>. The passphrase is kept in your system keychain and never in a file, a log, an export, or a backup. If you forget it, Trustline cannot recover your backups. Changing it protects new backups only.</p>
+
+        <h4 id="settings-github-backup">GitHub backups</h4>
+        <p>Off by default. Each backup is also committed to a private GitHub repository you choose, as one encrypted file. If you turn this on, an encrypted copy of your data is sent to that repository.</p>
         <ul>
-          <li><strong>Sending:</strong> <strong>SMTP host</strong> (e.g. <em>smtp.example.com</em>), <strong>Port</strong> (e.g. 587), <strong>Username</strong>, and <strong>Password</strong>. Leave the password blank on a later save to keep the stored one; if one is set the label reads <em>"Password (already set — leave blank to keep it)"</em>.</li>
+          <li><strong>Set up:</strong> enter <strong>Repository (owner/name)</strong> and a <strong>Token</strong>, then press <strong>Turn on</strong>. The token is a fine-grained personal access token for that one repository, with <em>Contents</em> set to <em>Read and write</em>. It is kept in your system keychain and never in a file, a log, an export, or a backup.</li>
+          <li><strong>Encryption is required.</strong> Turning it on needs encryption with a passphrase, because every GitHub copy is encrypted, and encryption cannot be turned off while GitHub backups are on. Trustline checks that the repository is private first: a public one is refused and nothing is sent.</li>
+          <li><strong>What is sent:</strong> after each backup, manual or scheduled, the same encrypted file is committed as <code>trustline-backup.tlbak</code> with the message <em>Trustline backup</em> and the date. The repository holds one file and no names. <em>Every backup stays in the repository's history.</em></li>
+          <li><strong>If it fails:</strong> if GitHub cannot be reached, the token is refused, the repository is public or full, or the backup is over 50 MiB, your local backup still completes, Settings says why, and Trustline tries again at its next hourly check without making another local backup.</li>
+          <li><strong>Turn off</strong> forgets the repository and deletes the token from the keychain. Copies already on GitHub stay there until you remove them on GitHub.</li>
+        </ul>
+
+        <figure class="docs-figure">
+          <img src="{{ '/assets/images/trustline/docs/Trustline-Settings-encrypted-github-backups.png' | relative_url }}" alt="Encrypt backups checkbox and the GitHub backups section of Settings Data with Repository and Token fields and a Turn on button">
+          <figcaption>Encrypted backups, and the optional encrypted copy on GitHub.</figcaption>
+        </figure>
+
+        <h4 id="settings-trash">Recovery &amp; trash</h4>
+        <p>This card restores from a backup and holds the Trash. <strong>Restore from backup file…</strong> and <strong>Restore from backup folder…</strong> bring a backup back, including plain folders made by earlier versions. Trustline always asks for the passphrase of the file you restore, and refuses a damaged, tampered, or unsafe archive and a backup made by a newer Trustline. Before restoring it saves a <code>trustline-before-restore-…</code> copy of your current data in your backup folder, then reopens with the restored data. A career path kept in a shared folder is left as it is. When GitHub backups are on, <strong>Restore from GitHub…</strong> also appears: choose a version from the <strong>GitHub backup</strong> list, which shows each by date and time, and press <strong>Restore this one…</strong>. It restores the same way as a backup file.</p>
+        <p>The Trash shows how many reports it holds. A deleted report waits here for <strong>30 days</strong> with their sessions and team memberships, then is erased at the next launch. The empty trash reads <em>"The trash is empty."</em> Each entry shows the name and either <em>"N days until it is erased"</em> or <em>"Erased at the next launch"</em>, with two buttons:</p>
+        <ul>
+          <li><strong>Restore:</strong> brings the report back with their sessions and team memberships.</li>
+          <li><strong>Delete forever:</strong> asks for confirmation, then erases that report now.</li>
+        </ul>
+        <p><strong>Empty trash</strong> (red) erases every entry after confirming. Copies you exported or backed up keep the data, since Trustline never reaches into them. That includes copies in a GitHub repository.</p>
+        <figure class="docs-figure">
+          <img src="{{ '/assets/images/trustline/docs/Trustline-Preferences-trash.png' | relative_url }}" alt="Trash list in Settings with one deleted report showing days until it is erased and Restore and Delete forever buttons">
+          <figcaption>The Trash: thirty days of safety net for a deleted report.</figcaption>
+        </figure>
+
+        <h3 id="settings-onboarding">Onboarding</h3>
+        <p>The template library that new <a href="#onboarding">onboarding</a> plans are built from. The <strong>Template library</strong> card has:</p>
+        <ul>
+          <li><strong>Library folder:</strong> <strong>Choose folder</strong> picks it, and <strong>Forget folder</strong> stops using it. An empty folder gets the Engineer template to start from. Backups do not copy this folder.</li>
+          <li><strong>Base URL for links to library files (optional):</strong> the web address where the library's files can be opened. Emails link to a file as this address followed by the file's path in the library. Leave it empty to only attach files.</li>
+          <li><strong>Your name, for the end of onboarding emails</strong>, then <strong>Save</strong>.</li>
+        </ul>
+        <p>The <strong>Templates found</strong> card lists every template in the library folder with its step count, file, family, phases, and roles, and any file that cannot be used.</p>
+
+        <h3 id="settings-email">Email relay</h3>
+        <p>The relay is what <em>Send agenda</em>, <em>Check for replies</em>, and <em>Email as…</em> use. Trustline sends through your own mail account; it has no mail server of its own. The section is introduced by where the password goes: in your operating system's own credential store (Keychain, Credential Manager, or Secret Service), never in a file this app writes.</p>
+        <ul>
+          <li><strong>Sending (SMTP):</strong> <strong>SMTP host</strong> (e.g. <em>smtp.example.com</em>), <strong>Port</strong> (e.g. 587), <strong>Username</strong>, and <strong>Password</strong>. Leave the password blank on a later save to keep the stored one; if one is set the label reads <em>"Password (already set — leave blank to keep it)"</em>.</li>
           <li><strong>Checking for replies (optional):</strong> <strong>IMAP host</strong> and <strong>Port</strong> (e.g. 993). It uses the same username and password. Leave blank to send agendas without collecting replies.</li>
-          <li><strong>Emailed exports → Signature:</strong> <em>Trustline mark and credit</em> or <em>None</em>. It applies to session exports sent from the Export menu; the agenda is never signed.</li>
+          <li><strong>Emailed exports → Signature:</strong> <em>Trustline mark and credit</em> or <em>Plain text only</em>. It applies to session exports sent from the Export menu; the agenda is never signed.</li>
           <li><strong>Save</strong> stores the settings (<em>"Email relay settings saved."</em>), and <strong>Clear</strong> removes the host, port, username, and the stored password.</li>
         </ul>
-        <p>If the system keychain is unavailable, for instance on a Linux session without a Secret Service, the page says so beneath the password field: <em>"Kept for this session only — the system keychain isn't available. You'll be asked for it again next launch."</em> The password is then held in memory for that session and never written to disk.</p>
+        <p>If the system keychain is unavailable, for instance on a Linux session without a Secret Service, the section says so beneath the password field: <em>"Kept for this session only — the system keychain isn't available. You'll be asked for it again next launch."</em> The password is then held in memory for that session and never written to disk.</p>
         <figure class="docs-figure">
-          <img src="{{ '/assets/images/trustline/docs/Trustline-Preferences-email-relay-sending.png' | relative_url }}" alt="Email relay page of Preferences with SMTP host, port, username and password fields">
+          <img src="{{ '/assets/images/trustline/docs/Trustline-Preferences-email-relay-sending.png' | relative_url }}" alt="Email relay page of Settings with SMTP host, port, username and password fields">
           <figcaption>The sending half of the relay. The password field is never pre-filled.</figcaption>
         </figure>
         <figure class="docs-figure">
@@ -989,11 +1046,11 @@ Your message here.
           <figcaption>Checking for replies is optional, and the signature on emailed exports can be switched off.</figcaption>
         </figure>
 
-        <h3 id="preferences-about">About</h3>
-        <p>The About page shows the Trustline logotype, the installed version (for example <em>Version 1.3.0</em>), a line stating whether a newer version exists (<em>"Up to date."</em> or <em>"Version X is available."</em>), the note <em>"Built on The Engineering Protocol Stack,"</em> and the update-check selector described next.</p>
+        <h3 id="settings-about">About</h3>
+        <p>The About section has two cards. The <strong>Trustline</strong> card shows the logotype, the installed version (for example <em>Version 1.4.0</em>), a line stating whether a newer version exists (<em>"Up to date."</em> or <em>"Version X is available."</em>), and the note <em>"Built on The Engineering Protocol Stack."</em> The <strong>Update check</strong> card holds the selector described under <a href="#updates">Updates</a>.</p>
         <figure class="docs-figure">
-          <img src="{{ '/assets/images/trustline/docs/Trustline-Preferences-about.png' | relative_url }}" alt="About page of Preferences showing the Trustline logo, the version number, an up to date line and the Check for new versions selector">
-          <figcaption>About: the version, whether it is current, and the one network setting the app has.</figcaption>
+          <img src="{{ '/assets/images/trustline/docs/Trustline-Preferences-about.png' | relative_url }}" alt="About page of Settings showing the Trustline logo, the version number, an up to date line and the Check for new versions selector">
+          <figcaption>About: the version, whether it is current, and the update check.</figcaption>
         </figure>
       </section>
 
@@ -1002,8 +1059,14 @@ Your message here.
         <h2>⬆️ Updates</h2>
         <p>Trustline can tell you when a newer version exists, and can install it in place. Both are your choice.</p>
 
-        <h3>The daily check</h3>
-        <p><strong>Preferences → About → Check for new versions</strong> has two settings: <em>Check once a day</em> (the default) and <em>Never check</em>. With the check on, Trustline asks GitHub, at most once a day at launch, which release is the latest. The request is a plain read of a public page: it carries the app's version in its User-Agent and nothing else, with no identifier and nothing about you or your notes. Turning the check off means the app contacts no server you have not named yourself. A change applies from the next launch, because the check runs once at startup.</p>
+        <h3>The update check</h3>
+        <p><strong>Settings → About → Update check → Check for new versions</strong> has three settings:</p>
+        <ul>
+          <li><em>Check once a day</em> (the default): at launch, at most once a day, Trustline downloads the small public <code>latest.json</code> file that names the newest version.</li>
+          <li><em>Check manually only</em>: Trustline makes no request on its own. A <strong>Check now</strong> button appears, and pressing it always reaches GitHub, even if today's automatic check already ran.</li>
+          <li><em>Never check</em>: Trustline never asks.</li>
+        </ul>
+        <p>The request is a plain download, not a question to GitHub's API. It sends only the app name and version in its User-Agent, with no identifier and nothing about you or your notes. GitHub counts the download, and the author sees only a daily total, which holds no identity. With the check off, or set to manual and never pressed, the app contacts no server you have not named yourself. A change applies from the next launch for the daily check, because that check runs once at startup.</p>
 
         <h3>The update notice</h3>
         <p>When a newer version exists, a notice appears in the corner reading <em>"Trustline X is available. You have Y."</em> It stays until you answer it. The button depends on how you installed Trustline:</p>
@@ -1011,7 +1074,7 @@ Your message here.
           <li><strong>Install now:</strong> available on macOS, Windows, and the Linux AppImage. Pressing it downloads the update, verifies that it carries Trustline's signature, installs it, and restarts the app. An update that does not carry the signature is refused, and Trustline keeps running as it was. Nothing is downloaded until you press the button.</li>
           <li><strong>Download:</strong> for installs that cannot update themselves, such as a <code>.deb</code> package. It opens the product page in your browser so you can download the new installer by hand.</li>
         </ul>
-        <p>Dismiss the notice with its close button or Escape. That version is then not announced again, though the About page keeps saying that it is available. If an install fails, the notice gives a plain sentence and a <strong>Download</strong> button. If you are on 0.3.0 or earlier, update once from the website; later versions install in place.</p>
+        <p>Dismiss the notice with its close button or Escape. That version is then not announced again, though the About card keeps saying that it is available. If an install fails, the notice gives a plain sentence and a <strong>Download</strong> button. If you are on 0.3.0 or earlier, update once from the website; later versions install in place.</p>
 
         <figure class="docs-figure">
           <img src="{{ '/assets/images/trustline/docs/Trustline-Updates-notice-install-now.png' | relative_url }}" alt="Trustline with a one-to-one open and an update notice in the corner naming the new version and the installed one with an Install now button">
@@ -1019,7 +1082,7 @@ Your message here.
         </figure>
 
         <figure class="docs-figure">
-          <img src="{{ '/assets/images/trustline/docs/Trustline-Updates-about-update-available.png' | relative_url }}" alt="About page of Preferences with a line saying a newer version is available above the update check selector">
+          <img src="{{ '/assets/images/trustline/docs/Trustline-Updates-about-update-available.png' | relative_url }}" alt="About page of Settings with a line saying a newer version is available above the update check selector">
           <figcaption>The About line keeps the fact after the notice is dismissed: dismissing stops the interruption, not the information.</figcaption>
         </figure>
       </section>
@@ -1032,7 +1095,7 @@ Your message here.
           <p><em>"Start with trust: create safety for vulnerability (admitting errors, asking for help) or everything else becomes theater."</em> A tool that holds your private observations about the people who trust you has to deserve that trust itself.</p>
         </div>
 
-        <p>Trustline's subject matter is private notes about identifiable people, so its privacy model is deliberately simple: your records live on your machine and nowhere else.</p>
+        <p>Trustline's subject matter is private notes about identifiable people, so its privacy model is deliberately simple: your records live on your machine and nowhere else, unless you turn on GitHub backups, which send an encrypted copy to a private repository you choose.</p>
 
         <h3>What is stored, and where</h3>
         <p>All of it is in your <a href="#getting-started">data folder</a>, as plain files:</p>
@@ -1043,10 +1106,10 @@ Your message here.
           <li><code>teams.json</code> and <code>team-interactions.json</code>, plus a <code>teams/&lt;id&gt;/</code> folder for each team holding <code>working-agreements.md</code>, <code>health-checks.json</code>, <code>experiments.json</code>, and <code>scoreboard.json</code>.</li>
           <li><code>trash.json</code>: reports waiting out their thirty days.</li>
           <li><code>onboardings.json</code>: your <a href="#onboarding">onboardings</a>. It holds the joiner's, HR's, IT's, the buddy's and other assigned people's names and email addresses, the plan and its steps, your private checkpoint notes, and your continuation recommendation with its reasoning, unencrypted like the other files. Reports you save from it are ordinary files wherever you put them.</li>
-          <li>The onboarding library folder you choose in <a href="#onboarding">Preferences → Onboarding</a>: templates and the files steps point at. It lives where you put it, not in the data folder, and backups do not copy it.</li>
+          <li>The onboarding library folder you choose in <a href="#settings-onboarding">Settings → Onboarding</a>: templates and the files steps point at. It lives where you put it, not in the data folder, and backups do not copy it.</li>
           <li><code>trustline.log</code>: a small diagnostics log. It records file locations and record identifiers, never names or anything you wrote: every quoted span is replaced before it is written. When it passes 1 MiB it is renamed to <code>trustline.log.1</code> at the next launch, replacing any earlier one, so it holds roughly two megabytes at most. It never leaves your machine; you can open it, or send it to someone by hand if you want help.</li>
         </ul>
-        <p>A small <code>preferences.json</code> remembers your settings, including the email host and username but never the password. It always sits in the default application-data folder, even if you move the data, so the app can find the rest. On macOS and Linux, files are readable only by your user account. They are written atomically so an interrupted save never leaves a half-written record, and a file in an older format is copied to a <code>.bak</code> backup beside it (for example <code>reports.json.v0.bak</code>) the first time the new version reads it, before anything is saved over it. That backup is never overwritten, so it stays as the copy from before the upgrade, and you can delete it once you are satisfied with the upgrade. If a file cannot be read at launch, Trustline leaves it exactly as it was, never saves over it, and names it in a dialog with an <em>Open data folder</em> button.</p>
+        <p>A small <code>preferences.json</code> remembers your settings, including the email host and username (never the password), the backup folder and schedule, and, if you use GitHub backups, the repository name. The GitHub token and the backup passphrase go to your system keychain, never to a file. It always sits in the default application-data folder, even if you move the data, so the app can find the rest. On macOS and Linux, files are readable only by your user account. They are written atomically so an interrupted save never leaves a half-written record, and a file in an older format is copied to a <code>.bak</code> backup beside it (for example <code>reports.json.v0.bak</code>) the first time the new version reads it, before anything is saved over it. That backup is never overwritten, so it stays as the copy from before the upgrade, and you can delete it once you are satisfied with the upgrade. If a file cannot be read at launch, Trustline leaves it exactly as it was, never saves over it, and names it in a dialog with an <em>Open data folder</em> button. Your data is not encrypted at rest; only backups can be, when you turn that on.</p>
 
         <figure class="docs-figure">
           <img src="{{ '/assets/images/trustline/docs/Trustline-Privacy-data-folder.png' | relative_url }}" alt="File manager showing the trustline data folder with reports.json, sessions, teams and other plain files">
@@ -1065,14 +1128,19 @@ Your message here.
           </thead>
           <tbody>
             <tr>
-              <td><strong>GitHub</strong> (the public releases page)</td>
-              <td>At launch, at most once a day, unless you set <em>Never check</em>.</td>
-              <td>A plain read of the latest release. The app version in the User-Agent; no identifier, no data about you.</td>
+              <td><strong>GitHub</strong> (<code>github.com</code>, the public <code>latest.json</code>)</td>
+              <td>At launch, at most once a day, with <em>Check once a day</em>. With <em>Check manually only</em>, never on its own, only when you press <em>Check now</em>. Never with <em>Never check</em>.</td>
+              <td>A plain download of the small public <code>latest.json</code> that names the newest version. Only the app name and version in the User-Agent; no identifier, no data about you. GitHub counts the download and the author sees only a daily total.</td>
             </tr>
             <tr>
               <td><strong>GitHub</strong> (the installer)</td>
               <td>Only after you press <em>Install now</em>.</td>
               <td>A download of the update, accepted only if its signature matches Trustline's built-in key.</td>
+            </tr>
+            <tr>
+              <td><strong>GitHub</strong> (<code>api.github.com</code>, your backup repository)</td>
+              <td>Only when a backup or restore runs with GitHub backups on, manual or scheduled. Off by default.</td>
+              <td>Your fine-grained token and the encrypted backup file. It also reads the repository's privacy flag, its commit list, and the file you restore. Turn it off under Settings → Data → GitHub backups → Turn off.</td>
             </tr>
             <tr>
               <td><strong>Your SMTP server</strong></td>
@@ -1086,13 +1154,13 @@ Your message here.
             </tr>
           </tbody>
         </table>
-        <p>There is <strong>no telemetry, analytics, or crash reporting</strong>. A manager who has not set up email and has turned the update check off makes no request at all. Mail uses TLS or STARTTLS. The product page on this site is opened in your browser only when you choose <em>Download</em>, and the browser, not the app, makes that request.</p>
+        <p>There is <strong>no telemetry, analytics, or crash reporting</strong>. A manager who has not set up email, has not turned on GitHub backups, and has set the update check to <em>Never check</em> or <em>Check manually only</em> (and not pressed <em>Check now</em>) makes no request at all. Mail uses TLS or STARTTLS. The product page on this site is opened in your browser only when you choose <em>Download</em>, and the browser, not the app, makes that request.</p>
 
         <h3>Taking your data out, and erasing it</h3>
         <ul>
           <li>One person's complete record: <a href="#exports-report">Export this report's data</a>.</li>
-          <li>Everything: <a href="#preferences-backup">Export all data</a> or <a href="#preferences-backup">Back up now</a>.</li>
-          <li>Erasing a person: delete the report, then <a href="#preferences-trash">Delete forever</a> from the Trash. Remember that copies you exported or backed up keep the data until you delete them yourself.</li>
+          <li>Everything: <a href="#settings-backup">Export all data</a> or <a href="#settings-backup">Back up now</a>.</li>
+          <li>Erasing a person: delete the report, then <a href="#settings-trash">Delete forever</a> from the Trash. Remember that copies you exported or backed up keep the data until you delete them yourself, and that includes copies already sent to a GitHub repository: <em>Delete forever</em> does not reach them, and they stay in the repository's history until you remove them on GitHub.</li>
         </ul>
       </section>
 
@@ -1173,7 +1241,7 @@ Your message here.
           </tbody>
         </table>
 
-        <p>The Preferences dialog closes with its <strong>×</strong> button or by clicking outside it.</p>
+        <p>Settings closes with <kbd>Esc</kbd>, or when you choose any section in the activity bar. It has no <strong>×</strong> button.</p>
       </section>
 
     </article>
